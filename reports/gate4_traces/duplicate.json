@@ -1,0 +1,169 @@
+{
+ "test": "duplicate",
+ "where": "LocalStack on one computer, not AWS",
+ "deliveries": [
+  {
+   "time": 1798244080120,
+   "step": "intake",
+   "id": "KDEM-A0001-27",
+   "attempt": 1,
+   "result": "new",
+   "message": "e224ebb1-c716-433a-9950-f8352bfb062a",
+   "delivery": 1
+  },
+  {
+   "time": 1798244089472,
+   "step": "intake",
+   "id": "KDEM-A0001-27",
+   "attempt": 1,
+   "result": "duplicate",
+   "message": "f4a37f6b-b7bd-4a64-ae4e-b65f77750275",
+   "delivery": 1
+  },
+  {
+   "time": 1798244090595,
+   "step": "intake",
+   "id": "KDEM-A0001-27",
+   "attempt": 1,
+   "result": "duplicate",
+   "message": "1c180b33-9aa9-454a-9afe-f03f9d7729bd",
+   "delivery": 1
+  }
+ ],
+ "records": 1,
+ "executions": [
+  {
+   "name": "KDEM-A0001-27-1",
+   "status": "SUCCEEDED",
+   "events": [
+    {
+     "seconds": 0.0,
+     "event": "ExecutionStarted"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskStateEntered",
+     "state": "Extract"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 2.78,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 2.81,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 2.81,
+     "event": "TaskStateEntered",
+     "state": "Check"
+    },
+    {
+     "seconds": 2.81,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 2.81,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 5.42,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 5.43,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 5.43,
+     "event": "ChoiceStateEntered",
+     "state": "NeedsPerson"
+    },
+    {
+     "seconds": 5.45,
+     "event": "ChoiceStateExited"
+    },
+    {
+     "seconds": 5.45,
+     "event": "TaskStateEntered",
+     "state": "Save"
+    },
+    {
+     "seconds": 5.45,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 5.45,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 7.89,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 7.91,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 7.91,
+     "event": "ExecutionSucceeded"
+    }
+   ]
+  }
+ ],
+ "model_calls": 1,
+ "record": {
+  "records": [
+   {
+    "restriction": "TAKEOFFS,LANDINGS",
+    "label": "ltd",
+    "item_id": "13",
+    "item_type": "runway",
+    "airport": "KDEM",
+    "status": "restricted"
+   },
+   {
+    "restriction": "TAKEOFFS,LANDINGS",
+    "label": "ltd",
+    "item_id": "31",
+    "item_type": "runway",
+    "airport": "KDEM",
+    "status": "restricted"
+   }
+  ],
+  "id": "KDEM-A0001-27",
+  "source": {
+   "bucket": "notices",
+   "key": "notices/clear.json"
+  },
+  "state": "decided",
+  "attempt": 1,
+  "decided_by": "code",
+  "notice": {
+   "start": "2027-01-15T12:00",
+   "number": "A0001/27",
+   "end": "2027-01-15T18:00",
+   "text": "A) KDEM E)RWY 13/31 CLSD DUE WIP",
+   "type": "runway"
+  }
+ },
+ "briefing": {
+  "id": "KDEM-A0001-27",
+  "level": "critical",
+  "role": "departure",
+  "airport": "KDEM",
+  "sentence": "The departure is affected: runway 13 at KDEM is closed or limited for takeoffs and landings.",
+  "text": "A) KDEM E)RWY 13/31 CLSD DUE WIP",
+  "start": "2027-01-15T12:00",
+  "end": "2027-01-15T18:00",
+  "reasons": []
+ }
+}

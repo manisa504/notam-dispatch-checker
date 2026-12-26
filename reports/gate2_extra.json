@@ -1,0 +1,73 @@
+{
+  "source": "reports/gate2.json",
+  "silent_misses": {
+    "rules": {
+      "items": 186,
+      "notices": 93,
+      "share": 0.1572,
+      "interval": [
+        0.1122,
+        0.2082
+      ]
+    },
+    "one_prompt": {
+      "items": 58,
+      "notices": 30,
+      "share": 0.049,
+      "interval": [
+        0.0282,
+        0.0741
+      ]
+    },
+    "pipeline": {
+      "items": 24,
+      "notices": 13,
+      "share": 0.0203,
+      "interval": [
+        0.0078,
+        0.0396
+      ]
+    }
+  },
+  "strict": {
+    "rules": {
+      "caught": 976,
+      "to_person": 0,
+      "missed": 207,
+      "wrong_operation": 21,
+      "missing_operation": 9,
+      "share_missed": 0.175,
+      "interval": [
+        0.1301,
+        0.2223
+      ],
+      "share_to_person": 0.0
+    },
+    "one_prompt": {
+      "caught": 1108,
+      "to_person": 0,
+      "missed": 75,
+      "wrong_operation": 17,
+      "missing_operation": 17,
+      "share_missed": 0.0634,
+      "interval": [
+        0.0403,
+        0.0908
+      ],
+      "share_to_person": 0.0
+    },
+    "pipeline": {
+      "caught": 820,
+      "to_person": 322,
+      "missed": 41,
+      "wrong_operation": 17,
+      "missing_operation": 17,
+      "share_missed": 0.0347,
+      "interval": [
+        0.0182,
+        0.0553
+      ],
+      "share_to_person": 0.2722
+    }
+  }
+}

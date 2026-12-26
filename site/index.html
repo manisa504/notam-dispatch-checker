@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'">
+<title>NOTAM Dispatch Checker</title>
+<meta name="description" content="A research demo that reads airport and airspace notices, matches them to a flight with plain code, and sends unclear notices to a person.">
+<meta property="og:title" content="NOTAM Dispatch Checker">
+<meta property="og:description" content="One line of coded text can close a runway. This research demo finds the lines that affect a flight.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="media/poster.jpg">
+<meta name="theme-color" content="#0d0c09">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="page.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the story</a>
+
+<nav id="greens" aria-label="Sections">
+  <a href="#notices">Notices</a>
+  <a href="#reading">Reading</a>
+  <a href="#film">Film</a>
+  <a href="#result">Result</a>
+  <a href="#outage">Outage</a>
+  <a href="#design">Design</a>
+  <a href="#failures">Failures</a>
+  <a href="#limits">Limits</a>
+</nav>
+
+<header id="hero" class="night">
+  <video class="fill" autoplay muted loop playsinline poster="media/runway.webp" aria-hidden="true" tabindex="-1">
+    <source src="media/runway-phone.mp4" type="video/mp4" media="(max-width: 700px)">
+    <source src="media/runway.mp4" type="video/mp4">
+  </video>
+  <div class="shade"></div>
+  <p class="brand">NOTAM Dispatch Checker</p>
+  <div class="hero-text">
+    <h1>One of these runways is closed tonight.</h1>
+    <p class="notice" id="typed"><span class="visible">A) KCVG E)RWY 18C/36C CLSD DUE WIP</span></p>
+    <p class="lead">This line is the only warning. A flight dispatcher has to find it among pages of notices that do not matter.</p>
+    <p class="actions"><a class="button" href="https://notam-dispatch-checker.vercel.app">Try the demo</a> <a class="button quiet" href="#film">Watch the film</a></p>
+  </div>
+  <p class="small">This is a research demo and not an operational aviation tool. The picture is made with AI, and the notice is invented.</p>
+  <button class="pause" type="button" hidden>Pause the background</button>
+</header>
+
+<main id="main">
+<section id="notices" class="night">
+  <div class="wrap">
+    <h2><span id="hit-count" class="number">3</span> of these <span class="number">234</span> notices matter to <span id="hit-flight">DEMO126</span>.</h2>
+    <p class="intro">Notices to pilots are written in clipped capital letters. They cover closed runways, closed taxiways, mowing, birds and changed opening hours. Choose a flight, and the matcher finds the lines that affect it.</p>
+    <div class="flights" id="flights" role="group" aria-label="Flight"></div>
+  </div>
+  <div id="wall" aria-hidden="true"></div>
+  <div class="wrap">
+    <ul id="hits" aria-live="polite"></ul>
+    <p class="small">Every flight and notice is invented, and the airports are real. The matcher works here from written answers, so this picture says nothing about the accuracy of the model. <span class="phone-only">A small screen shows only part of the 234 notices.</span></p>
+  </div>
+</section>
+
+<section id="reading" class="night">
+  <div class="wrap story">
+    <div class="stage" aria-hidden="true">
+      <div class="stage-top"><span id="stage-name">Extract</span><span id="stage-clock">0.00 s</span></div>
+      <p class="stage-notice" id="stage-a"><span>A) </span><b class="airport">KCVG</b><span> E)RWY </span><b class="item">18C</b><span>/</span><b class="item">36C</b><span> </span><b class="status">CLSD</b><span> DUE WIP</span></p>
+      <p class="stage-notice" id="stage-b"><span>A) </span><b class="airport">KSTL</b><span> E)RWY </span><b class="item">12R</b><span>/</span><b class="item">30L</b><span> </span><b class="status">CLSD</b><span> </span><b class="doubt">EXC XNG</b></p>
+      <div class="panels">
+        <dl class="panel fields"><div class="airport"><dt>Airport</dt><dd>KCVG</dd></div><div class="item"><dt>Runway</dt><dd>18C and 36C</dd></div><div class="status"><dt>Status</dt><dd>restricted</dd></div><div class="applies"><dt>Applies to</dt><dd>takeoffs, landings</dd></div></dl>
+        <ul class="panel checks"><li>KCVG is a real airport.</li><li>KCVG has a runway 18C.</li><li>KCVG has a runway 36C.</li><li>The keyword rules agree with the model.</li></ul>
+        <div class="panel match">
+          <div class="hours"><i class="closed"><span>Runway 18C is closed</span></i><i class="leaves"><span>DEMO101 leaves</span></i></div>
+          <div class="scale"><span>10:00</span><span>12:00</span><span>14:00</span><span>16:00</span><span>18:00</span><span>20:00</span></div>
+          <p><strong class="tag critical">Critical</strong> The departure is affected: runway 18C at KCVG is closed or limited for takeoffs and landings.</p>
+        </div>
+        <div class="panel wait"><p><strong class="tag undecided">Undecided</strong> A dispatcher must read the original text.</p><p>The model limited one operation, and the keyword rules did not find the same one.</p></div>
+      </div>
+    </div>
+    <div class="steps">
+      <h2>One notice becomes one clear sentence.</h2>
+      <div class="step" data-step="0"><h3>The model reads the text.</h3><p>Claude Haiku 4.5 on Amazon Bedrock turns the line into typed fields. It names the airport, the runways, the status and the operations. It does nothing else.</p><p class="time" data-time="0"></p></div>
+      <div class="step" data-step="1"><h3>Plain code checks every field.</h3><p>Python looks up the airport and each runway in public data. Simple keyword rules read the same line again. If the two readings differ, the notice goes to a person.</p><p class="time" data-time="1"></p></div>
+      <div class="step" data-step="2"><h3>Plain code matches it to the flight.</h3><p>The matcher compares airports, runways, taxiways and times. It then writes a fixed sentence, so the model never writes to the dispatcher.</p></div>
+      <div class="step" data-step="3"><h3>An unclear notice waits for a person.</h3><p>AWS Step Functions pauses the run for that one notice. The briefing keeps it in view as undecided until the dispatcher settles it.</p><p class="time" data-time="3"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="dawn" class="night">
+  <video class="fill" muted loop playsinline preload="none" poster="media/dawn.webp" aria-hidden="true" tabindex="-1"><source src="media/dawn.mp4" type="video/mp4"></video>
+  <div class="shade"></div>
+  <div class="wrap">
+    <h2>By morning, the briefing is three lines long.</h2>
+    <ol class="briefing">
+      <li><strong class="tag critical">Critical</strong> The departure is affected: runway 20C at KBNA is closed or limited for takeoffs and landings.</li>
+      <li><strong class="tag undecided">Undecided</strong> This notice for KSTL is undecided. A dispatcher must read the original text.</li>
+      <li><strong class="tag major">Major</strong> The alternate is affected: airport KMCI is closed or limited for takeoffs and landings.</li>
+    </ol>
+    <p><a class="button" href="https://notam-dispatch-checker.vercel.app">Settle the undecided notice in the demo</a></p>
+    <p class="small">This is the stored briefing for the invented flight DEMO126. The picture is made with AI.</p>
+  </div>
+</section>
+
+<section id="film">
+  <div class="wrap">
+    <h2>Watch the project in one minute.</h2>
+    <video id="movie" controls playsinline preload="none" poster="media/poster.jpg" width="1920" height="1080"><source src="media/notam.mp4" type="video/mp4"><track kind="captions" src="media/captions.vtt" srclang="en" label="English"></video>
+    <p class="small">The captions are part of the picture. The voice is a stock voice from ElevenLabs, and the moving illustrations are made with AI. The screens come from the public demo.</p>
+  </div>
+</section>
+
+<section id="result">
+  <div class="wrap">
+    <h2>The pipeline missed 3.5% of restrictions silently and sent 27.2% to a person.</h2>
+    <p class="intro">Each square is one of 1,183 restrictions in 1,000 held out notices. A restriction is any label that closes or limits a runway, a taxiway or an airport. The test ran once.</p>
+    <div class="methods" id="methods" role="group" aria-label="Method">
+      <button type="button" data-method="rules">Keyword rules</button>
+      <button type="button" data-method="one_prompt">One prompt</button>
+      <button type="button" data-method="pipeline" aria-pressed="true">Full pipeline</button>
+    </div>
+    <div class="score">
+      <canvas id="squares" role="img" aria-label="1,183 squares in the colors of the three outcomes. The table below holds the same numbers."></canvas>
+      <dl id="outcomes" aria-live="polite">
+        <div class="missed"><dt>Missed silently</dt><dd><b data-share="missed">3.5%</b> <span data-count="missed">41</span></dd></div>
+        <div class="to_person"><dt>Sent to a person</dt><dd><b data-share="to_person">27.2%</b> <span data-count="to_person">322</span></dd></div>
+        <div class="caught"><dt>Caught without help</dt><dd><b data-share="caught">69.3%</b> <span data-count="caught">820</span></dd></div>
+      </dl>
+    </div>
+    <p class="limit">This score belongs to the version before the later checks. Those checks have not been tested on unseen notices, so this page gives no accuracy number for them.</p>
+    <div class="split">
+      <div><h3>One prompt wins on work saved.</h3><p>One prompt caught 93.7% of restrictions without help, and the pipeline caught 69.3%. The pipeline misses fewer because it asks a person more often. It asked about 17.2% of all notices, and 57.6% of those already had a fully correct answer.</p></div>
+      <div><h3>The person is not part of the test.</h3><p>The test counts a notice as sent, and it does not check whether the person reads it correctly. A tired dispatcher could still miss one.</p></div>
+    </div>
+    <div class="table" tabindex="0" role="region" aria-label="Comparison of the three methods"><table>
+      <thead><tr><th scope="col">Method</th><th scope="col">Missed silently</th><th scope="col">Range of 95%</th><th scope="col">Sent to a person</th><th scope="col">Missed, status only</th><th scope="col">Model cost for 1,000 notices</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Full pipeline</th><td>3.5%</td><td>1.8% to 5.5%</td><td>27.2%</td><td>2.0%</td><td>$2.64</td></tr>
+        <tr><th scope="row">One prompt, Claude Haiku 4.5</th><td>6.3%</td><td>4.0% to 9.1%</td><td>0.0%</td><td>4.9%</td><td>$2.64</td></tr>
+        <tr><th scope="row">Keyword rules</th><td>17.5%</td><td>13.0% to 22.2%</td><td>0.0%</td><td>15.7%</td><td>$0</td></tr>
+      </tbody></table></div>
+    <p class="small">The first three number columns use the strict score. It needs the right status and exactly the right operations, which are takeoffs, landings or both. The column for status only ignores the operations. The ranges of the pipeline and of one prompt overlap.</p>
+  </div>
+</section>
+
+<section id="outage">
+  <div class="wrap">
+    <h2>Switch the model off and see what happens to the notice.</h2>
+    <p class="intro">The connection to Bedrock was cut during a live run in AWS on 2026-12-25. This panel plays the recorded times, ten times faster than they happened.</p>
+    <div class="console night" id="console" data-state="ready">
+      <div class="console-top"><p>Notice <b>300</b> <span class="tag" id="record">Waiting</span></p><p class="clock"><span id="clock">0.0</span> s</p></div>
+      <div class="track" id="track"><i id="track-now"></i></div>
+      <p id="told" role="status">The model is ready. The notice has just arrived.</p>
+      <p><button class="button" type="button" id="cut">Switch the model off</button></p>
+    </div>
+    <p class="small">The outage was made by pointing the function at an address where no model answers. A real outage can return other errors. An invented notice was used.</p>
+  </div>
+</section>
+
+<section id="design">
+  <div class="wrap">
+    <h2>Eight diagrams show how it is built.</h2>
+    <p class="intro">The system ran on AWS in us-east-2 with nine Lambda functions, and each function had its own role. It passed 14 of 14 live checks. The stack was then removed to stop its cost, and one command can deploy it again.</p>
+    <div class="tabs" role="tablist" aria-label="Diagrams" id="tabs">
+      <button role="tab" id="t-system" aria-controls="diagram" aria-selected="true" data-file="system">System</button>
+      <button role="tab" id="t-decisions" aria-controls="diagram" aria-selected="false" tabindex="-1" data-file="decisions">Decision flow</button>
+      <button role="tab" id="t-sequence" aria-controls="diagram" aria-selected="false" tabindex="-1" data-file="sequence">Sequence</button>
+      <button role="tab" id="t-states" aria-controls="diagram" aria-selected="false" tabindex="-1" data-file="states">Record states</button>
+      <button role="tab" id="t-data" aria-controls="diagram" aria-selected="false" tabindex="-1" data-file="data">Data lifecycle</button>
+      <button role="tab" id="t-failure" aria-controls="diagram" aria-selected="false" tabindex="-1" data-file="failure">Failure and recovery</button>
+      <button role="tab" id="t-access" aria-controls="diagram" aria-selected="false" tabindex="-1" data-file="access">Access</button>
+      <button role="tab" id="t-delivery" aria-controls="diagram" aria-selected="false" tabindex="-1" data-file="delivery">Delivery</button>
+    </div>
+    <div id="diagram" role="tabpanel" aria-labelledby="t-system" tabindex="0">
+      <button type="button" id="enlarge" aria-label="Enlarge the diagram"><img id="diagram-image" src="diagrams/system.webp" width="2934" height="2096" loading="lazy" alt=""></button>
+      <p id="diagram-text"></p>
+    </div>
+
+    <h2 class="next">Three decisions shaped it, and each one had a cost.</h2>
+    <div class="decisions">
+      <article><h3>The system asks a person when two readings differ.</h3><p>Keyword rules are weak alone, but they fail in other places than the model does. A disagreement between them is a good warning.</p><p class="cost"><b>27.2%</b> of restrictions went to a person, and more than half of the flagged notices needed no help.</p></article>
+      <article><h3>Plain code writes the briefing.</h3><p>The model first explained each notice, and it added facts that the notice did not contain. A fixed sentence now replaces its text.</p><p class="cost"><b>30 of 131</b> accepted explanations were wrong or unsupported. The fixed sentences leave out details such as permission on request.</p></article>
+      <article><h3>The test notices were scored once.</h3><p>The prompt and the rules were frozen before the test. The code refuses to score those notices again, so nobody can tune the system to the test.</p><p class="cost"><b>No number</b> exists for the five checks that were added later, because no unseen labeled notices remain.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="failures">
+  <div class="wrap">
+    <h2>Some of it did not work.</h2>
+    <div class="failures">
+      <article><h3>The model reversed an exception.</h3><p class="notice-line">RWY 17R/35L CLSD EXC LDG</p><p>This text closes the runway for takeoffs and allows landings. The model said that landings were closed. It reversed the operation in three invented notices.</p></article>
+      <article><h3>The model accepted an unreadable notice.</h3><p class="notice-line">A) KIND E)???</p><p>The model called this general information, and no check caught it. The demo still shows this error and names it.</p></article>
+      <article><h3>The first replay moved nothing.</h3><p class="notice-line">COMPLETED, 0 messages</p><p>Amazon SQS reported success six seconds after the message had arrived, but the message stayed in the dead letter queue. The replay script now checks the count and tries again.</p></article>
+      <article><h3>One live check was wrong.</h3><p class="notice-line">12 of 14 passed</p><p>The first full run failed two checks. One of them read the log too early, because log lines arrive about nine seconds late. The second full run passed all 14.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap">
+    <h2>Read these limits before you use the numbers.</h2>
+    <ol class="limits">
+      <li>The labels do not say whether a restriction is full or partial. The results cover both together.</li>
+      <li>The labels contain some errors, and the scores inherit them.</li>
+      <li>The labeled notices have no start or end times. Every flight on this page uses invented times.</li>
+      <li>The 50 invented flights, their rules and their answers were written by the same AI assistant that built the pipeline. Their scores are provisional.</li>
+      <li>The live checks in AWS ran for minutes and used simple notices. They test the workflow and say nothing about accuracy.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="night">
+  <div class="wrap">
+    <h2>Try it on four flights.</h2>
+    <p class="actions"><a class="button" href="https://notam-dispatch-checker.vercel.app">Open the demo</a> <a class="button quiet" href="https://github.com/manisa504/notam-dispatch-checker">Read the code</a></p>
+    <div class="credits">
+      <div><h3>Data</h3><p>The labeled notices come from <a href="https://github.com/Estrellajer/Knots">Knots</a>, which is described in <a href="https://arxiv.org/abs/2511.12630">this paper</a>. Airport and runway names come from <a href="https://ourairports.com/data/">OurAirports</a>, which is in the public domain. This page does not republish the labeled notices.</p></div>
+      <div><h3>Pictures and sound</h3><p>The night and dawn pictures were made with Higgsfield. The voice and the music were made with ElevenLabs. The fonts are B612 and Barlow Condensed under the SIL Open Font License.</p></div>
+      <div><h3>About</h3><p>Manisha Shah built this project with public data only. No agency, airline, airport, data source or employer endorses it. It is a research demo and not an operational aviation tool.</p></div>
+    </div>
+  </div>
+</footer>
+
+<dialog id="zoom" aria-label="Enlarged diagram"><button type="button" id="close">Close</button><div class="scroller" tabindex="0"><img id="zoom-image" alt=""></div></dialog>
+</body>
+</html>

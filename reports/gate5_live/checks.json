@@ -1,0 +1,228 @@
+{
+ "where": "AWS us-east-2, stack NotamDispatchChecker",
+ "date": "2026-12-26",
+ "note": "Every notice and flight is invented.",
+ "passed": 14,
+ "checks": 14,
+ "model_calls": {
+  "run": "live-check-1",
+  "used": 39,
+  "limit": 60
+ },
+ "answered_calls": 14,
+ "tokens": {
+  "input": 25222,
+  "output": 1146
+ },
+ "bedrock_cost_usd": 0.034,
+ "minutes": 10.1,
+ "results": [
+  {
+   "check": "The API refuses a request without a valid sign in",
+   "passed": true,
+   "without_token": [
+    401,
+    401,
+    401
+   ],
+   "changed_token": [
+    401,
+    401,
+    401
+   ]
+  },
+  {
+   "check": "The API answers a signed in user",
+   "passed": true
+  },
+  {
+   "check": "Nobody can sign up",
+   "passed": true
+  },
+  {
+   "check": "The bucket refuses a public read",
+   "passed": true,
+   "status": 403
+  },
+  {
+   "check": "FR 06, AC 03: three deliveries of one notice leave one record and one run",
+   "passed": true,
+   "results": [
+    "new",
+    "duplicate",
+    "duplicate"
+   ],
+   "runs": [
+    {
+     "name": "KCVG-L0301-27-1",
+     "status": "SUCCEEDED"
+    }
+   ],
+   "record": {
+    "state": "decided",
+    "attempt": 1,
+    "error": null,
+    "by": "code"
+   }
+  },
+  {
+   "check": "FR 01, FR 03, FR 07: the model extracts and the briefing shows the notice",
+   "passed": true,
+   "briefing": {
+    "id": "KCVG-L0301-27",
+    "level": "critical",
+    "role": "departure",
+    "airport": "KCVG",
+    "sentence": "The departure is affected: runway 18C at KCVG is closed or limited for takeoffs and landings.",
+    "text": "A) KCVG E)RWY 18C/36C CLSD DUE WIP",
+    "records": [
+     {
+      "airport": "KCVG",
+      "item_type": "runway",
+      "item_id": "18C",
+      "status": "restricted",
+      "restriction": "TAKEOFFS,LANDINGS",
+      "label": "ltd"
+     }
+    ],
+    "start": "2027-01-15T10:00",
+    "end": "2027-01-15T20:00",
+    "reasons": []
+   }
+  },
+  {
+   "check": "FR 04, AC 02: an unclear notice pauses and stays undecided in the briefing",
+   "passed": true,
+   "reasons": [
+    "runway 07 is not listed for KCVG",
+    "runway 25 is not listed for KCVG"
+   ],
+   "run": [
+    {
+     "name": "KCVG-L0302-27-1",
+     "status": "RUNNING"
+    }
+   ]
+  },
+  {
+   "check": "FR 04: a decision through the API resumes the run once",
+   "passed": true,
+   "statuses": {
+    "invalid": 400,
+    "valid": 200,
+    "second": 400
+   },
+   "record": {
+    "state": "decided",
+    "attempt": 1,
+    "error": null,
+    "by": "dispatcher"
+   },
+   "run": [
+    {
+     "name": "KCVG-L0302-27-1",
+     "status": "SUCCEEDED"
+    }
+   ]
+  },
+  {
+   "check": "Twelve notices at once finish with two copies of each function",
+   "passed": true,
+   "states": [
+    "decided",
+    "decided",
+    "decided",
+    "decided",
+    "decided",
+    "decided",
+    "decided",
+    "decided",
+    "decided",
+    "decided",
+    "decided",
+    "decided"
+   ]
+  },
+  {
+   "check": "FR 05: a bad message moves after four deliveries, and the operations view shows it",
+   "passed": true,
+   "deliveries": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "minutes": 4.5,
+   "shown": {
+    "message": "665d718a-f275-4ffe-9162-7decfb45b35a",
+    "file": "notices/300-broken.json",
+    "step": "intake",
+    "deliveries": "4",
+    "error": "BadMessage: The file is not valid JSON.",
+    "sent": 1798246487289
+   }
+  },
+  {
+   "check": "AC 02 limit: no briefing shows the bad message",
+   "passed": true
+  },
+  {
+   "check": "The dead letter alarm goes off",
+   "passed": true,
+   "minutes_after_upload": 7.6
+  },
+  {
+   "check": "FR 05, AC 02: an outage gives four tries, then an undecided notice and a dead letter",
+   "passed": true,
+   "tries_at_seconds": [
+    0.0,
+    6.3,
+    21.5,
+    66.8
+   ],
+   "record": {
+    "state": "failed",
+    "attempt": 1,
+    "error": "BedrockUnavailable: EndpointConnectionError",
+    "by": null
+   },
+   "reasons": [
+    "the workflow stopped: BedrockUnavailable"
+   ],
+   "dead_letters": [
+    {
+     "message": "47386ab3-c2e7-4cb2-a179-e115fc93ee92",
+     "file": "notices/300-outage.json",
+     "step": "workflow",
+     "deliveries": "1",
+     "error": "BedrockUnavailable: EndpointConnectionError",
+     "sent": 1798246805821
+    }
+   ]
+  },
+  {
+   "check": "FR 05: a replay after the outage finishes the same record",
+   "passed": true,
+   "moved_in_each_try": [
+    1
+   ],
+   "record": {
+    "state": "decided",
+    "attempt": 2,
+    "error": null,
+    "by": "code"
+   },
+   "runs": [
+    {
+     "name": "KCVG-L0303-27-2",
+     "status": "SUCCEEDED"
+    },
+    {
+     "name": "KCVG-L0303-27-1",
+     "status": "FAILED"
+    }
+   ],
+   "level": "major"
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "test": "bedrock_outage",
+ "where": "LocalStack on one computer, not AWS",
+ "model_calls_during_outage": 4,
+ "record_during_outage": {
+  "reasons": [
+   "the workflow stopped: BedrockUnavailable"
+  ],
+  "id": "KDEM-A0003-27",
+  "source": {
+   "bucket": "notices",
+   "key": "notices/outage.json"
+  },
+  "state": "failed",
+  "error": "BedrockUnavailable: ServiceUnavailableException",
+  "attempt": 1,
+  "notice": {
+   "start": "2027-01-15T12:00",
+   "number": "A0003/27",
+   "end": "2027-01-15T18:00",
+   "text": "A) KDEM E)TWY G CLSD",
+   "type": "taxiway"
+  }
+ },
+ "briefing_during_outage": {
+  "id": "KDEM-A0003-27",
+  "level": "undecided",
+  "role": "departure",
+  "airport": "KDEM",
+  "sentence": "This notice for KDEM is undecided. A dispatcher must read the original text.",
+  "text": "A) KDEM E)TWY G CLSD",
+  "start": "2027-01-15T12:00",
+  "end": "2027-01-15T18:00",
+  "reasons": [
+   "the workflow stopped: BedrockUnavailable"
+  ]
+ },
+ "dead_letter_queue": [
+  {
+   "message": "add83a8e-6501-4764-983f-a14d6417840e",
+   "body": {
+    "detail": {
+     "bucket": {
+      "name": "notices"
+     },
+     "object": {
+      "key": "notices/outage.json"
+     }
+    }
+   },
+   "error": "BedrockUnavailable: ServiceUnavailableException",
+   "deliveries": "1",
+   "step": "workflow"
+  }
+ ],
+ "executions": [
+  {
+   "name": "KDEM-A0003-27-1",
+   "status": "FAILED",
+   "events": [
+    {
+     "seconds": 0.0,
+     "event": "ExecutionStarted"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskStateEntered",
+     "state": "Extract"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 0.17,
+     "event": "TaskFailed",
+     "error": "BedrockUnavailable"
+    },
+    {
+     "seconds": 1.18,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 1.18,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 1.32,
+     "event": "TaskFailed",
+     "error": "BedrockUnavailable"
+    },
+    {
+     "seconds": 4.33,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 4.33,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 4.46,
+     "event": "TaskFailed",
+     "error": "BedrockUnavailable"
+    },
+    {
+     "seconds": 13.46,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 13.46,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 13.6,
+     "event": "TaskFailed",
+     "error": "BedrockUnavailable"
+    },
+    {
+     "seconds": 13.6,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 13.6,
+     "event": "TaskStateEntered",
+     "state": "MarkFailed"
+    },
+    {
+     "seconds": 13.6,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 13.6,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 16.22,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 16.25,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 16.25,
+     "event": "FailStateEntered",
+     "state": "Failed"
+    },
+    {
+     "seconds": 16.25,
+     "event": "ExecutionFailed",
+     "error": "WorkflowFailed"
+    }
+   ]
+  },
+  {
+   "name": "KDEM-A0003-27-2",
+   "status": "SUCCEEDED",
+   "events": [
+    {
+     "seconds": 0.0,
+     "event": "ExecutionStarted"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskStateEntered",
+     "state": "Extract"
+    },
+    {
+     "seconds": 0.01,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 0.01,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 0.22,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 0.24,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 0.24,
+     "event": "TaskStateEntered",
+     "state": "Check"
+    },
+    {
+     "seconds": 0.24,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 0.24,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 0.32,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 0.33,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 0.33,
+     "event": "ChoiceStateEntered",
+     "state": "NeedsPerson"
+    },
+    {
+     "seconds": 0.34,
+     "event": "ChoiceStateExited"
+    },
+    {
+     "seconds": 0.34,
+     "event": "TaskStateEntered",
+     "state": "Save"
+    },
+    {
+     "seconds": 0.34,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 0.34,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 0.43,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 0.44,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 0.44,
+     "event": "ExecutionSucceeded"
+    }
+   ]
+  }
+ ],
+ "record_after_replay": {
+  "records": [
+   {
+    "restriction": "taxiway_closure",
+    "label": "taxiway_closure",
+    "item_id": "G",
+    "item_type": "taxiway",
+    "airport": "KDEM",
+    "status": "restricted"
+   }
+  ],
+  "id": "KDEM-A0003-27",
+  "source": {
+   "bucket": "notices",
+   "key": "notices/outage.json"
+  },
+  "state": "decided",
+  "attempt": 2,
+  "decided_by": "code",
+  "notice": {
+   "start": "2027-01-15T12:00",
+   "number": "A0003/27",
+   "end": "2027-01-15T18:00",
+   "text": "A) KDEM E)TWY G CLSD",
+   "type": "taxiway"
+  }
+ },
+ "briefing_after_replay": {
+  "id": "KDEM-A0003-27",
+  "level": "major",
+  "role": "departure",
+  "airport": "KDEM",
+  "sentence": "The departure is affected: taxiway G at KDEM is closed or limited.",
+  "text": "A) KDEM E)TWY G CLSD",
+  "start": "2027-01-15T12:00",
+  "end": "2027-01-15T18:00",
+  "reasons": []
+ }
+}

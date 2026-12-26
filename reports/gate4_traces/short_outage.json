@@ -1,0 +1,146 @@
+{
+ "test": "short_outage",
+ "where": "LocalStack on one computer, not AWS",
+ "model_calls": 3,
+ "record": {
+  "records": [
+   {
+    "restriction": "taxiway_closure",
+    "label": "taxiway_closure",
+    "item_id": "G",
+    "item_type": "taxiway",
+    "airport": "KDEM",
+    "status": "restricted"
+   }
+  ],
+  "id": "KDEM-A0005-27",
+  "source": {
+   "bucket": "notices",
+   "key": "notices/short-outage.json"
+  },
+  "state": "decided",
+  "attempt": 1,
+  "decided_by": "code",
+  "notice": {
+   "start": "2027-01-15T12:00",
+   "number": "A0005/27",
+   "end": "2027-01-15T18:00",
+   "text": "A) KDEM E)TWY G CLSD",
+   "type": "taxiway"
+  }
+ },
+ "executions": [
+  {
+   "name": "KDEM-A0005-27-1",
+   "status": "SUCCEEDED",
+   "events": [
+    {
+     "seconds": 0.0,
+     "event": "ExecutionStarted"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskStateEntered",
+     "state": "Extract"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 0.11,
+     "event": "TaskFailed",
+     "error": "BedrockUnavailable"
+    },
+    {
+     "seconds": 1.11,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 1.11,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 1.24,
+     "event": "TaskFailed",
+     "error": "BedrockUnavailable"
+    },
+    {
+     "seconds": 4.24,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 4.24,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 4.37,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 4.39,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 4.39,
+     "event": "TaskStateEntered",
+     "state": "Check"
+    },
+    {
+     "seconds": 4.39,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 4.39,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 4.44,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 4.46,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 4.46,
+     "event": "ChoiceStateEntered",
+     "state": "NeedsPerson"
+    },
+    {
+     "seconds": 4.46,
+     "event": "ChoiceStateExited"
+    },
+    {
+     "seconds": 4.46,
+     "event": "TaskStateEntered",
+     "state": "Save"
+    },
+    {
+     "seconds": 4.46,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 4.46,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 4.53,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 4.54,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 4.54,
+     "event": "ExecutionSucceeded"
+    }
+   ]
+  }
+ ]
+}

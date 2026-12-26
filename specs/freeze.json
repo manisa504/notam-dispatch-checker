@@ -1,0 +1,22 @@
+{
+  "frozen_on": "2026-12-25",
+  "prompt_version": "30043cdf83",
+  "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "files": {
+    "src/notam_checker/bedrock.py": "d89c0fbcbd50b6ff806104e5ba233322951e9f0a8a3f07154483a72aa3f0c444",
+    "src/notam_checker/dataset.py": "bd27e6a20fe44c472c0596917bc20aac9738a9fde0fd9620fa31a23bd06eabb7",
+    "src/notam_checker/explain.py": "1f2d99583cedd670a81c8a4dde5d5ba75e01e6e71a124beb14a410369e57b82c",
+    "src/notam_checker/labeling.py": "0a485aad7d9b4f15a62dfded1edaf87e76510c561d9d20506d2fbf1671ea6e50",
+    "src/notam_checker/matching.py": "424fb35368efeaf022eb57a040c47214cb56ae6d71bf48a936bae72de8de60cb",
+    "src/notam_checker/pipeline.py": "70c02f811662914a7f7d4a4f9544c7cb47a2456e6fd928694d053dae859d53ca",
+    "src/notam_checker/prompt.py": "9c0f5c28d6b1186e606926a504d925e9d60d44ae62c99954074495de0daf9272",
+    "src/notam_checker/rules.py": "f7970fb28e237492581d06531661a77f400374f1aba49992b9f10289cb336f5d",
+    "src/notam_checker/scoring.py": "c0f76672c70b4bf03ff5e5e4fb14cf2b94c13da4c038365daada6dba3ffba337",
+    "src/notam_checker/split.py": "25c45711ca723453836a9658ba6966257f7017618627ede73c94fcbc0f3bc309",
+    "specs/confidence_rule.json": "cfc9760723882680fa1c286df9ee89b1880cb4afdf9b96d07a8599e5d22ae70e"
+  },
+  "reference_data": {
+    "data/raw/airports.csv": "6580b6598505f8965c96f48dd2409a5891d18250860ab2b519ca6466d7b2dc5b",
+    "data/raw/runways.csv": "1c3d2d12f96784f2efd2b749d8134af9f2a4142c908f68bf28ccc9bb9a3e2e7f"
+  }
+}

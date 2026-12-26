@@ -1,0 +1,9 @@
+[
+  {"id": "hook", "seconds": 8, "text": "One of these runways is closed tonight. The only warning is a single line of coded text."},
+  {"id": "pile", "seconds": 8, "text": "Before a flight, a dispatcher can face pages of these notices. Most do not matter. One closed runway does."},
+  {"id": "read", "seconds": 10, "text": "NOTAM Dispatch Checker reads each notice with Claude, on Amazon Bedrock. Then plain code checks every field, and matches it to the flight."},
+  {"id": "doubt", "seconds": 8, "text": "When a notice is unclear, the run stops and a person decides. The doubt stays visible."},
+  {"id": "score", "seconds": 11, "text": "On held out notices, {{missed_silently}} percent of restrictions were missed silently, and {{sent_to_person}} percent went to a person. One prompt alone missed {{one_prompt_missed}} percent."},
+  {"id": "outage", "seconds": 9, "text": "It ran live on AWS. In a simulated outage it tried four times, kept the notice in view, and finished after one replay."},
+  {"id": "end", "seconds": 5, "text": "Built by Manisha Shah. Try the demo."}
+]

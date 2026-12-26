@@ -1,0 +1,431 @@
+{
+ "note": "Real Step Functions histories from AWS on 2026-12-25 (Pacific). Every notice is invented. Seconds count from the start of each run. Notice text, tokens and resource names are left out.",
+ "runs": {
+  "clear": {
+   "name": "KCVG-L0301-27-1",
+   "seconds": 1.26,
+   "events": [
+    {
+     "at": 0.0,
+     "event": "ExecutionStarted"
+    },
+    {
+     "at": 0.02,
+     "event": "TaskStateEntered",
+     "state": "Extract"
+    },
+    {
+     "at": 0.02,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 0.06,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 0.89,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 0.9,
+     "event": "TaskStateExited",
+     "state": "Extract"
+    },
+    {
+     "at": 0.9,
+     "event": "TaskStateEntered",
+     "state": "Check"
+    },
+    {
+     "at": 0.9,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 0.95,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 1.05,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 1.06,
+     "event": "TaskStateExited",
+     "state": "Check"
+    },
+    {
+     "at": 1.06,
+     "event": "ChoiceStateEntered",
+     "state": "NeedsPerson"
+    },
+    {
+     "at": 1.06,
+     "event": "ChoiceStateExited",
+     "state": "NeedsPerson"
+    },
+    {
+     "at": 1.06,
+     "event": "TaskStateEntered",
+     "state": "Save"
+    },
+    {
+     "at": 1.06,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 1.1,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 1.22,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 1.23,
+     "event": "TaskStateExited",
+     "state": "Save"
+    },
+    {
+     "at": 1.26,
+     "event": "ExecutionSucceeded"
+    }
+   ]
+  },
+  "approval": {
+   "name": "KCVG-L0302-27-1",
+   "seconds": 5.34,
+   "events": [
+    {
+     "at": 0.0,
+     "event": "ExecutionStarted"
+    },
+    {
+     "at": 0.02,
+     "event": "TaskStateEntered",
+     "state": "Extract"
+    },
+    {
+     "at": 0.02,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 0.06,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 0.89,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 0.9,
+     "event": "TaskStateExited",
+     "state": "Extract"
+    },
+    {
+     "at": 0.9,
+     "event": "TaskStateEntered",
+     "state": "Check"
+    },
+    {
+     "at": 0.9,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 0.95,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 1.08,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 1.09,
+     "event": "TaskStateExited",
+     "state": "Check"
+    },
+    {
+     "at": 1.09,
+     "event": "ChoiceStateEntered",
+     "state": "NeedsPerson"
+    },
+    {
+     "at": 1.09,
+     "event": "ChoiceStateExited",
+     "state": "NeedsPerson"
+    },
+    {
+     "at": 1.09,
+     "event": "TaskStateEntered",
+     "state": "WaitForDispatcher"
+    },
+    {
+     "at": 1.09,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 1.15,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 2.11,
+     "event": "TaskSubmitted"
+    },
+    {
+     "at": 5.11,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 5.12,
+     "event": "TaskStateExited",
+     "state": "WaitForDispatcher"
+    },
+    {
+     "at": 5.12,
+     "event": "TaskStateEntered",
+     "state": "Save"
+    },
+    {
+     "at": 5.12,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 5.17,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 5.29,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 5.3,
+     "event": "TaskStateExited",
+     "state": "Save"
+    },
+    {
+     "at": 5.34,
+     "event": "ExecutionSucceeded"
+    }
+   ]
+  },
+  "outage": {
+   "name": "KCVG-L0303-27-1",
+   "seconds": 68.39,
+   "events": [
+    {
+     "at": 0.0,
+     "event": "ExecutionStarted"
+    },
+    {
+     "at": 0.02,
+     "event": "TaskStateEntered",
+     "state": "Extract"
+    },
+    {
+     "at": 0.02,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 0.06,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 1.21,
+     "event": "TaskFailed",
+     "error": "BedrockUnavailable"
+    },
+    {
+     "at": 6.26,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 6.3,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 6.49,
+     "event": "TaskFailed",
+     "error": "BedrockUnavailable"
+    },
+    {
+     "at": 21.54,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 21.58,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 21.79,
+     "event": "TaskFailed",
+     "error": "BedrockUnavailable"
+    },
+    {
+     "at": 66.84,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 66.89,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 67.09,
+     "event": "TaskFailed",
+     "error": "BedrockUnavailable"
+    },
+    {
+     "at": 67.1,
+     "event": "TaskStateExited",
+     "state": "Extract"
+    },
+    {
+     "at": 67.1,
+     "event": "TaskStateEntered",
+     "state": "MarkFailed"
+    },
+    {
+     "at": 67.1,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 67.14,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 68.34,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 68.36,
+     "event": "TaskStateExited",
+     "state": "MarkFailed"
+    },
+    {
+     "at": 68.36,
+     "event": "FailStateEntered",
+     "state": "Failed"
+    },
+    {
+     "at": 68.39,
+     "event": "ExecutionFailed",
+     "error": "WorkflowFailed"
+    }
+   ]
+  },
+  "replay": {
+   "name": "KCVG-L0303-27-2",
+   "seconds": 4.48,
+   "events": [
+    {
+     "at": 0.0,
+     "event": "ExecutionStarted"
+    },
+    {
+     "at": 0.02,
+     "event": "TaskStateEntered",
+     "state": "Extract"
+    },
+    {
+     "at": 0.02,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 0.06,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 1.89,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 1.9,
+     "event": "TaskStateExited",
+     "state": "Extract"
+    },
+    {
+     "at": 1.9,
+     "event": "TaskStateEntered",
+     "state": "Check"
+    },
+    {
+     "at": 1.9,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 1.93,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 3.79,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 3.81,
+     "event": "TaskStateExited",
+     "state": "Check"
+    },
+    {
+     "at": 3.81,
+     "event": "ChoiceStateEntered",
+     "state": "NeedsPerson"
+    },
+    {
+     "at": 3.81,
+     "event": "ChoiceStateExited",
+     "state": "NeedsPerson"
+    },
+    {
+     "at": 3.81,
+     "event": "TaskStateEntered",
+     "state": "Save"
+    },
+    {
+     "at": 3.81,
+     "event": "TaskScheduled"
+    },
+    {
+     "at": 3.85,
+     "event": "TaskStarted"
+    },
+    {
+     "at": 4.43,
+     "event": "TaskSucceeded"
+    },
+    {
+     "at": 4.45,
+     "event": "TaskStateExited",
+     "state": "Save"
+    },
+    {
+     "at": 4.48,
+     "event": "ExecutionSucceeded"
+    }
+   ]
+  }
+ },
+ "resources": {
+  "AWS::ApiGatewayV2::Api": 1,
+  "AWS::ApiGatewayV2::Authorizer": 1,
+  "AWS::ApiGatewayV2::Integration": 3,
+  "AWS::ApiGatewayV2::Route": 3,
+  "AWS::ApiGatewayV2::Stage": 1,
+  "AWS::CloudWatch::Alarm": 1,
+  "AWS::Cognito::UserPool": 1,
+  "AWS::Cognito::UserPoolClient": 1,
+  "AWS::DynamoDB::Table": 2,
+  "AWS::Events::Rule": 1,
+  "AWS::IAM::Policy": 10,
+  "AWS::IAM::Role": 10,
+  "AWS::Lambda::EventInvokeConfig": 9,
+  "AWS::Lambda::EventSourceMapping": 1,
+  "AWS::Lambda::Function": 9,
+  "AWS::Lambda::Permission": 3,
+  "AWS::Logs::LogGroup": 9,
+  "AWS::S3::Bucket": 1,
+  "AWS::S3::BucketPolicy": 1,
+  "AWS::SNS::Topic": 1,
+  "AWS::SNS::TopicPolicy": 1,
+  "AWS::SQS::Queue": 2,
+  "AWS::SQS::QueuePolicy": 2,
+  "AWS::StepFunctions::StateMachine": 1
+ }
+}

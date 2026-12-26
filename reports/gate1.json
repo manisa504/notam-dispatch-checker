@@ -1,0 +1,1011 @@
+{
+  "gate": 1,
+  "split": "validation",
+  "notices": 349,
+  "prompt_version": "30043cdf83",
+  "passed": true,
+  "methods": {
+    "rules": {
+      "scores": {
+        "all": {
+          "notices": 349,
+          "items": 593,
+          "identifier_recall": 0.9545,
+          "identifier_precision": 0.9325,
+          "status_accuracy_on_found_items": 0.9647,
+          "restriction_accuracy_on_found_items": 0.917,
+          "exact_match": 0.8516,
+          "notices_fully_correct": 0.8195,
+          "restrictions": 430,
+          "restrictions_caught": 387,
+          "restrictions_missed": 43,
+          "restriction_recall": 0.9,
+          "restriction_recall_interval": [
+            0.8621,
+            0.9341
+          ],
+          "false_restrictions": 41
+        },
+        "airport": {
+          "notices": 187,
+          "items": 187,
+          "identifier_recall": 1.0,
+          "identifier_precision": 1.0,
+          "status_accuracy_on_found_items": 0.9412,
+          "restriction_accuracy_on_found_items": 0.9733,
+          "exact_match": 0.9251,
+          "notices_fully_correct": 0.9251,
+          "restrictions": 59,
+          "restrictions_caught": 48,
+          "restrictions_missed": 11,
+          "restriction_recall": 0.8136,
+          "restriction_recall_interval": [
+            0.7119,
+            0.8983
+          ],
+          "false_restrictions": 0
+        },
+        "runway": {
+          "notices": 93,
+          "items": 178,
+          "identifier_recall": 0.9888,
+          "identifier_precision": 0.9832,
+          "status_accuracy_on_found_items": 0.9489,
+          "restriction_accuracy_on_found_items": 0.9318,
+          "exact_match": 0.8933,
+          "notices_fully_correct": 0.871,
+          "restrictions": 143,
+          "restrictions_caught": 136,
+          "restrictions_missed": 7,
+          "restriction_recall": 0.951,
+          "restriction_recall_interval": [
+            0.8966,
+            0.9865
+          ],
+          "false_restrictions": 3
+        },
+        "taxiway": {
+          "notices": 69,
+          "items": 228,
+          "identifier_recall": 0.8904,
+          "identifier_precision": 0.8423,
+          "status_accuracy_on_found_items": 1.0,
+          "restriction_accuracy_on_found_items": 0.8522,
+          "exact_match": 0.7588,
+          "notices_fully_correct": 0.4638,
+          "restrictions": 228,
+          "restrictions_caught": 203,
+          "restrictions_missed": 25,
+          "restriction_recall": 0.8904,
+          "restriction_recall_interval": [
+            0.8349,
+            0.9375
+          ],
+          "false_restrictions": 38
+        }
+      },
+      "common_errors": [
+        {
+          "error": "taxiway: item added",
+          "count": 38,
+          "examples": [
+            {
+              "notice": "taxiway:WSJC_A0828/24",
+              "item": "F36"
+            },
+            {
+              "notice": "taxiway:VECF_A0441/24",
+              "item": "C"
+            },
+            {
+              "notice": "taxiway:ULLL_A1314/24",
+              "item": "C"
+            }
+          ]
+        },
+        {
+          "error": "taxiway: different section text",
+          "count": 29,
+          "examples": [
+            {
+              "notice": "taxiway:WSJC_A0828/24",
+              "item": "R3"
+            },
+            {
+              "notice": "taxiway:VTBB_A0759/24",
+              "item": "G"
+            },
+            {
+              "notice": "taxiway:VECF_A0441/24",
+              "item": "A"
+            }
+          ]
+        },
+        {
+          "error": "taxiway: item not returned",
+          "count": 25,
+          "examples": [
+            {
+              "notice": "taxiway:WMFC_A1177/24",
+              "item": "U3C"
+            },
+            {
+              "notice": "taxiway:VTBB_A0759/24",
+              "item": "H2"
+            },
+            {
+              "notice": "taxiway:RJJJ_E1114/24",
+              "item": "B11"
+            }
+          ]
+        },
+        {
+          "error": "runway: wrong operations",
+          "count": 12,
+          "examples": [
+            {
+              "notice": "runway:OEJD_A0528/24",
+              "item": "34R"
+            },
+            {
+              "notice": "runway:VOMF_A0655/24",
+              "item": "28"
+            },
+            {
+              "notice": "runway:YMMM_H1759/24",
+              "item": "28"
+            }
+          ]
+        },
+        {
+          "error": "airport: status restricted read as information",
+          "count": 8,
+          "examples": [
+            {
+              "notice": "airport:LFRR_C0782/24",
+              "item": "LFRQ"
+            },
+            {
+              "notice": "airport:ESAA_A0420/24",
+              "item": "ESKN"
+            },
+            {
+              "notice": "airport:ENOR_A1710/24",
+              "item": "ENOL"
+            }
+          ]
+        },
+        {
+          "error": "airport: wrong operations",
+          "count": 5,
+          "examples": [
+            {
+              "notice": "airport:UNNT_A1670/24",
+              "item": "UNTT"
+            },
+            {
+              "notice": "airport:UIII_A1952/24",
+              "item": "UIBB"
+            },
+            {
+              "notice": "airport:UHMM_A1649/24",
+              "item": "UHPP"
+            }
+          ]
+        },
+        {
+          "error": "runway: item added",
+          "count": 3,
+          "examples": [
+            {
+              "notice": "runway:EGTT_A1576/24",
+              "item": "ALL"
+            },
+            {
+              "notice": "runway:OIIX_A0950/24",
+              "item": "09L"
+            }
+          ]
+        },
+        {
+          "error": "runway: status restricted read as information",
+          "count": 3,
+          "examples": [
+            {
+              "notice": "runway:OEJD_A0528/24",
+              "item": "34R"
+            },
+            {
+              "notice": "runway:LFMM_A1332/24",
+              "item": "13L"
+            }
+          ]
+        },
+        {
+          "error": "airport: status restricted read as open",
+          "count": 3,
+          "examples": [
+            {
+              "notice": "airport:UWWW_A1836/24",
+              "item": "UWOR"
+            },
+            {
+              "notice": "airport:UEEE_A1336/24",
+              "item": "UEEE"
+            },
+            {
+              "notice": "airport:EGTT_C1446/24",
+              "item": "EGNH"
+            }
+          ]
+        },
+        {
+          "error": "runway: item not returned",
+          "count": 2,
+          "examples": [
+            {
+              "notice": "runway:EGTT_A1576/24",
+              "item": "23"
+            }
+          ]
+        }
+      ]
+    },
+    "haiku-4.5": {
+      "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "scores": {
+        "all": {
+          "notices": 349,
+          "items": 593,
+          "identifier_recall": 0.9831,
+          "identifier_precision": 0.9782,
+          "status_accuracy_on_found_items": 0.9674,
+          "restriction_accuracy_on_found_items": 0.9211,
+          "exact_match": 0.8752,
+          "notices_fully_correct": 0.8395,
+          "restrictions": 430,
+          "restrictions_caught": 414,
+          "restrictions_missed": 16,
+          "restriction_recall": 0.9628,
+          "restriction_recall_interval": [
+            0.9268,
+            0.9902
+          ],
+          "false_restrictions": 12
+        },
+        "airport": {
+          "notices": 187,
+          "items": 187,
+          "identifier_recall": 1.0,
+          "identifier_precision": 1.0,
+          "status_accuracy_on_found_items": 0.9305,
+          "restriction_accuracy_on_found_items": 0.984,
+          "exact_match": 0.9198,
+          "notices_fully_correct": 0.9198,
+          "restrictions": 59,
+          "restrictions_caught": 57,
+          "restrictions_missed": 2,
+          "restriction_recall": 0.9661,
+          "restriction_recall_interval": [
+            0.9153,
+            1.0
+          ],
+          "false_restrictions": 1
+        },
+        "runway": {
+          "notices": 93,
+          "items": 178,
+          "identifier_recall": 1.0,
+          "identifier_precision": 0.978,
+          "status_accuracy_on_found_items": 0.9663,
+          "restriction_accuracy_on_found_items": 0.9551,
+          "exact_match": 0.9213,
+          "notices_fully_correct": 0.871,
+          "restrictions": 143,
+          "restrictions_caught": 139,
+          "restrictions_missed": 4,
+          "restriction_recall": 0.972,
+          "restriction_recall_interval": [
+            0.9362,
+            1.0
+          ],
+          "false_restrictions": 2
+        },
+        "taxiway": {
+          "notices": 69,
+          "items": 228,
+          "identifier_recall": 0.9561,
+          "identifier_precision": 0.9604,
+          "status_accuracy_on_found_items": 1.0,
+          "restriction_accuracy_on_found_items": 0.8394,
+          "exact_match": 0.8026,
+          "notices_fully_correct": 0.5797,
+          "restrictions": 228,
+          "restrictions_caught": 218,
+          "restrictions_missed": 10,
+          "restriction_recall": 0.9561,
+          "restriction_recall_interval": [
+            0.8921,
+            0.9959
+          ],
+          "false_restrictions": 9
+        }
+      },
+      "failed_answers": {},
+      "cost_usd": 0.9413,
+      "cost_usd_per_1000_notices": 2.7,
+      "seconds_median": 2.76,
+      "seconds_95th_percentile": 26.91,
+      "common_errors": [
+        {
+          "error": "taxiway: different section text",
+          "count": 33,
+          "examples": [
+            {
+              "notice": "taxiway:VTBB_A0759/24",
+              "item": "T10"
+            },
+            {
+              "notice": "taxiway:VECF_A0441/24",
+              "item": "A"
+            },
+            {
+              "notice": "taxiway:ULLL_A1314/24",
+              "item": "A"
+            }
+          ]
+        },
+        {
+          "error": "taxiway: item not returned",
+          "count": 10,
+          "examples": [
+            {
+              "notice": "taxiway:RJJJ_E1315/24",
+              "item": "B9"
+            },
+            {
+              "notice": "taxiway:OEJD_A0521/24",
+              "item": "TWY S1 - TWY F"
+            },
+            {
+              "notice": "taxiway:LLLL_A0216/24",
+              "item": "M/M1"
+            }
+          ]
+        },
+        {
+          "error": "airport: status open read as information",
+          "count": 10,
+          "examples": [
+            {
+              "notice": "airport:WIIF_B0557/24",
+              "item": "WIEE"
+            },
+            {
+              "notice": "airport:WAAF_B0554/24",
+              "item": "WATT"
+            },
+            {
+              "notice": "airport:WAAF_B0442/24",
+              "item": "WAHI"
+            }
+          ]
+        },
+        {
+          "error": "taxiway: item added",
+          "count": 9,
+          "examples": [
+            {
+              "notice": "taxiway:WSJC_A0828/24",
+              "item": "T WITH T5"
+            },
+            {
+              "notice": "taxiway:RJJJ_E1315/24",
+              "item": "T"
+            },
+            {
+              "notice": "taxiway:OEJD_A0521/24",
+              "item": "S1 WITH F"
+            }
+          ]
+        },
+        {
+          "error": "runway: wrong operations",
+          "count": 8,
+          "examples": [
+            {
+              "notice": "runway:KZAU_A6332/24",
+              "item": "22R"
+            },
+            {
+              "notice": "runway:OEJD_A0528/24",
+              "item": "34R"
+            },
+            {
+              "notice": "runway:NZZC_B1204/24",
+              "item": "15"
+            }
+          ]
+        },
+        {
+          "error": "runway: status restricted read as information",
+          "count": 4,
+          "examples": [
+            {
+              "notice": "runway:VTBB_A0516/24",
+              "item": "22"
+            },
+            {
+              "notice": "runway:VTBB_A0517/24",
+              "item": "22"
+            },
+            {
+              "notice": "runway:YMMM_H1759/24",
+              "item": "28"
+            }
+          ]
+        },
+        {
+          "error": "runway: item added",
+          "count": 4,
+          "examples": [
+            {
+              "notice": "runway:YBBB_J1250/24",
+              "item": "A6"
+            },
+            {
+              "notice": "runway:OIIX_A0950/24",
+              "item": "09L"
+            }
+          ]
+        },
+        {
+          "error": "airport: wrong operations",
+          "count": 3,
+          "examples": [
+            {
+              "notice": "airport:UNNT_A1670/24",
+              "item": "UNTT"
+            },
+            {
+              "notice": "airport:UIII_A1952/24",
+              "item": "UIBB"
+            },
+            {
+              "notice": "airport:UHMM_A1649/24",
+              "item": "UHPP"
+            }
+          ]
+        },
+        {
+          "error": "runway: status open read as information",
+          "count": 2,
+          "examples": [
+            {
+              "notice": "runway:EPWW_F1490/24",
+              "item": "11"
+            }
+          ]
+        },
+        {
+          "error": "taxiway: wrong taxiway label",
+          "count": 2,
+          "examples": [
+            {
+              "notice": "taxiway:RCAA_A0442/24",
+              "item": "Q7"
+            },
+            {
+              "notice": "taxiway:EHAA_M0963/24",
+              "item": "C4"
+            }
+          ]
+        }
+      ]
+    },
+    "nova-2-lite": {
+      "model_id": "us.amazon.nova-2-lite-v1:0",
+      "scores": {
+        "all": {
+          "notices": 349,
+          "items": 593,
+          "identifier_recall": 0.9578,
+          "identifier_precision": 0.942,
+          "status_accuracy_on_found_items": 0.9771,
+          "restriction_accuracy_on_found_items": 0.9296,
+          "exact_match": 0.8685,
+          "notices_fully_correct": 0.8338,
+          "restrictions": 430,
+          "restrictions_caught": 400,
+          "restrictions_missed": 30,
+          "restriction_recall": 0.9302,
+          "restriction_recall_interval": [
+            0.897,
+            0.9595
+          ],
+          "false_restrictions": 35
+        },
+        "airport": {
+          "notices": 187,
+          "items": 187,
+          "identifier_recall": 0.9947,
+          "identifier_precision": 0.9947,
+          "status_accuracy_on_found_items": 0.957,
+          "restriction_accuracy_on_found_items": 0.9839,
+          "exact_match": 0.9358,
+          "notices_fully_correct": 0.9358,
+          "restrictions": 59,
+          "restrictions_caught": 54,
+          "restrictions_missed": 5,
+          "restriction_recall": 0.9153,
+          "restriction_recall_interval": [
+            0.8305,
+            0.9661
+          ],
+          "false_restrictions": 4
+        },
+        "runway": {
+          "notices": 93,
+          "items": 178,
+          "identifier_recall": 1.0,
+          "identifier_precision": 0.957,
+          "status_accuracy_on_found_items": 0.9719,
+          "restriction_accuracy_on_found_items": 0.9663,
+          "exact_match": 0.9382,
+          "notices_fully_correct": 0.8925,
+          "restrictions": 143,
+          "restrictions_caught": 142,
+          "restrictions_missed": 1,
+          "restriction_recall": 0.993,
+          "restriction_recall_interval": [
+            0.9787,
+            1.0
+          ],
+          "false_restrictions": 5
+        },
+        "taxiway": {
+          "notices": 69,
+          "items": 228,
+          "identifier_recall": 0.8947,
+          "identifier_precision": 0.887,
+          "status_accuracy_on_found_items": 1.0,
+          "restriction_accuracy_on_found_items": 0.848,
+          "exact_match": 0.7588,
+          "notices_fully_correct": 0.4783,
+          "restrictions": 228,
+          "restrictions_caught": 204,
+          "restrictions_missed": 24,
+          "restriction_recall": 0.8947,
+          "restriction_recall_interval": [
+            0.8384,
+            0.9406
+          ],
+          "false_restrictions": 26
+        }
+      },
+      "failed_answers": {},
+      "cost_usd": 0.3306,
+      "cost_usd_per_1000_notices": 0.95,
+      "seconds_median": 0.71,
+      "seconds_95th_percentile": 3.13,
+      "common_errors": [
+        {
+          "error": "taxiway: different section text",
+          "count": 30,
+          "examples": [
+            {
+              "notice": "taxiway:VTBB_A0759/24",
+              "item": "H2"
+            },
+            {
+              "notice": "taxiway:VECF_A0441/24",
+              "item": "A"
+            },
+            {
+              "notice": "taxiway:ULLL_A1314/24",
+              "item": "A"
+            }
+          ]
+        },
+        {
+          "error": "taxiway: item added",
+          "count": 26,
+          "examples": [
+            {
+              "notice": "taxiway:WSJC_A0828/24",
+              "item": "T WITH T5"
+            },
+            {
+              "notice": "taxiway:VTBB_A0759/24",
+              "item": "H2"
+            },
+            {
+              "notice": "taxiway:VHHK_A0263/24",
+              "item": "J"
+            }
+          ]
+        },
+        {
+          "error": "taxiway: item not returned",
+          "count": 24,
+          "examples": [
+            {
+              "notice": "taxiway:WMFC_A1177/24",
+              "item": "U3C"
+            },
+            {
+              "notice": "taxiway:VTBB_A0759/24",
+              "item": "T10"
+            },
+            {
+              "notice": "taxiway:VHHK_A0263/24",
+              "item": "J3"
+            }
+          ]
+        },
+        {
+          "error": "runway: item added",
+          "count": 8,
+          "examples": [
+            {
+              "notice": "runway:OIIX_A0773/24",
+              "item": "11L"
+            },
+            {
+              "notice": "runway:NZZC_B1204/24",
+              "item": "15"
+            },
+            {
+              "notice": "runway:EPWW_B1212/24",
+              "item": "26"
+            }
+          ]
+        },
+        {
+          "error": "runway: wrong operations",
+          "count": 6,
+          "examples": [
+            {
+              "notice": "runway:KZLA_A0198/24",
+              "item": "13R"
+            },
+            {
+              "notice": "runway:OEJD_A0528/24",
+              "item": "34R"
+            },
+            {
+              "notice": "runway:VOMF_A0655/24",
+              "item": "28"
+            }
+          ]
+        },
+        {
+          "error": "airport: wrong operations",
+          "count": 3,
+          "examples": [
+            {
+              "notice": "airport:UNNT_A1670/24",
+              "item": "UNTT"
+            },
+            {
+              "notice": "airport:UIII_A1952/24",
+              "item": "UIBB"
+            },
+            {
+              "notice": "airport:UHMM_A1649/24",
+              "item": "UHPP"
+            }
+          ]
+        },
+        {
+          "error": "airport: status restricted read as information",
+          "count": 3,
+          "examples": [
+            {
+              "notice": "airport:LFRR_C0782/24",
+              "item": "LFRQ"
+            },
+            {
+              "notice": "airport:LFBB_A1242/24",
+              "item": "LFBH"
+            },
+            {
+              "notice": "airport:EBBU_A0706/24",
+              "item": "ELLX"
+            }
+          ]
+        },
+        {
+          "error": "runway: status information read as open",
+          "count": 2,
+          "examples": [
+            {
+              "notice": "runway:OIIX_A0950/24",
+              "item": "27L"
+            }
+          ]
+        },
+        {
+          "error": "runway: status open read as information",
+          "count": 2,
+          "examples": [
+            {
+              "notice": "runway:EPWW_F1490/24",
+              "item": "11"
+            }
+          ]
+        },
+        {
+          "error": "airport: status information read as restricted",
+          "count": 2,
+          "examples": [
+            {
+              "notice": "airport:EHAA_B0272/24",
+              "item": "EHTE"
+            },
+            {
+              "notice": "airport:EBBU_A0729/24",
+              "item": "EBBR"
+            }
+          ]
+        }
+      ]
+    },
+    "nova-micro": {
+      "model_id": "us.amazon.nova-micro-v1:0",
+      "scores": {
+        "all": {
+          "notices": 349,
+          "items": 593,
+          "identifier_recall": 0.8938,
+          "identifier_precision": 0.8746,
+          "status_accuracy_on_found_items": 0.9321,
+          "restriction_accuracy_on_found_items": 0.9019,
+          "exact_match": 0.747,
+          "notices_fully_correct": 0.7364,
+          "restrictions": 430,
+          "restrictions_caught": 349,
+          "restrictions_missed": 81,
+          "restriction_recall": 0.8116,
+          "restriction_recall_interval": [
+            0.7578,
+            0.8635
+          ],
+          "false_restrictions": 73
+        },
+        "airport": {
+          "notices": 187,
+          "items": 187,
+          "identifier_recall": 0.9947,
+          "identifier_precision": 0.9894,
+          "status_accuracy_on_found_items": 0.8441,
+          "restriction_accuracy_on_found_items": 0.9785,
+          "exact_match": 0.8235,
+          "notices_fully_correct": 0.8235,
+          "restrictions": 59,
+          "restrictions_caught": 42,
+          "restrictions_missed": 17,
+          "restriction_recall": 0.7119,
+          "restriction_recall_interval": [
+            0.5932,
+            0.8305
+          ],
+          "false_restrictions": 2
+        },
+        "runway": {
+          "notices": 93,
+          "items": 178,
+          "identifier_recall": 0.9831,
+          "identifier_precision": 0.9162,
+          "status_accuracy_on_found_items": 0.9657,
+          "restriction_accuracy_on_found_items": 0.9886,
+          "exact_match": 0.9382,
+          "notices_fully_correct": 0.9032,
+          "restrictions": 143,
+          "restrictions_caught": 139,
+          "restrictions_missed": 4,
+          "restriction_recall": 0.972,
+          "restriction_recall_interval": [
+            0.9296,
+            1.0
+          ],
+          "false_restrictions": 13
+        },
+        "taxiway": {
+          "notices": 69,
+          "items": 228,
+          "identifier_recall": 0.7412,
+          "identifier_precision": 0.7445,
+          "status_accuracy_on_found_items": 0.9941,
+          "restriction_accuracy_on_found_items": 0.7278,
+          "exact_match": 0.5351,
+          "notices_fully_correct": 0.2754,
+          "restrictions": 228,
+          "restrictions_caught": 168,
+          "restrictions_missed": 60,
+          "restriction_recall": 0.7368,
+          "restriction_recall_interval": [
+            0.6389,
+            0.8245
+          ],
+          "false_restrictions": 58
+        }
+      },
+      "failed_answers": {},
+      "cost_usd": 0.0233,
+      "cost_usd_per_1000_notices": 0.07,
+      "seconds_median": 0.54,
+      "seconds_95th_percentile": 1.39,
+      "common_errors": [
+        {
+          "error": "taxiway: item not returned",
+          "count": 59,
+          "examples": [
+            {
+              "notice": "taxiway:YMMM_H1909/24",
+              "item": "T"
+            },
+            {
+              "notice": "taxiway:YMMM_H2060/24",
+              "item": "V"
+            },
+            {
+              "notice": "taxiway:YMMM_H1775/24",
+              "item": "J"
+            }
+          ]
+        },
+        {
+          "error": "taxiway: item added",
+          "count": 58,
+          "examples": [
+            {
+              "notice": "taxiway:YMMM_H1909/24",
+              "item": "T SOUTH OF TWY T2"
+            },
+            {
+              "notice": "taxiway:YMMM_H2060/24",
+              "item": "V NORTH OF RWY 09/27"
+            },
+            {
+              "notice": "taxiway:YMMM_H1775/24",
+              "item": "J WEST OF TWY V"
+            }
+          ]
+        },
+        {
+          "error": "taxiway: different section text",
+          "count": 45,
+          "examples": [
+            {
+              "notice": "taxiway:VTBB_A0759/24",
+              "item": "T10"
+            },
+            {
+              "notice": "taxiway:VHHK_A0263/24",
+              "item": "J"
+            },
+            {
+              "notice": "taxiway:VHHK_A0328/24",
+              "item": "V"
+            }
+          ]
+        },
+        {
+          "error": "runway: item added",
+          "count": 16,
+          "examples": [
+            {
+              "notice": "runway:NFFF_A0237/24",
+              "item": "10/28"
+            },
+            {
+              "notice": "runway:OIIX_A0773/24",
+              "item": "11L/29R"
+            },
+            {
+              "notice": "runway:NZZC_B1204/24",
+              "item": "15/33"
+            }
+          ]
+        },
+        {
+          "error": "airport: status restricted read as information",
+          "count": 14,
+          "examples": [
+            {
+              "notice": "airport:UUWV_A1830/24",
+              "item": "UUEE"
+            },
+            {
+              "notice": "airport:UEEE_A1336/24",
+              "item": "UEEE"
+            },
+            {
+              "notice": "airport:LFRR_C0782/24",
+              "item": "LFRQ"
+            }
+          ]
+        },
+        {
+          "error": "airport: status open read as information",
+          "count": 13,
+          "examples": [
+            {
+              "notice": "airport:WIIF_B0557/24",
+              "item": "WIEE"
+            },
+            {
+              "notice": "airport:WAAF_B0554/24",
+              "item": "WATT"
+            },
+            {
+              "notice": "airport:WAAF_B0442/24",
+              "item": "WAHI"
+            }
+          ]
+        },
+        {
+          "error": "airport: wrong operations",
+          "count": 4,
+          "examples": [
+            {
+              "notice": "airport:UNNT_A1670/24",
+              "item": "UNTT"
+            },
+            {
+              "notice": "airport:UIII_A1952/24",
+              "item": "UIBB"
+            },
+            {
+              "notice": "airport:UHMM_A1649/24",
+              "item": "UHPP"
+            }
+          ]
+        },
+        {
+          "error": "runway: item not returned",
+          "count": 3,
+          "examples": [
+            {
+              "notice": "runway:YMMM_H1759/24",
+              "item": "28"
+            },
+            {
+              "notice": "runway:OIIX_A0950/24",
+              "item": "27L"
+            }
+          ]
+        },
+        {
+          "error": "runway: status restricted read as information",
+          "count": 3,
+          "examples": [
+            {
+              "notice": "runway:YMMM_H1759/24",
+              "item": "10"
+            },
+            {
+              "notice": "runway:EPWW_B1469/24",
+              "item": "25"
+            }
+          ]
+        },
+        {
+          "error": "runway: wrong operations",
+          "count": 2,
+          "examples": [
+            {
+              "notice": "runway:NZZC_B1204/24",
+              "item": "15"
+            },
+            {
+              "notice": "runway:VOMF_A0655/24",
+              "item": "28"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

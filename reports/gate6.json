@@ -1,0 +1,33 @@
+{
+  "gate": 6,
+  "passed": true,
+  "url": "https://notam-dispatch-checker.vercel.app",
+  "flights": [
+    "S26",
+    "S01",
+    "S03",
+    "S40"
+  ],
+  "notices": 19,
+  "undecided_notices": 1,
+  "known_errors_shown": [
+    "S40-1"
+  ],
+  "model_calls": 0,
+  "requests_after_load": 0,
+  "browser_tests": {
+    "where": "local build and public address, in Chrome",
+    "sizes": [
+      "1280x800",
+      "360x740"
+    ],
+    "local": {
+      "passed": 14,
+      "failed": 0
+    },
+    "public": {
+      "passed": 14,
+      "failed": 0
+    }
+  }
+}

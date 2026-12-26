@@ -1,0 +1,26 @@
+{
+ "note": "Every airport, notice and answer in this file is invented. The answers stand in for Bedrock in local tests.",
+ "cases": {
+  "clear": {
+   "notice": {"number": "A0001/27", "type": "runway", "text": "A) KDEM E)RWY 13/31 CLSD DUE WIP", "start": "2027-01-15T12:00", "end": "2027-01-15T18:00"},
+   "answer": {"items": [
+    {"airport": "KDEM", "identifier": "13", "status": "restricted", "operations": "TAKEOFFS,LANDINGS", "taxiway_label": "none", "section": ""},
+    {"airport": "KDEM", "identifier": "31", "status": "restricted", "operations": "TAKEOFFS,LANDINGS", "taxiway_label": "none", "section": ""}]}
+  },
+  "unclear": {
+   "notice": {"number": "A0002/27", "type": "runway", "text": "A) KDEM E)RWY 07 CLSD FOR LDG", "start": "2027-01-15T12:00", "end": null},
+   "answer": {"items": [
+    {"airport": "KDEM", "identifier": "07", "status": "restricted", "operations": "LANDINGS", "taxiway_label": "none", "section": ""}]}
+  },
+  "outage": {
+   "notice": {"number": "A0003/27", "type": "taxiway", "text": "A) KDEM E)TWY G CLSD", "start": "2027-01-15T12:00", "end": "2027-01-15T18:00"},
+   "answer": {"items": [
+    {"airport": "KDEM", "identifier": "G", "status": "restricted", "operations": "TAKEOFFS,LANDINGS", "taxiway_label": "taxiway_closure", "section": ""}]}
+  },
+  "short_outage": {
+   "notice": {"number": "A0004/27", "type": "airport", "text": "A) KDEM E)AD CLSD", "start": "2027-01-15T12:00", "end": "2027-01-15T18:00"},
+   "answer": {"items": [
+    {"airport": "KDEM", "identifier": "KDEM", "status": "restricted", "operations": "TAKEOFFS,LANDINGS", "taxiway_label": "none", "section": ""}]}
+  }
+ }
+}

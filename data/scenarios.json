@@ -1,0 +1,7387 @@
+{
+ "note": "Every flight, notice and time in this file is invented. Airport and runway names are real. Do not use this file for flying.",
+ "confirmed_by_manisha": false,
+ "scenarios": [
+  {
+   "id": "S01",
+   "flight": "DEMO101",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KCVG",
+     "time": "2027-01-15T14:00",
+     "runway": "18C",
+     "taxiways": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KORD",
+     "time": "2027-01-15T15:30",
+     "runway": "10C",
+     "taxiways": [
+      "N",
+      "P"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KIND",
+     "time": "2027-01-15T16:30",
+     "runway": "05L",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S01-1",
+     "subject": "runway",
+     "text": "A) KCVG E)RWY 18C/36C CLSD DUE WIP",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "18C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "36C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S01-2",
+     "subject": "runway",
+     "text": "A) KCVG E)RWY 09/27 CLSD",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "09",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "27",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S01-3",
+     "subject": "taxiway",
+     "text": "A) KORD E)TWY P BTN TWY B AND TWY C CLSD",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T22:00",
+     "records": [
+      {
+       "airport": "KORD",
+       "item_type": "taxiway",
+       "item_id": "P",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S01-4",
+     "subject": "runway",
+     "text": "A) KIND E)RWY 05L/23R CLSD EXC 1HR PPR",
+     "start": "2027-01-15T13:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "KIND",
+       "item_type": "runway",
+       "item_id": "05L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KIND",
+       "item_type": "runway",
+       "item_id": "23R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S01-5",
+     "subject": "airport",
+     "text": "A) KCVG E)AD OPR HR EXTD TO 0200",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "airport",
+       "item_id": "KCVG",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S01-1",
+    "S01-3",
+    "S01-4",
+    "S01-5",
+    "S01-2"
+   ]
+  },
+  {
+   "id": "S02",
+   "flight": "DEMO102",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KATL",
+     "time": "2027-01-15T10:00",
+     "runway": "08R",
+     "taxiways": [
+      "B",
+      "H"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KMIA",
+     "time": "2027-01-15T12:00",
+     "runway": "09",
+     "taxiways": [
+      "P",
+      "Q"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KFLL",
+     "time": "2027-01-15T13:00",
+     "runway": "10L",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S02-1",
+     "subject": "runway",
+     "text": "A) KATL E)RWY 08R/26L CLSD FOR RUBBER REMOVAL",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "KATL",
+       "item_type": "runway",
+       "item_id": "08R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KATL",
+       "item_type": "runway",
+       "item_id": "26L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S02-2",
+     "subject": "taxiway",
+     "text": "A) KATL E)TWY H CLSD",
+     "start": "2027-01-15T09:00",
+     "end": "2027-01-15T11:00",
+     "records": [
+      {
+       "airport": "KATL",
+       "item_type": "taxiway",
+       "item_id": "H",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S02-3",
+     "subject": "runway",
+     "text": "A) KMIA E)RWY 09/27 CLSD",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T20:00",
+     "records": [
+      {
+       "airport": "KMIA",
+       "item_type": "runway",
+       "item_id": "09",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KMIA",
+       "item_type": "runway",
+       "item_id": "27",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S02-4",
+     "subject": "runway",
+     "text": "A) KMIA E)RWY 09 DECLARED DIST: TORA 11000FT TODA 11000FT ASDA 10800FT LDA 10800FT",
+     "start": "2027-01-15T10:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "KMIA",
+       "item_type": "runway",
+       "item_id": "09",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S02-5",
+     "subject": "runway",
+     "text": "A) KFLL E)RWY 10R/28L CLSD",
+     "start": "2027-01-15T08:00",
+     "end": "2027-01-15T20:00",
+     "records": [
+      {
+       "airport": "KFLL",
+       "item_type": "runway",
+       "item_id": "10R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KFLL",
+       "item_type": "runway",
+       "item_id": "28L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S02-2",
+    "S02-4",
+    "S02-5"
+   ]
+  },
+  {
+   "id": "S03",
+   "flight": "DEMO103",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "EGLL",
+     "time": "2027-01-15T09:00",
+     "runway": "27R",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "LFPG",
+     "time": "2027-01-15T10:15",
+     "runway": "26L",
+     "taxiways": [
+      "D",
+      "W"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "LFPO",
+     "time": "2027-01-15T11:15",
+     "runway": "25",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S03-1",
+     "subject": "airport",
+     "text": "A) LFPO E)AD CLSD DUE TO INDUSTRIAL ACTION",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "LFPO",
+       "item_type": "airport",
+       "item_id": "LFPO",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S03-2",
+     "subject": "runway",
+     "text": "A) EGLL E)RWY 09L/27R CLSD FOR LDG. TKOF NOT AFFECTED",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "EGLL",
+       "item_type": "runway",
+       "item_id": "09L",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "EGLL",
+       "item_type": "runway",
+       "item_id": "27R",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S03-3",
+     "subject": "taxiway",
+     "text": "A) EGLL E)TWY BRAVO CLSD BTN TWY LINK 21 AND TWY LINK 22",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T16:00",
+     "records": [
+      {
+       "airport": "EGLL",
+       "item_type": "taxiway",
+       "item_id": "BRAVO",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S03-4",
+     "subject": "runway",
+     "text": "A) LFPG E)RWY 08R/26L CLSD DUE TO MAINT",
+     "start": "2027-01-15T08:00",
+     "end": "2027-01-15T13:00",
+     "records": [
+      {
+       "airport": "LFPG",
+       "item_type": "runway",
+       "item_id": "08R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LFPG",
+       "item_type": "runway",
+       "item_id": "26L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S03-5",
+     "subject": "taxiway",
+     "text": "A) LFPG E)TWY S CLSD DUE WIP",
+     "start": "2027-01-15T06:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "LFPG",
+       "item_type": "taxiway",
+       "item_id": "S",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S03-4",
+    "S03-3",
+    "S03-1",
+    "S03-2"
+   ]
+  },
+  {
+   "id": "S04",
+   "flight": "DEMO104",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "RJTT",
+     "time": "2027-01-15T02:00",
+     "runway": "34R",
+     "taxiways": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "WSSS",
+     "time": "2027-01-15T09:00",
+     "runway": "20C",
+     "taxiways": [
+      "W",
+      "V"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "WMKK",
+     "time": "2027-01-15T10:00",
+     "runway": "32L",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S04-1",
+     "subject": "taxiway",
+     "text": "A) RJTT E)TWY C(BTN C4 AND C5),D(INT OF C)-CLSD DUE TO CONST",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T06:00",
+     "records": [
+      {
+       "airport": "RJTT",
+       "item_type": "taxiway",
+       "item_id": "C",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "RJTT",
+       "item_type": "taxiway",
+       "item_id": "D WITH C",
+       "status": "restricted",
+       "restriction": "intersection_closure",
+       "label": "intersection_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S04-2",
+     "subject": "runway",
+     "text": "A) RJTT E)RWY 16L/34R CLSD DUE TO MAINT",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T20:00",
+     "records": [
+      {
+       "airport": "RJTT",
+       "item_type": "runway",
+       "item_id": "16L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "RJTT",
+       "item_type": "runway",
+       "item_id": "34R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S04-3",
+     "subject": "runway",
+     "text": "A) WSSS E)RWY 02C/20C CLSD DUE TO MAINT",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T11:00",
+     "records": [
+      {
+       "airport": "WSSS",
+       "item_type": "runway",
+       "item_id": "02C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "WSSS",
+       "item_type": "runway",
+       "item_id": "20C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S04-4",
+     "subject": "airport",
+     "text": "A) WMKK E)AD OPR HR 24HR DAILY",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "WMKK",
+       "item_type": "airport",
+       "item_id": "WMKK",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S04-5",
+     "subject": "runway",
+     "text": "A) WMKK E)RWY 14R/32L NOT AVBL DUE WIP",
+     "start": "2027-01-15T09:30",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "WMKK",
+       "item_type": "runway",
+       "item_id": "14R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "WMKK",
+       "item_type": "runway",
+       "item_id": "32L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S04-3",
+    "S04-1",
+    "S04-5",
+    "S04-4"
+   ]
+  },
+  {
+   "id": "S05",
+   "flight": "DEMO105",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KDEN",
+     "time": "2027-01-15T15:00",
+     "runway": "08",
+     "taxiways": [
+      "F",
+      "G"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KPHX",
+     "time": "2027-01-15T17:00",
+     "runway": "26",
+     "taxiways": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KTUS",
+     "time": "2027-01-15T18:00",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S05-1",
+     "subject": "runway",
+     "text": "A) KDEN E)RWY 08/26 CLSD EXC TKOF RWY 08",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T19:00",
+     "records": [
+      {
+       "airport": "KDEN",
+       "item_type": "runway",
+       "item_id": "08",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S05-2",
+     "subject": "runway",
+     "text": "A) KPHX E)RWY 08/26 CLSD",
+     "start": "2027-01-15T13:00",
+     "end": "2027-01-15T15:59",
+     "records": [
+      {
+       "airport": "KPHX",
+       "item_type": "runway",
+       "item_id": "08",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KPHX",
+       "item_type": "runway",
+       "item_id": "26",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S05-3",
+     "subject": "runway",
+     "text": "A) KPHX E)RWY 07L/25R CLSD",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "KPHX",
+       "item_type": "runway",
+       "item_id": "07L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KPHX",
+       "item_type": "runway",
+       "item_id": "25R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S05-4",
+     "subject": "taxiway",
+     "text": "A) KDEN E)TWY G BTN RWY 08/26 AND TWY M CLSD",
+     "start": "2027-01-15T13:00",
+     "end": "2027-01-15T17:00",
+     "records": [
+      {
+       "airport": "KDEN",
+       "item_type": "taxiway",
+       "item_id": "G",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S05-5",
+     "subject": "airport",
+     "text": "A) KTUS E)AD CLSD TO ACFT WINGSPAN MORE THAN 118FT EXC 24HR PPR",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "KTUS",
+       "item_type": "airport",
+       "item_id": "KTUS",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S05-4",
+    "S05-5",
+    "S05-1",
+    "S05-3"
+   ]
+  },
+  {
+   "id": "S06",
+   "flight": "DEMO106",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KSFO",
+     "time": "2027-01-15T06:00",
+     "runway": "28R",
+     "taxiways": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KSEA",
+     "time": "2027-01-15T08:00",
+     "runway": "16L",
+     "taxiways": [
+      "B",
+      "H"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KPDX",
+     "time": "2027-01-15T09:00",
+     "runway": "10L",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S06-1",
+     "subject": "runway",
+     "text": "A) KSFO E)RWY 10L/28R CLSD",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "KSFO",
+       "item_type": "runway",
+       "item_id": "10L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KSFO",
+       "item_type": "runway",
+       "item_id": "28R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S06-2",
+     "subject": "airport",
+     "text": "A) KSFO E)AD NOISE ABATEMENT IN EFFECT. EXPECT DELAYS",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "KSFO",
+       "item_type": "airport",
+       "item_id": "KSFO",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S06-3",
+     "subject": "runway",
+     "text": "A) KSEA E)RWY 16L/34R CLSD",
+     "start": "2027-01-15T09:01",
+     "end": "2027-01-15T14:00",
+     "records": [
+      {
+       "airport": "KSEA",
+       "item_type": "runway",
+       "item_id": "16L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KSEA",
+       "item_type": "runway",
+       "item_id": "34R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S06-4",
+     "subject": "taxiway",
+     "text": "A) KSEA E)TWY B CLSD TO ACFT WINGSPAN MORE THAN 171FT",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "KSEA",
+       "item_type": "taxiway",
+       "item_id": "B",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S06-5",
+     "subject": "runway",
+     "text": "A) KPDX E)RWY 10L/28R CLSD",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T08:01",
+     "records": [
+      {
+       "airport": "KPDX",
+       "item_type": "runway",
+       "item_id": "10L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KPDX",
+       "item_type": "runway",
+       "item_id": "28R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S06-1",
+    "S06-4",
+    "S06-5",
+    "S06-2"
+   ]
+  },
+  {
+   "id": "S07",
+   "flight": "DEMO107",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KBOS",
+     "time": "2027-01-15T23:00",
+     "runway": "22R",
+     "taxiways": [
+      "B",
+      "K"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "EIDW",
+     "time": "2027-01-16T05:00",
+     "runway": "28L",
+     "taxiways": [
+      "N",
+      "E"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "EINN",
+     "time": "2027-01-16T06:00",
+     "runway": "23",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S07-1",
+     "subject": "runway",
+     "text": "A) KBOS E)RWY 04L/22R CLSD",
+     "start": "2027-01-16T01:00",
+     "end": "2027-01-16T09:00",
+     "records": [
+      {
+       "airport": "KBOS",
+       "item_type": "runway",
+       "item_id": "04L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KBOS",
+       "item_type": "runway",
+       "item_id": "22R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S07-2",
+     "subject": "runway",
+     "text": "A) EIDW E)RWY 10R/28L CLSD FOR LDG",
+     "start": "2027-01-16T02:00",
+     "end": "2027-01-16T07:00",
+     "records": [
+      {
+       "airport": "EIDW",
+       "item_type": "runway",
+       "item_id": "10R",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "EIDW",
+       "item_type": "runway",
+       "item_id": "28L",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S07-3",
+     "subject": "airport",
+     "text": "A) EINN E)AD CLSD EXC EMERG",
+     "start": "2027-01-15T22:00",
+     "end": "2027-01-16T07:00",
+     "records": [
+      {
+       "airport": "EINN",
+       "item_type": "airport",
+       "item_id": "EINN",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S07-4",
+     "subject": "taxiway",
+     "text": "A) EIDW E)TWY NOVEMBER CLSD",
+     "start": "2027-01-16T00:00",
+     "end": "2027-01-16T09:00",
+     "records": [
+      {
+       "airport": "EIDW",
+       "item_type": "taxiway",
+       "item_id": "NOVEMBER",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S07-5",
+     "subject": "runway",
+     "text": "A) KBOS E)RWY 15L/33R CLSD",
+     "start": "2027-01-15T20:00",
+     "end": "2027-01-16T08:00",
+     "records": [
+      {
+       "airport": "KBOS",
+       "item_type": "runway",
+       "item_id": "15L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KBOS",
+       "item_type": "runway",
+       "item_id": "33R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S07-2",
+    "S07-4",
+    "S07-3",
+    "S07-5"
+   ]
+  },
+  {
+   "id": "S08",
+   "flight": "DEMO108",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "LEMD",
+     "time": "2027-01-15T07:00",
+     "runway": "36L",
+     "taxiways": [
+      "KA",
+      "A"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "LEBL",
+     "time": "2027-01-15T08:30",
+     "runway": "24R",
+     "taxiways": [
+      "K",
+      "E"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "LEVC",
+     "time": "2027-01-15T09:30",
+     "runway": "30",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S08-1",
+     "subject": "runway",
+     "text": "A) LEMD E)RWY 18R/36L CLSD DUE TO MAINT",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T09:00",
+     "records": [
+      {
+       "airport": "LEMD",
+       "item_type": "runway",
+       "item_id": "18R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LEMD",
+       "item_type": "runway",
+       "item_id": "36L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S08-2",
+     "subject": "runway",
+     "text": "A) LEMD E)RWY 14L/32R CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T09:00",
+     "records": [
+      {
+       "airport": "LEMD",
+       "item_type": "runway",
+       "item_id": "14L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LEMD",
+       "item_type": "runway",
+       "item_id": "32R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S08-3",
+     "subject": "taxiway",
+     "text": "A) LEBL E)TWY E LTD TO CODE LETTER C MAXIMUM ACFT",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "LEBL",
+       "item_type": "taxiway",
+       "item_id": "E",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S08-4",
+     "subject": "runway",
+     "text": "A) LEBL E)RWY 06L/24R CLSD DUE WORKS. AVBL WITH 45MIN PPR",
+     "start": "2027-01-15T08:30",
+     "end": "2027-01-15T10:30",
+     "records": [
+      {
+       "airport": "LEBL",
+       "item_type": "runway",
+       "item_id": "06L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LEBL",
+       "item_type": "runway",
+       "item_id": "24R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S08-5",
+     "subject": "airport",
+     "text": "A) LEVC E)AD HR EXTENSION: 0400-0600",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T06:00",
+     "records": [
+      {
+       "airport": "LEVC",
+       "item_type": "airport",
+       "item_id": "LEVC",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S08-1",
+    "S08-4",
+    "S08-3",
+    "S08-2"
+   ]
+  },
+  {
+   "id": "S09",
+   "flight": "DEMO109",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KCLT",
+     "time": "2027-01-15T13:00",
+     "runway": "18C",
+     "taxiways": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KRDU",
+     "time": "2027-01-15T14:10",
+     "runway": "23R",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KGSO",
+     "time": "2027-01-15T15:10",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S09-1",
+     "subject": "runway",
+     "text": "A) KCLT E)RWY 18C/36C CLSD",
+     "start": "2027-01-15T11:00",
+     "end": "2027-01-15T17:00",
+     "records": [
+      {
+       "airport": "KCLT",
+       "item_type": "runway",
+       "item_id": "18C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCLT",
+       "item_type": "runway",
+       "item_id": "36C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "undecided"
+    },
+    {
+     "key": "S09-2",
+     "subject": "runway",
+     "text": "A) KRDU E)RWY 05R/23L CLSD",
+     "start": "2027-01-15T11:00",
+     "end": "2027-01-15T17:00",
+     "records": [
+      {
+       "airport": "KRDU",
+       "item_type": "runway",
+       "item_id": "05R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KRDU",
+       "item_type": "runway",
+       "item_id": "23L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S09-3",
+     "subject": "runway",
+     "text": "A) KGSO E)RWY 14/32 CLSD",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "KGSO",
+       "item_type": "runway",
+       "item_id": "14",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KGSO",
+       "item_type": "runway",
+       "item_id": "32",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S09-4",
+     "subject": "taxiway",
+     "text": "A) KRDU E)TWY B1 CLSD",
+     "start": "2027-01-15T11:00",
+     "end": "2027-01-15T17:00",
+     "records": [
+      {
+       "airport": "KRDU",
+       "item_type": "taxiway",
+       "item_id": "B1",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S09-5",
+     "subject": "airport",
+     "text": "A) KRDU E)FUEL AVGAS NOT AVBL",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T20:00",
+     "records": [
+      {
+       "airport": "KRDU",
+       "item_type": "airport",
+       "item_id": "KRDU",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S09-1",
+    "S09-3",
+    "S09-5",
+    "S09-2"
+   ]
+  },
+  {
+   "id": "S10",
+   "flight": "DEMO110",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KMEM",
+     "time": "2027-01-15T04:00",
+     "runway": "18C",
+     "taxiways": [
+      "M",
+      "N"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KSDF",
+     "time": "2027-01-15T05:30",
+     "runway": "17R",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KCVG",
+     "time": "2027-01-15T06:30",
+     "runway": "27",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S10-1",
+     "subject": "runway",
+     "text": "A) KMEM E)RWY 18C/36C CLSD EXC TAX AND XNG",
+     "start": "2027-01-15T02:00",
+     "end": "2027-01-15T07:00",
+     "records": [
+      {
+       "airport": "KMEM",
+       "item_type": "runway",
+       "item_id": "18C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KMEM",
+       "item_type": "runway",
+       "item_id": "36C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S10-2",
+     "subject": "runway",
+     "text": "A) KSDF E)RWY 17R/35L CLSD EXC LDG",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "KSDF",
+       "item_type": "runway",
+       "item_id": "17R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KSDF",
+       "item_type": "runway",
+       "item_id": "35L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S10-3",
+     "subject": "taxiway",
+     "text": "A) KSDF E)TWY A, B, C CLSD",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T07:00",
+     "records": [
+      {
+       "airport": "KSDF",
+       "item_type": "taxiway",
+       "item_id": "A",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "KSDF",
+       "item_type": "taxiway",
+       "item_id": "B",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "KSDF",
+       "item_type": "taxiway",
+       "item_id": "C",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S10-4",
+     "subject": "runway",
+     "text": "A) KCVG E)RWY 09/27 CLSD",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T05:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "09",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "27",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S10-5",
+     "subject": "airport",
+     "text": "A) KSDF E)AD RFFS CATEGORY RAISED TO CAT 10",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "KSDF",
+       "item_type": "airport",
+       "item_id": "KSDF",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S10-1",
+    "S10-3",
+    "S10-5",
+    "S10-2"
+   ]
+  },
+  {
+   "id": "S11",
+   "flight": "DEMO111",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "EDDF",
+     "time": "2027-01-15T11:00",
+     "runway": "18",
+     "taxiways": [
+      "S",
+      "N"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "LOWW",
+     "time": "2027-01-15T12:20",
+     "runway": "29",
+     "taxiways": [
+      "M",
+      "E"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "LZIB",
+     "time": "2027-01-15T13:20",
+     "runway": "31",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S11-1",
+     "subject": "runway",
+     "text": "A) EDDF E)RWY 18 CLSD DUE TO CONSTRUCTION WORK",
+     "start": "2027-01-15T09:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "EDDF",
+       "item_type": "runway",
+       "item_id": "18",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S11-2",
+     "subject": "runway",
+     "text": "A) LOWW E)RWY 11/29 CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T11:00",
+     "records": [
+      {
+       "airport": "LOWW",
+       "item_type": "runway",
+       "item_id": "11",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LOWW",
+       "item_type": "runway",
+       "item_id": "29",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S11-3",
+     "subject": "taxiway",
+     "text": "A) LOWW E)TWY M CLSD BTN EXIT 2 AND EXIT 4",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T14:00",
+     "records": [
+      {
+       "airport": "LOWW",
+       "item_type": "taxiway",
+       "item_id": "M",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S11-4",
+     "subject": "runway",
+     "text": "A) LZIB E)RWY 04/22 CLSD",
+     "start": "2027-01-15T08:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "LZIB",
+       "item_type": "runway",
+       "item_id": "04",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LZIB",
+       "item_type": "runway",
+       "item_id": "22",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S11-5",
+     "subject": "airport",
+     "text": "A) LOWW E)AD CLSD FOR ALL VFR TRAINING FLIGHTS",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "LOWW",
+       "item_type": "airport",
+       "item_id": "LOWW",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    }
+   ],
+   "expected_order": [
+    "S11-1",
+    "S11-5",
+    "S11-3",
+    "S11-4"
+   ]
+  },
+  {
+   "id": "S12",
+   "flight": "DEMO112",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "EHAM",
+     "time": "2027-01-15T18:00",
+     "runway": "24",
+     "taxiways": [
+      "S",
+      "A"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "EKCH",
+     "time": "2027-01-15T19:30",
+     "runway": "22L",
+     "taxiways": [
+      "Y",
+      "B"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "ESMS",
+     "time": "2027-01-15T20:30",
+     "runway": "17",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S12-1",
+     "subject": "runway",
+     "text": "A) EHAM E)RWY 06/24 CLOSED DUE TO MAINTENANCE",
+     "start": "2027-01-15T16:00",
+     "end": "2027-01-15T22:00",
+     "records": [
+      {
+       "airport": "EHAM",
+       "item_type": "runway",
+       "item_id": "06",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "EHAM",
+       "item_type": "runway",
+       "item_id": "24",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S12-2",
+     "subject": "runway",
+     "text": "A) EKCH E)RWY 04R/22L NOT CLSD AS EARLIER ANNOUNCED",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "EKCH",
+       "item_type": "runway",
+       "item_id": "04R",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      },
+      {
+       "airport": "EKCH",
+       "item_type": "runway",
+       "item_id": "22L",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S12-3",
+     "subject": "taxiway",
+     "text": "A) EHAM E)TWY A CLSD NORTH OF TWY A12",
+     "start": "2027-01-15T05:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "EHAM",
+       "item_type": "taxiway",
+       "item_id": "A",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S12-4",
+     "subject": "airport",
+     "text": "A) ESMS E)AD OPR HR 0400-2200",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "ESMS",
+       "item_type": "airport",
+       "item_id": "ESMS",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S12-5",
+     "subject": "runway",
+     "text": "A) ESMS E)RWY 17/35 CLSD",
+     "start": "2027-01-15T21:31",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "ESMS",
+       "item_type": "runway",
+       "item_id": "17",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "ESMS",
+       "item_type": "runway",
+       "item_id": "35",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S12-1",
+    "S12-2",
+    "S12-4"
+   ]
+  },
+  {
+   "id": "S13",
+   "flight": "DEMO113",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "YSSY",
+     "time": "2027-01-15T22:00",
+     "runway": "34L",
+     "taxiways": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "YMML",
+     "time": "2027-01-15T23:30",
+     "runway": "27",
+     "taxiways": [
+      "E",
+      "T"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "YMAV",
+     "time": "2027-01-16T00:30",
+     "runway": "18",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S13-1",
+     "subject": "runway",
+     "text": "A) YSSY E)RWY 16R/34L CLSD DUE WIP",
+     "start": "2027-01-15T21:00",
+     "end": "2027-01-16T04:00",
+     "records": [
+      {
+       "airport": "YSSY",
+       "item_type": "runway",
+       "item_id": "16R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "YSSY",
+       "item_type": "runway",
+       "item_id": "34L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S13-2",
+     "subject": "taxiway",
+     "text": "A) YMML E)TWY T EAST OF RWY 16/34 CLSD DUE WIP",
+     "start": "2027-01-15T20:00",
+     "end": "2027-01-16T05:00",
+     "records": [
+      {
+       "airport": "YMML",
+       "item_type": "taxiway",
+       "item_id": "T",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S13-3",
+     "subject": "taxiway",
+     "text": "A) YMML E)TWY A CLSD DUE WIP",
+     "start": "2027-01-15T20:00",
+     "end": "2027-01-16T05:00",
+     "records": [
+      {
+       "airport": "YMML",
+       "item_type": "taxiway",
+       "item_id": "A",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S13-4",
+     "subject": "runway",
+     "text": "A) YMML E)RWY 09/27 CLSD DUE WIP",
+     "start": "2027-01-16T02:00",
+     "end": "2027-01-16T06:00",
+     "records": [
+      {
+       "airport": "YMML",
+       "item_type": "runway",
+       "item_id": "09",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "YMML",
+       "item_type": "runway",
+       "item_id": "27",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S13-5",
+     "subject": "airport",
+     "text": "A) YMAV E)AD NOT AVBL TO ACFT ABOVE 7000KG WITHOUT PPR",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "YMAV",
+       "item_type": "airport",
+       "item_id": "YMAV",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S13-1",
+    "S13-2",
+    "S13-5"
+   ]
+  },
+  {
+   "id": "S14",
+   "flight": "DEMO114",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "CYYZ",
+     "time": "2027-01-15T12:00",
+     "runway": "23",
+     "taxiways": [
+      "H",
+      "D"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "CYUL",
+     "time": "2027-01-15T13:15",
+     "runway": "24L",
+     "taxiways": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "CYOW",
+     "time": "2027-01-15T14:15",
+     "runway": "25",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S14-1",
+     "subject": "runway",
+     "text": "A) CYYZ E)RWY 05/23 CLSD FOR SNOW REMOVAL",
+     "start": "2027-01-15T12:30",
+     "end": "2027-01-15T13:30",
+     "records": [
+      {
+       "airport": "CYYZ",
+       "item_type": "runway",
+       "item_id": "05",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "CYYZ",
+       "item_type": "runway",
+       "item_id": "23",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S14-2",
+     "subject": "runway",
+     "text": "A) CYUL E)RWY 06R/24L CLSD",
+     "start": "2027-01-15T11:30",
+     "end": "2027-01-15T13:00",
+     "records": [
+      {
+       "airport": "CYUL",
+       "item_type": "runway",
+       "item_id": "06R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "CYUL",
+       "item_type": "runway",
+       "item_id": "24L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S14-3",
+     "subject": "runway",
+     "text": "A) CYOW E)RWY 14/32 CLSD",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "CYOW",
+       "item_type": "runway",
+       "item_id": "14",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "CYOW",
+       "item_type": "runway",
+       "item_id": "32",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S14-4",
+     "subject": "taxiway",
+     "text": "A) CYYZ E)TWY D BTN TWY H AND RWY 05/23 CLSD",
+     "start": "2027-01-15T09:00",
+     "end": "2027-01-15T17:00",
+     "records": [
+      {
+       "airport": "CYYZ",
+       "item_type": "taxiway",
+       "item_id": "D",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S14-5",
+     "subject": "taxiway",
+     "text": "A) CYUL E)TWY A CLSD",
+     "start": "2027-01-15T09:00",
+     "end": "2027-01-15T17:00",
+     "records": [
+      {
+       "airport": "CYUL",
+       "item_type": "taxiway",
+       "item_id": "A",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S14-1",
+    "S14-2",
+    "S14-4",
+    "S14-3"
+   ]
+  },
+  {
+   "id": "S15",
+   "flight": "DEMO115",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KLAX",
+     "time": "2027-01-15T08:00",
+     "runway": "25R",
+     "taxiways": [
+      "B",
+      "F"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KLAS",
+     "time": "2027-01-15T09:15",
+     "runway": "26L",
+     "taxiways": [
+      "D",
+      "S"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KONT",
+     "time": "2027-01-15T10:15",
+     "runway": "26R",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S15-1",
+     "subject": "runway",
+     "text": "A) KLAX E)RWY 07L/25R CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "KLAX",
+       "item_type": "runway",
+       "item_id": "07L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KLAX",
+       "item_type": "runway",
+       "item_id": "25R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S15-2",
+     "subject": "runway",
+     "text": "A) KLAS E)RWY 08R/26L CLSD",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T07:00",
+     "records": [
+      {
+       "airport": "KLAS",
+       "item_type": "runway",
+       "item_id": "08R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KLAS",
+       "item_type": "runway",
+       "item_id": "26L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S15-3",
+     "subject": "taxiway",
+     "text": "A) KLAX E)TWY F CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "KLAX",
+       "item_type": "taxiway",
+       "item_id": "F",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S15-4",
+     "subject": "airport",
+     "text": "A) KONT E)AD CLSD EXC 2HR PPR",
+     "start": "2027-01-15T09:00",
+     "end": "2027-01-15T13:00",
+     "records": [
+      {
+       "airport": "KONT",
+       "item_type": "airport",
+       "item_id": "KONT",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S15-5",
+     "subject": "runway",
+     "text": "A) KLAS E)RWY 08L/26R CLSD",
+     "start": "2027-01-15T08:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "KLAS",
+       "item_type": "runway",
+       "item_id": "08L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KLAS",
+       "item_type": "runway",
+       "item_id": "26R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S15-1",
+    "S15-3",
+    "S15-4",
+    "S15-5"
+   ]
+  },
+  {
+   "id": "S16",
+   "flight": "DEMO116",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "VIDP",
+     "time": "2027-01-15T03:00",
+     "runway": "28",
+     "taxiways": [
+      "K",
+      "L"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "VABB",
+     "time": "2027-01-15T05:15",
+     "runway": "27",
+     "taxiways": [
+      "N",
+      "W"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "VAAH",
+     "time": "2027-01-15T06:15",
+     "runway": "23",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S16-1",
+     "subject": "runway",
+     "text": "A) VIDP E)RWY 10/28 NOT AVBL DUE MAINT",
+     "start": "2027-01-15T02:00",
+     "end": "2027-01-15T06:00",
+     "records": [
+      {
+       "airport": "VIDP",
+       "item_type": "runway",
+       "item_id": "10",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "VIDP",
+       "item_type": "runway",
+       "item_id": "28",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S16-2",
+     "subject": "airport",
+     "text": "A) VABB E)AD AVBL ONLY FOR SKED FLT",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "VABB",
+       "item_type": "airport",
+       "item_id": "VABB",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S16-3",
+     "subject": "runway",
+     "text": "A) VAAH E)RWY 05/23 CLSD FOR OPS DUE MAINT",
+     "start": "2027-01-15T07:30",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "VAAH",
+       "item_type": "runway",
+       "item_id": "05",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "VAAH",
+       "item_type": "runway",
+       "item_id": "23",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S16-4",
+     "subject": "taxiway",
+     "text": "A) VABB E)TWY N BTN N3 AND N5 NOT AVBL DUE WIP",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T09:00",
+     "records": [
+      {
+       "airport": "VABB",
+       "item_type": "taxiway",
+       "item_id": "N",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S16-5",
+     "subject": "taxiway",
+     "text": "A) VABB E)TWY E NOT AVBL DUE WIP",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T09:00",
+     "records": [
+      {
+       "airport": "VABB",
+       "item_type": "taxiway",
+       "item_id": "E",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S16-1",
+    "S16-2",
+    "S16-4"
+   ]
+  },
+  {
+   "id": "S17",
+   "flight": "DEMO117",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KJFK",
+     "time": "2027-01-15T01:00",
+     "runway": "31L",
+     "taxiways": [
+      "K",
+      "A"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KIAD",
+     "time": "2027-01-15T02:20",
+     "runway": "19C",
+     "taxiways": [
+      "Y",
+      "Z"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KBWI",
+     "time": "2027-01-15T03:20",
+     "runway": "28",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S17-1",
+     "subject": "runway",
+     "text": "A) KJFK E)RWY 13R/31L CLSD EXC TKOF RWY 31L",
+     "start": "2027-01-16T00:00",
+     "end": "2027-01-16T08:00",
+     "records": [
+      {
+       "airport": "KJFK",
+       "item_type": "runway",
+       "item_id": "31L",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S17-2",
+     "subject": "runway",
+     "text": "A) KIAD E)RWY 01C/19C CLSD",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T04:00",
+     "records": [
+      {
+       "airport": "KIAD",
+       "item_type": "runway",
+       "item_id": "01C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KIAD",
+       "item_type": "runway",
+       "item_id": "19C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S17-3",
+     "subject": "taxiway",
+     "text": "A) KJFK E)TWY K BTN TWY A AND TWY B CLSD",
+     "start": "2027-01-14T22:00",
+     "end": "2027-01-15T05:00",
+     "records": [
+      {
+       "airport": "KJFK",
+       "item_type": "taxiway",
+       "item_id": "K",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S17-4",
+     "subject": "runway",
+     "text": "A) KBWI E)RWY 10/28 CLSD",
+     "start": "2027-01-14T23:00",
+     "end": "2027-01-15T06:00",
+     "records": [
+      {
+       "airport": "KBWI",
+       "item_type": "runway",
+       "item_id": "10",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KBWI",
+       "item_type": "runway",
+       "item_id": "28",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S17-5",
+     "subject": "airport",
+     "text": "A) KJFK E)AD CLSD TO NON SKED TRANSIENT GA EXC 24HR PPR",
+     "start": "2027-01-14T12:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "KJFK",
+       "item_type": "airport",
+       "item_id": "KJFK",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    }
+   ],
+   "expected_order": [
+    "S17-5",
+    "S17-2",
+    "S17-3",
+    "S17-4"
+   ]
+  },
+  {
+   "id": "S18",
+   "flight": "DEMO118",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KDFW",
+     "time": "2027-01-15T16:00",
+     "runway": "17R",
+     "taxiways": [
+      "K",
+      "EL"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KIAH",
+     "time": "2027-01-15T17:10",
+     "runway": "26R",
+     "taxiways": [
+      "NK",
+      "NB"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KAUS",
+     "time": "2027-01-15T18:10",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S18-1",
+     "subject": "taxiway",
+     "text": "A) KIAH E)TWY NB CLSD",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T20:00",
+     "records": [
+      {
+       "airport": "KIAH",
+       "item_type": "taxiway",
+       "item_id": "NB",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S18-2",
+     "subject": "runway",
+     "text": "A) KDFW E)RWY 17R/35L CLSD",
+     "start": "2027-01-15T17:01",
+     "end": "2027-01-15T22:00",
+     "records": [
+      {
+       "airport": "KDFW",
+       "item_type": "runway",
+       "item_id": "17R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KDFW",
+       "item_type": "runway",
+       "item_id": "35L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S18-3",
+     "subject": "runway",
+     "text": "A) KDFW E)RWY 18L/36R CLSD",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T22:00",
+     "records": [
+      {
+       "airport": "KDFW",
+       "item_type": "runway",
+       "item_id": "18L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KDFW",
+       "item_type": "runway",
+       "item_id": "36R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S18-4",
+     "subject": "runway",
+     "text": "A) KIAH E)RWY 08L/26R FIRST 1200FT RWY 26R CLSD. DECLARED DIST CHANGED",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T22:00",
+     "records": [
+      {
+       "airport": "KIAH",
+       "item_type": "runway",
+       "item_id": "26R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S18-5",
+     "subject": "airport",
+     "text": "A) KAUS E)AD CLSD",
+     "start": "2027-01-15T16:00",
+     "end": "2027-01-15T17:09",
+     "records": [
+      {
+       "airport": "KAUS",
+       "item_type": "airport",
+       "item_id": "KAUS",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S18-4",
+    "S18-1",
+    "S18-3"
+   ]
+  },
+  {
+   "id": "S19",
+   "flight": "DEMO119",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "LSZH",
+     "time": "2027-01-15T06:00",
+     "runway": "28",
+     "taxiways": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "LIMC",
+     "time": "2027-01-15T07:05",
+     "runway": "35R",
+     "taxiways": [
+      "G",
+      "K"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "LIML",
+     "time": "2027-01-15T08:05",
+     "runway": "35",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S19-1",
+     "subject": "airport",
+     "text": "A) LSZH E)AD OPR HR: 0500-2200",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "LSZH",
+       "item_type": "airport",
+       "item_id": "LSZH",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S19-2",
+     "subject": "runway",
+     "text": "A) LIMC E)RWY 17L/35R CLSD DUE TO WIP",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "LIMC",
+       "item_type": "runway",
+       "item_id": "17L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LIMC",
+       "item_type": "runway",
+       "item_id": "35R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S19-3",
+     "subject": "airport",
+     "text": "A) LIML E)AD NOT USABLE FOR ALTN PLANNING",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "LIML",
+       "item_type": "airport",
+       "item_id": "LIML",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S19-4",
+     "subject": "taxiway",
+     "text": "A) LIMC E)TWY G CLSD",
+     "start": "2027-01-15T08:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "LIMC",
+       "item_type": "taxiway",
+       "item_id": "G",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S19-5",
+     "subject": "runway",
+     "text": "A) LSZH E)RWY 16/34 CLSD",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "LSZH",
+       "item_type": "runway",
+       "item_id": "16",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LSZH",
+       "item_type": "runway",
+       "item_id": "34",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S19-2",
+    "S19-4",
+    "S19-3",
+    "S19-1",
+    "S19-5"
+   ]
+  },
+  {
+   "id": "S20",
+   "flight": "DEMO120",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "OMDB",
+     "time": "2027-01-15T17:00",
+     "runway": "30R",
+     "taxiways": [
+      "M",
+      "K"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "OTHH",
+     "time": "2027-01-15T18:15",
+     "runway": "34L",
+     "taxiways": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "OBBI",
+     "time": "2027-01-15T19:15",
+     "runway": "30R",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S20-1",
+     "subject": "runway",
+     "text": "A) OMDB E)RWY 12L/30R CLSD DUE MAINT",
+     "start": "2027-01-15T13:00",
+     "end": "2027-01-15T15:59",
+     "records": [
+      {
+       "airport": "OMDB",
+       "item_type": "runway",
+       "item_id": "12L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "OMDB",
+       "item_type": "runway",
+       "item_id": "30R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S20-2",
+     "subject": "runway",
+     "text": "A) OTHH E)RWY 16R/34L CLSD DUE MAINT",
+     "start": "2027-01-15T16:00",
+     "end": "2027-01-15T20:00",
+     "records": [
+      {
+       "airport": "OTHH",
+       "item_type": "runway",
+       "item_id": "16R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "OTHH",
+       "item_type": "runway",
+       "item_id": "34L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S20-3",
+     "subject": "taxiway",
+     "text": "A) OMDB E)TWY MIKE RESTRICTED TO CODE E ACFT AND BLW",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T22:00",
+     "records": [
+      {
+       "airport": "OMDB",
+       "item_type": "taxiway",
+       "item_id": "MIKE",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S20-4",
+     "subject": "airport",
+     "text": "A) OBBI E)AD OPS LIMITED TO MIL AND STATE ACFT",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "OBBI",
+       "item_type": "airport",
+       "item_id": "OBBI",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S20-5",
+     "subject": "runway",
+     "text": "A) OBBI E)RWY 12L/30R PAPI RWY 30R U/S",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "OBBI",
+       "item_type": "runway",
+       "item_id": "30R",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S20-2",
+    "S20-3",
+    "S20-4",
+    "S20-5"
+   ]
+  },
+  {
+   "id": "S21",
+   "flight": "DEMO121",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KMSP",
+     "time": "2027-01-15T11:00",
+     "runway": "12R",
+     "taxiways": [
+      "W",
+      "A"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KDTW",
+     "time": "2027-01-15T12:30",
+     "runway": "21L",
+     "taxiways": [
+      "Y",
+      "K"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KCLE",
+     "time": "2027-01-15T13:30",
+     "runway": "24L",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S21-1",
+     "subject": "runway",
+     "text": "A) KMSP E)RWY 12R/30L CLSD",
+     "start": "2027-01-15T09:00",
+     "end": "2027-01-15T13:00",
+     "records": [
+      {
+       "airport": "KMSP",
+       "item_type": "runway",
+       "item_id": "12R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KMSP",
+       "item_type": "runway",
+       "item_id": "30L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S21-2",
+     "subject": "airport",
+     "text": "A) KMSP E)AD OPR HR CHANGED. AD OPEN 0400-0900 AND 1300-2359. AD CLSD 0900-1300 DUE WIP",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "KMSP",
+       "item_type": "airport",
+       "item_id": "KMSP",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S21-3",
+     "subject": "taxiway",
+     "text": "A) KDTW E)TWY K CLSD",
+     "start": "2027-01-15T11:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KDTW",
+       "item_type": "taxiway",
+       "item_id": "K",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S21-4",
+     "subject": "runway",
+     "text": "A) KCLE E)RWY 06L/24R CLSD",
+     "start": "2027-01-15T11:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KCLE",
+       "item_type": "runway",
+       "item_id": "06L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCLE",
+       "item_type": "runway",
+       "item_id": "24R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S21-2",
+    "S21-1",
+    "S21-3",
+    "S21-4"
+   ]
+  },
+  {
+   "id": "S22",
+   "flight": "DEMO122",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "RJBB",
+     "time": "2027-01-15T05:00",
+     "runway": "24L",
+     "taxiways": [
+      "P",
+      "A"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "ROAH",
+     "time": "2027-01-15T07:10",
+     "runway": "18L",
+     "taxiways": [
+      "E",
+      "A"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "RORS",
+     "time": "2027-01-15T08:10",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S22-1",
+     "subject": "taxiway",
+     "text": "A) ROAH E)TWY E5 THRU E10,A(BTN A5 AND A7)-CLSD DUE TO MAINT",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T09:00",
+     "records": [
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E5",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E6",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E7",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E8",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E9",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E10",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "A",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S22-2",
+     "subject": "runway",
+     "text": "A) RJBB E)RWY 06R/24L CLSD DUE TO MAINT",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T21:00",
+     "records": [
+      {
+       "airport": "RJBB",
+       "item_type": "runway",
+       "item_id": "06R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "RJBB",
+       "item_type": "runway",
+       "item_id": "24L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S22-3",
+     "subject": "runway",
+     "text": "A) ROAH E)RWY 18L/36R CLSD DUE TO MAINT",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "ROAH",
+       "item_type": "runway",
+       "item_id": "18L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "runway",
+       "item_id": "36R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S22-4",
+     "subject": "taxiway",
+     "text": "A) RJBB E)TWY P(BTN P3 AND P4)-CLSD DUE TO CONST",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "RJBB",
+       "item_type": "taxiway",
+       "item_id": "P",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S22-5",
+     "subject": "airport",
+     "text": "A) RORS E)AD OPR HR 2300-1000",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "RORS",
+       "item_type": "airport",
+       "item_id": "RORS",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S22-3",
+    "S22-4",
+    "S22-1",
+    "S22-5"
+   ]
+  },
+  {
+   "id": "S23",
+   "flight": "DEMO123",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "ROAH",
+     "time": "2027-01-15T02:00",
+     "runway": "18L",
+     "taxiways": [
+      "E8",
+      "A"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "RJFF",
+     "time": "2027-01-15T03:40",
+     "runway": "16R",
+     "taxiways": [
+      "E",
+      "B"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "RJFU",
+     "time": "2027-01-15T04:40",
+     "runway": "14",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S23-1",
+     "subject": "taxiway",
+     "text": "A) ROAH E)TWY E5 THRU E10-CLSD DUE TO MAINT",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T06:00",
+     "records": [
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E5",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E6",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E7",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E8",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E9",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "ROAH",
+       "item_type": "taxiway",
+       "item_id": "E10",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S23-2",
+     "subject": "runway",
+     "text": "A) RJFF E)RWY 16R/34L CLSD DUE TO MAINT",
+     "start": "2027-01-15T05:00",
+     "end": "2027-01-15T09:00",
+     "records": [
+      {
+       "airport": "RJFF",
+       "item_type": "runway",
+       "item_id": "16R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "RJFF",
+       "item_type": "runway",
+       "item_id": "34L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S23-3",
+     "subject": "runway",
+     "text": "A) RJFU E)RWY 14/32 CLSD DUE TO MAINT",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T07:00",
+     "records": [
+      {
+       "airport": "RJFU",
+       "item_type": "runway",
+       "item_id": "14",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "RJFU",
+       "item_type": "runway",
+       "item_id": "32",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S23-4",
+     "subject": "taxiway",
+     "text": "A) RJFF E)TWY B(INT OF E)-CLSD DUE TO CONST",
+     "start": "2027-01-15T02:00",
+     "end": "2027-01-15T06:00",
+     "records": [
+      {
+       "airport": "RJFF",
+       "item_type": "taxiway",
+       "item_id": "B WITH E",
+       "status": "restricted",
+       "restriction": "intersection_closure",
+       "label": "intersection_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S23-1",
+    "S23-4",
+    "S23-3"
+   ]
+  },
+  {
+   "id": "S24",
+   "flight": "DEMO124",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "EVRA",
+     "time": "2027-01-15T09:00",
+     "runway": "18",
+     "taxiways": [
+      "F",
+      "C"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "EYVI",
+     "time": "2027-01-15T10:00",
+     "runway": "19",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "EYKA",
+     "time": "2027-01-15T11:00",
+     "runway": "08",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S24-1",
+     "subject": "airport",
+     "text": "A) EYVI E)AD HR OF SER ARE NOW: MON-FRI 0500-1900. 15 JAN AD VILNIUS CLSD",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "EYVI",
+       "item_type": "airport",
+       "item_id": "EYVI",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S24-2",
+     "subject": "taxiway",
+     "text": "A) EVRA E)TWY F LTD TO MAX WINGSPAN 36M",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "EVRA",
+       "item_type": "taxiway",
+       "item_id": "F",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S24-3",
+     "subject": "runway",
+     "text": "A) EVRA E)RWY 18/36 THR 18 DISPLACED 300M. NEW LDA 2900M",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "EVRA",
+       "item_type": "runway",
+       "item_id": "18",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S24-4",
+     "subject": "airport",
+     "text": "A) EYKA E)AD OPR HR 0600-1800",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "EYKA",
+       "item_type": "airport",
+       "item_id": "EYKA",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S24-1",
+    "S24-2",
+    "S24-3",
+    "S24-4"
+   ]
+  },
+  {
+   "id": "S25",
+   "flight": "DEMO125",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KPIT",
+     "time": "2027-01-15T19:00",
+     "runway": "28L",
+     "taxiways": [
+      "N",
+      "F"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KPHL",
+     "time": "2027-01-15T20:10",
+     "runway": "27R",
+     "taxiways": [
+      "K",
+      "S"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KABE",
+     "time": "2027-01-15T21:10",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S25-1",
+     "subject": "runway",
+     "text": "A) KPIT E)RWY 10R/28L CLSD OR LTD. ADVISE LATER",
+     "start": "2027-01-15T17:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "KPIT",
+       "item_type": "runway",
+       "item_id": "10R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KPIT",
+       "item_type": "runway",
+       "item_id": "28L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S25-2",
+     "subject": "taxiway",
+     "text": "A) KPHL E)TWY K, S, SA CLSD",
+     "start": "2027-01-15T18:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "KPHL",
+       "item_type": "taxiway",
+       "item_id": "K",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "KPHL",
+       "item_type": "taxiway",
+       "item_id": "S",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "KPHL",
+       "item_type": "taxiway",
+       "item_id": "SA",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S25-3",
+     "subject": "runway",
+     "text": "A) KPHL E)RWY 09L/27R CLSD",
+     "start": "2027-01-15T21:11",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "KPHL",
+       "item_type": "runway",
+       "item_id": "09L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KPHL",
+       "item_type": "runway",
+       "item_id": "27R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S25-4",
+     "subject": "airport",
+     "text": "A) KABE E)AD WIP EDGE LIGHTING. MEN AND EQUIPMENT ON SFC",
+     "start": "2027-01-15T18:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "KABE",
+       "item_type": "airport",
+       "item_id": "KABE",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S25-5",
+     "subject": "runway",
+     "text": "A) KABE E)RWY 13/31 CLSD",
+     "start": "2027-01-15T18:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "KABE",
+       "item_type": "runway",
+       "item_id": "13",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KABE",
+       "item_type": "runway",
+       "item_id": "31",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S25-1",
+    "S25-2",
+    "S25-5",
+    "S25-4"
+   ]
+  },
+  {
+   "id": "S26",
+   "flight": "DEMO126",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KBNA",
+     "time": "2027-01-15T12:00",
+     "runway": "20C",
+     "taxiways": [
+      "T",
+      "L"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KSTL",
+     "time": "2027-01-15T13:10",
+     "runway": "30L",
+     "taxiways": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KMCI",
+     "time": "2027-01-15T14:10",
+     "runway": "19R",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S26-1",
+     "subject": "runway",
+     "text": "A) KBNA E)RWY 02C/20C CLSD",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KBNA",
+       "item_type": "runway",
+       "item_id": "02C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KBNA",
+       "item_type": "runway",
+       "item_id": "20C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S26-2",
+     "subject": "runway",
+     "text": "A) KSTL E)RWY 12R/30L CLSD EXC XNG",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KSTL",
+       "item_type": "runway",
+       "item_id": "12R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KSTL",
+       "item_type": "runway",
+       "item_id": "30L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S26-3",
+     "subject": "airport",
+     "text": "A) KMCI E)AD AVBL ONLY FOR FLT DEMO900",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T16:00",
+     "records": [
+      {
+       "airport": "KMCI",
+       "item_type": "airport",
+       "item_id": "KMCI",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S26-4",
+     "subject": "taxiway",
+     "text": "A) KSTL E)TWY E BTN TWY D AND TWY F CLSD",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T12:09",
+     "records": [
+      {
+       "airport": "KSTL",
+       "item_type": "taxiway",
+       "item_id": "E",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S26-5",
+     "subject": "taxiway",
+     "text": "A) KBNA E)TWY S CLSD",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KBNA",
+       "item_type": "taxiway",
+       "item_id": "S",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S26-1",
+    "S26-2",
+    "S26-3"
+   ]
+  },
+  {
+   "id": "S27",
+   "flight": "DEMO127",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "EGCC",
+     "time": "2027-01-15T07:00",
+     "runway": "23R",
+     "taxiways": [
+      "J",
+      "A"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "EGAA",
+     "time": "2027-01-15T08:00",
+     "runway": "25",
+     "taxiways": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "EGAC",
+     "time": "2027-01-15T09:00",
+     "runway": "22",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S27-1",
+     "subject": "runway",
+     "text": "A) EGCC E)RWY 05L/23R CLSD",
+     "start": "2027-01-15T06:30",
+     "end": "2027-01-15T07:30",
+     "records": [
+      {
+       "airport": "EGCC",
+       "item_type": "runway",
+       "item_id": "05L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "EGCC",
+       "item_type": "runway",
+       "item_id": "23R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S27-2",
+     "subject": "taxiway",
+     "text": "A) EGAA E)TWY DELTA CLOSED FROM DELTA 1 HOLD TO DELTA 3 HOLD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "EGAA",
+       "item_type": "taxiway",
+       "item_id": "DELTA",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S27-3",
+     "subject": "airport",
+     "text": "A) EGAC E)AD CLOSED",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "EGAC",
+       "item_type": "airport",
+       "item_id": "EGAC",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S27-4",
+     "subject": "runway",
+     "text": "A) EGAA E)RWY 17/35 CLOSED",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "EGAA",
+       "item_type": "runway",
+       "item_id": "17",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "EGAA",
+       "item_type": "runway",
+       "item_id": "35",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S27-5",
+     "subject": "runway",
+     "text": "A) EGCC E)RWY 05R/23L CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "EGCC",
+       "item_type": "runway",
+       "item_id": "05R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "EGCC",
+       "item_type": "runway",
+       "item_id": "23L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S27-1",
+    "S27-2",
+    "S27-3",
+    "S27-5",
+    "S27-4"
+   ]
+  },
+  {
+   "id": "S28",
+   "flight": "DEMO128",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "RKSI",
+     "time": "2027-01-15T23:00",
+     "runway": "33L",
+     "taxiways": [
+      "R",
+      "M"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "VHHH",
+     "time": "2027-01-16T02:30",
+     "runway": "07L",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "VMMC",
+     "time": "2027-01-16T03:30",
+     "runway": "34",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S28-1",
+     "subject": "runway",
+     "text": "A) RKSI E)RWY 15R/33L CLSD DUE TO MAINT",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T21:59",
+     "records": [
+      {
+       "airport": "RKSI",
+       "item_type": "runway",
+       "item_id": "15R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "RKSI",
+       "item_type": "runway",
+       "item_id": "33L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S28-2",
+     "subject": "airport",
+     "text": "A) VMMC E)AD OPR HR EXTD TO 1800",
+     "start": "2027-01-16T00:00",
+     "end": "2027-01-16T06:00",
+     "records": [
+      {
+       "airport": "VMMC",
+       "item_type": "airport",
+       "item_id": "VMMC",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S28-3",
+     "subject": "runway",
+     "text": "A) VHHH E)RWY 07L/25R CLSD DUE TO MAINT",
+     "start": "2027-01-16T01:00",
+     "end": "2027-01-16T04:00",
+     "records": [
+      {
+       "airport": "VHHH",
+       "item_type": "runway",
+       "item_id": "07L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "VHHH",
+       "item_type": "runway",
+       "item_id": "25R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S28-4",
+     "subject": "taxiway",
+     "text": "A) VHHH E)TWY A(BTN A5 AND A6),B(BTN B2 AND B4) CLSD DUE TO WIP",
+     "start": "2027-01-16T00:00",
+     "end": "2027-01-16T09:00",
+     "records": [
+      {
+       "airport": "VHHH",
+       "item_type": "taxiway",
+       "item_id": "A",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "VHHH",
+       "item_type": "taxiway",
+       "item_id": "B",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S28-3",
+    "S28-4",
+    "S28-2"
+   ]
+  },
+  {
+   "id": "S29",
+   "flight": "DEMO129",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "ZBAA",
+     "time": "2027-01-15T01:00",
+     "runway": "36R",
+     "taxiways": [
+      "W",
+      "Z4"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "ZSPD",
+     "time": "2027-01-15T03:15",
+     "runway": "17L",
+     "taxiways": [
+      "P",
+      "B"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "ZSNJ",
+     "time": "2027-01-15T04:15",
+     "runway": "07",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S29-1",
+     "subject": "runway",
+     "text": "A) ZBAA E)RWY 18L/36R CLSD DUE TO MAINT",
+     "start": "2027-01-14T17:00",
+     "end": "2027-01-15T00:00",
+     "records": [
+      {
+       "airport": "ZBAA",
+       "item_type": "runway",
+       "item_id": "18L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "ZBAA",
+       "item_type": "runway",
+       "item_id": "36R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S29-2",
+     "subject": "taxiway",
+     "text": "A) ZBAA E)TWY Z4 CLSD DUE TO WIP",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "ZBAA",
+       "item_type": "taxiway",
+       "item_id": "Z4",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S29-3",
+     "subject": "runway",
+     "text": "A) ZSPD E)RWY 17L/35R CLSD FOR TKOF DUE TO MAINT",
+     "start": "2027-01-15T02:00",
+     "end": "2027-01-15T06:00",
+     "records": [
+      {
+       "airport": "ZSPD",
+       "item_type": "runway",
+       "item_id": "17L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS",
+       "label": "ltd"
+      },
+      {
+       "airport": "ZSPD",
+       "item_type": "runway",
+       "item_id": "35R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S29-4",
+     "subject": "airport",
+     "text": "A) ZSNJ E)AD NOT AVBL FOR ALTN",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "ZSNJ",
+       "item_type": "airport",
+       "item_id": "ZSNJ",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S29-5",
+     "subject": "runway",
+     "text": "A) ZSPD E)RWY 16L/34R CLSD DUE TO MAINT",
+     "start": "2027-01-15T02:00",
+     "end": "2027-01-15T06:00",
+     "records": [
+      {
+       "airport": "ZSPD",
+       "item_type": "runway",
+       "item_id": "16L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "ZSPD",
+       "item_type": "runway",
+       "item_id": "34R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S29-1",
+    "S29-2",
+    "S29-4",
+    "S29-3",
+    "S29-5"
+   ]
+  },
+  {
+   "id": "S30",
+   "flight": "DEMO130",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KSLC",
+     "time": "2027-01-15T14:00",
+     "runway": "34R",
+     "taxiways": [
+      "H",
+      "E"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KBOI",
+     "time": "2027-01-15T15:10",
+     "runway": "10R",
+     "taxiways": [
+      "B",
+      "J"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KTWF",
+     "time": "2027-01-15T16:10",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S30-1",
+     "subject": "runway",
+     "text": "A) KSLC E)RWY 16L/34R N 2000FT CLSD",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "KSLC",
+       "item_type": "runway",
+       "item_id": "16L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KSLC",
+       "item_type": "runway",
+       "item_id": "34R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S30-2",
+     "subject": "runway",
+     "text": "A) KBOI E)RWY 10R/28L WIP SNOW REMOVAL",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T17:00",
+     "records": [
+      {
+       "airport": "KBOI",
+       "item_type": "runway",
+       "item_id": "10R",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      },
+      {
+       "airport": "KBOI",
+       "item_type": "runway",
+       "item_id": "28L",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S30-3",
+     "subject": "runway",
+     "text": "A) KBOI E)RWY 10L/28R CLSD",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T17:00",
+     "records": [
+      {
+       "airport": "KBOI",
+       "item_type": "runway",
+       "item_id": "10L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KBOI",
+       "item_type": "runway",
+       "item_id": "28R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S30-4",
+     "subject": "runway",
+     "text": "A) KTWF E)RWY 08/26 CLSD",
+     "start": "2027-01-15T18:00",
+     "end": "2027-01-15T22:00",
+     "records": [
+      {
+       "airport": "KTWF",
+       "item_type": "runway",
+       "item_id": "08",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KTWF",
+       "item_type": "runway",
+       "item_id": "26",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S30-5",
+     "subject": "taxiway",
+     "text": "A) KBOI E)TWY J CLSD",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T17:00",
+     "records": [
+      {
+       "airport": "KBOI",
+       "item_type": "taxiway",
+       "item_id": "J",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S30-1",
+    "S30-5",
+    "S30-2",
+    "S30-3"
+   ]
+  },
+  {
+   "id": "S31",
+   "flight": "DEMO131",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "PANC",
+     "time": "2027-01-15T05:00",
+     "runway": "07R",
+     "taxiways": [
+      "K",
+      "R"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "PAFA",
+     "time": "2027-01-15T06:10",
+     "runway": "02L",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "PAEI",
+     "time": "2027-01-15T07:10",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S31-1",
+     "subject": "runway",
+     "text": "A) PANC E)RWY 07R/25L CLSD",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T07:00",
+     "records": [
+      {
+       "airport": "PANC",
+       "item_type": "runway",
+       "item_id": "07R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "PANC",
+       "item_type": "runway",
+       "item_id": "25L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S31-2",
+     "subject": "runway",
+     "text": "A) PAFA E)RWY 02R/20L CLSD",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T09:00",
+     "records": [
+      {
+       "airport": "PAFA",
+       "item_type": "runway",
+       "item_id": "02R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "PAFA",
+       "item_type": "runway",
+       "item_id": "20L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S31-3",
+     "subject": "airport",
+     "text": "A) PAEI E)AD CLSD EXC MIL",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "PAEI",
+       "item_type": "airport",
+       "item_id": "PAEI",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S31-4",
+     "subject": "taxiway",
+     "text": "A) PAFA E)TWY A, B, C, D CLSD TO ACFT MORE THAN 100000LB",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "PAFA",
+       "item_type": "taxiway",
+       "item_id": "A",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "PAFA",
+       "item_type": "taxiway",
+       "item_id": "B",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "PAFA",
+       "item_type": "taxiway",
+       "item_id": "C",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "PAFA",
+       "item_type": "taxiway",
+       "item_id": "D",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S31-5",
+     "subject": "runway",
+     "text": "A) PAFA E)RWY 02L/20R PATCHY THIN ICE",
+     "start": "2027-01-15T05:00",
+     "end": "2027-01-15T09:00",
+     "records": [
+      {
+       "airport": "PAFA",
+       "item_type": "runway",
+       "item_id": "02L",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      },
+      {
+       "airport": "PAFA",
+       "item_type": "runway",
+       "item_id": "20R",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S31-1",
+    "S31-4",
+    "S31-3",
+    "S31-2",
+    "S31-5"
+   ]
+  },
+  {
+   "id": "S32",
+   "flight": "DEMO132",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "FAOR",
+     "time": "2027-01-15T08:00",
+     "runway": "21R",
+     "taxiways": [
+      "A",
+      "N"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "FACT",
+     "time": "2027-01-15T10:10",
+     "runway": "19",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "FAGG",
+     "time": "2027-01-15T11:10",
+     "runway": "29",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S32-1",
+     "subject": "runway",
+     "text": "A) FAOR E)RWY 03L/21R CLSD FOR LDG. AVBL FOR TKOF",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "FAOR",
+       "item_type": "runway",
+       "item_id": "03L",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "FAOR",
+       "item_type": "runway",
+       "item_id": "21R",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S32-2",
+     "subject": "runway",
+     "text": "A) FACT E)RWY 01/19 CLSD",
+     "start": "2027-01-15T08:00",
+     "end": "2027-01-15T09:09",
+     "records": [
+      {
+       "airport": "FACT",
+       "item_type": "runway",
+       "item_id": "01",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "FACT",
+       "item_type": "runway",
+       "item_id": "19",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S32-3",
+     "subject": "airport",
+     "text": "A) FAGG E)AD FIRE FIGHTING CATEGORY REDUCED FM CAT 7 TO CAT 5. ACFT ABOVE CAT 5 NOT ACCEPTED",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "FAGG",
+       "item_type": "airport",
+       "item_id": "FAGG",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S32-4",
+     "subject": "taxiway",
+     "text": "A) FACT E)TWY A BTN A3 AND A5 CLSD",
+     "start": "2027-01-15T08:00",
+     "end": "2027-01-15T14:00",
+     "records": [
+      {
+       "airport": "FACT",
+       "item_type": "taxiway",
+       "item_id": "A",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S32-4",
+    "S32-3",
+    "S32-1"
+   ]
+  },
+  {
+   "id": "S33",
+   "flight": "DEMO133",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "SBGR",
+     "time": "2027-01-15T15:00",
+     "runway": "10L",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "SBGL",
+     "time": "2027-01-15T16:10",
+     "runway": "15",
+     "taxiways": [
+      "M",
+      "N"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "SBKP",
+     "time": "2027-01-15T17:10",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S33-1",
+     "subject": "runway",
+     "text": "A) SBGR E)RWY 10L/28R CLSD DUE WIP",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T19:00",
+     "records": [
+      {
+       "airport": "SBGR",
+       "item_type": "runway",
+       "item_id": "10L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "SBGR",
+       "item_type": "runway",
+       "item_id": "28R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S33-2",
+     "subject": "runway",
+     "text": "A) SBGL E)RWY 10/28 CLSD DUE WIP",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T19:00",
+     "records": [
+      {
+       "airport": "SBGL",
+       "item_type": "runway",
+       "item_id": "10",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "SBGL",
+       "item_type": "runway",
+       "item_id": "28",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S33-3",
+     "subject": "airport",
+     "text": "A) SBKP E)AD CLSD TO NON SKED FLT",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "SBKP",
+       "item_type": "airport",
+       "item_id": "SBKP",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S33-4",
+     "subject": "taxiway",
+     "text": "A) SBGL E)TWY N CLSD DUE WIP",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T19:00",
+     "records": [
+      {
+       "airport": "SBGL",
+       "item_type": "taxiway",
+       "item_id": "N",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S33-1",
+    "S33-4",
+    "S33-3",
+    "S33-2"
+   ]
+  },
+  {
+   "id": "S34",
+   "flight": "DEMO134",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KEWR",
+     "time": "2027-01-15T21:00",
+     "runway": "22R",
+     "taxiways": [
+      "P",
+      "R"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KBUF",
+     "time": "2027-01-15T22:15",
+     "runway": "23",
+     "taxiways": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KROC",
+     "time": "2027-01-15T23:15",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S34-1",
+     "subject": "runway",
+     "text": "A) KEWR E)RWY 04L/22R CLSD",
+     "start": "2027-01-15T18:00",
+     "end": "2027-01-15T19:59",
+     "records": [
+      {
+       "airport": "KEWR",
+       "item_type": "runway",
+       "item_id": "04L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KEWR",
+       "item_type": "runway",
+       "item_id": "22R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S34-2",
+     "subject": "runway",
+     "text": "A) KEWR E)RWY 11/29 CLSD",
+     "start": "2027-01-15T18:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "KEWR",
+       "item_type": "runway",
+       "item_id": "11",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KEWR",
+       "item_type": "runway",
+       "item_id": "29",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S34-3",
+     "subject": "taxiway",
+     "text": "A) KEWR E)TWY P BTN TWY W AND TWY Y CLSD",
+     "start": "2027-01-15T20:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "KEWR",
+       "item_type": "taxiway",
+       "item_id": "P",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S34-4",
+     "subject": "runway",
+     "text": "A) KBUF E)RWY 05/23 CLSD",
+     "start": "2027-01-15T20:00",
+     "end": "2027-01-15T21:14",
+     "records": [
+      {
+       "airport": "KBUF",
+       "item_type": "runway",
+       "item_id": "05",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KBUF",
+       "item_type": "runway",
+       "item_id": "23",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S34-5",
+     "subject": "airport",
+     "text": "A) KROC E)AD SFC WIP SNOW REMOVAL",
+     "start": "2027-01-15T21:00",
+     "end": "2027-01-16T04:00",
+     "records": [
+      {
+       "airport": "KROC",
+       "item_type": "airport",
+       "item_id": "KROC",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S34-3",
+    "S34-2",
+    "S34-5"
+   ]
+  },
+  {
+   "id": "S35",
+   "flight": "DEMO135",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KSAN",
+     "time": "2027-01-15T07:00",
+     "runway": "27",
+     "taxiways": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KSMF",
+     "time": "2027-01-15T08:30",
+     "runway": "17L",
+     "taxiways": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KOAK",
+     "time": "2027-01-15T09:30",
+     "runway": "30",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S35-1",
+     "subject": "runway",
+     "text": "A) KSMF E)RWY 17R/35L CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "KSMF",
+       "item_type": "runway",
+       "item_id": "17R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KSMF",
+       "item_type": "runway",
+       "item_id": "35L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S35-2",
+     "subject": "runway",
+     "text": "A) KOAK E)RWY 12/30 CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "KOAK",
+       "item_type": "runway",
+       "item_id": "12",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KOAK",
+       "item_type": "runway",
+       "item_id": "30",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S35-3",
+     "subject": "airport",
+     "text": "A) KSAN E)AD CLSD FOR TKOF 0630-1430 EXC EMERG",
+     "start": "2027-01-15T06:30",
+     "end": "2027-01-15T14:30",
+     "records": [
+      {
+       "airport": "KSAN",
+       "item_type": "airport",
+       "item_id": "KSAN",
+       "status": "restricted",
+       "restriction": "TAKEOFFS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S35-4",
+     "subject": "taxiway",
+     "text": "A) KSMF E)TWY D CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "KSMF",
+       "item_type": "taxiway",
+       "item_id": "D",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S35-3",
+    "S35-4",
+    "S35-2",
+    "S35-1"
+   ]
+  },
+  {
+   "id": "S36",
+   "flight": "DEMO136",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "EPWA",
+     "time": "2027-01-15T13:00",
+     "runway": "29",
+     "taxiways": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "EPKK",
+     "time": "2027-01-15T14:00",
+     "runway": "25",
+     "taxiways": [
+      "K",
+      "C"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "EPKT",
+     "time": "2027-01-15T15:00",
+     "runway": "26",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S36-1",
+     "subject": "runway",
+     "text": "A) EPWA E)RWY 11/29 CLOSED",
+     "start": "2027-01-15T11:00",
+     "end": "2027-01-15T16:00",
+     "records": [
+      {
+       "airport": "EPWA",
+       "item_type": "runway",
+       "item_id": "11",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "EPWA",
+       "item_type": "runway",
+       "item_id": "29",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S36-2",
+     "subject": "airport",
+     "text": "A) EPKK E)AD RESERVED FOR STATE FLIGHTS",
+     "start": "2027-01-15T13:30",
+     "end": "2027-01-15T14:30",
+     "records": [
+      {
+       "airport": "EPKK",
+       "item_type": "airport",
+       "item_id": "EPKK",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S36-3",
+     "subject": "runway",
+     "text": "A) EPKT E)RWY 08/26 NEW DESIGNATOR 07/25 PLANNED. NO CHANGE TODAY",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "EPKT",
+       "item_type": "runway",
+       "item_id": "08",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      },
+      {
+       "airport": "EPKT",
+       "item_type": "runway",
+       "item_id": "26",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S36-4",
+     "subject": "taxiway",
+     "text": "A) EPWA E)TWY E CLSD BTN TWY A AND TWY S",
+     "start": "2027-01-15T11:00",
+     "end": "2027-01-15T16:00",
+     "records": [
+      {
+       "airport": "EPWA",
+       "item_type": "taxiway",
+       "item_id": "E",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S36-1",
+    "S36-2",
+    "S36-4",
+    "S36-3"
+   ]
+  },
+  {
+   "id": "S37",
+   "flight": "DEMO137",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "LTFM",
+     "time": "2027-01-15T09:00",
+     "runway": "35L",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "LGAV",
+     "time": "2027-01-15T10:40",
+     "runway": "03L",
+     "taxiways": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "LGTS",
+     "time": "2027-01-15T11:40",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S37-1",
+     "subject": "runway",
+     "text": "A) LTFM E)RWY 17R/35L CLSD DUE TO WIP",
+     "start": "2027-01-15T10:01",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "LTFM",
+       "item_type": "runway",
+       "item_id": "17R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LTFM",
+       "item_type": "runway",
+       "item_id": "35L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S37-2",
+     "subject": "runway",
+     "text": "A) LGAV E)RWY 03L/21R CLSD DUE TO WIP",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "LGAV",
+       "item_type": "runway",
+       "item_id": "03L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LGAV",
+       "item_type": "runway",
+       "item_id": "21R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S37-3",
+     "subject": "airport",
+     "text": "A) LGTS E)AD OPR HR 0400-2100",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "LGTS",
+       "item_type": "airport",
+       "item_id": "LGTS",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S37-4",
+     "subject": "taxiway",
+     "text": "A) LGAV E)TWY C LTD TO ACFT CODE C",
+     "start": "2027-01-15T09:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "LGAV",
+       "item_type": "taxiway",
+       "item_id": "C",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S37-5",
+     "subject": "taxiway",
+     "text": "A) LTFM E)TWY E1 CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "LTFM",
+       "item_type": "taxiway",
+       "item_id": "E1",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S37-2",
+    "S37-4",
+    "S37-3"
+   ]
+  },
+  {
+   "id": "S38",
+   "flight": "DEMO138",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "NZAA",
+     "time": "2027-01-15T20:00",
+     "runway": "23L",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "NZWN",
+     "time": "2027-01-15T21:15",
+     "runway": "34",
+     "taxiways": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "NZCH",
+     "time": "2027-01-15T22:15",
+     "runway": "20",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S38-1",
+     "subject": "runway",
+     "text": "A) NZAA E)RWY 05R/23L CLSD DUE WIP",
+     "start": "2027-01-15T18:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "NZAA",
+       "item_type": "runway",
+       "item_id": "05R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "NZAA",
+       "item_type": "runway",
+       "item_id": "23L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S38-2",
+     "subject": "runway",
+     "text": "A) NZWN E)RWY 16/34 REDUCED DECLARED DIST: RWY 34 TORA 1800M LDA 1700M",
+     "start": "2027-01-15T12:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "NZWN",
+       "item_type": "runway",
+       "item_id": "34",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S38-3",
+     "subject": "taxiway",
+     "text": "A) NZAA E)TWY B CLSD BTN TWY B3 AND TWY B5",
+     "start": "2027-01-15T18:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "NZAA",
+       "item_type": "taxiway",
+       "item_id": "B",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S38-4",
+     "subject": "runway",
+     "text": "A) NZCH E)RWY 02/20 CLSD DUE WIP",
+     "start": "2027-01-15T20:00",
+     "end": "2027-01-15T21:14",
+     "records": [
+      {
+       "airport": "NZCH",
+       "item_type": "runway",
+       "item_id": "02",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "NZCH",
+       "item_type": "runway",
+       "item_id": "20",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S38-1",
+    "S38-3",
+    "S38-2"
+   ]
+  },
+  {
+   "id": "S39",
+   "flight": "DEMO139",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KCVG",
+     "time": "2027-01-15T10:00",
+     "runway": "27",
+     "taxiways": [
+      "S",
+      "T"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KCVG",
+     "time": "2027-01-15T11:00",
+     "runway": "27",
+     "taxiways": [
+      "S",
+      "T"
+     ]
+    }
+   ],
+   "notices": [
+    {
+     "key": "S39-1",
+     "subject": "runway",
+     "text": "A) KCVG E)RWY 09/27 CLSD",
+     "start": "2027-01-15T11:45",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "09",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "27",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S39-2",
+     "subject": "taxiway",
+     "text": "A) KCVG E)TWY T CLSD",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T09:30",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "taxiway",
+       "item_id": "T",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S39-3",
+     "subject": "runway",
+     "text": "A) KCVG E)RWY 18L/36R CLSD",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "18L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "36R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S39-4",
+     "subject": "airport",
+     "text": "A) KCVG E)AD OPEN. CLOSURE CNL",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "airport",
+       "item_id": "KCVG",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S39-1",
+    "S39-2",
+    "S39-3",
+    "S39-4"
+   ]
+  },
+  {
+   "id": "S40",
+   "flight": "DEMO140",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KIND",
+     "time": "2027-01-15T03:00",
+     "runway": "23R",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KMEM",
+     "time": "2027-01-15T04:20",
+     "runway": "36L",
+     "taxiways": [
+      "V",
+      "W"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KLIT",
+     "time": "2027-01-15T05:20",
+     "runway": "04L",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S40-1",
+     "subject": "airport",
+     "text": "A) KIND E)???",
+     "start": "2027-01-15T02:00",
+     "end": "2027-01-15T06:00",
+     "records": [],
+     "expected": "undecided"
+    },
+    {
+     "key": "S40-2",
+     "subject": "runway",
+     "text": "A) KMEM E)RWY 18R/36L CLSD",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "KMEM",
+       "item_type": "runway",
+       "item_id": "18R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KMEM",
+       "item_type": "runway",
+       "item_id": "36L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S40-3",
+     "subject": "runway",
+     "text": "A) KLIT E)RWY 04L/22R CLSD EXC 2HR PPR",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "KLIT",
+       "item_type": "runway",
+       "item_id": "04L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KLIT",
+       "item_type": "runway",
+       "item_id": "22R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S40-4",
+     "subject": "taxiway",
+     "text": "A) KMEM E)TWY V BTN TWY V3 AND TWY V5 CLSD",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "KMEM",
+       "item_type": "taxiway",
+       "item_id": "V",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S40-2",
+    "S40-1",
+    "S40-4",
+    "S40-3"
+   ]
+  },
+  {
+   "id": "S41",
+   "flight": "DEMO141",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "PHNL",
+     "time": "2027-01-15T08:00",
+     "runway": "08R",
+     "taxiways": [
+      "RB",
+      "RT"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "PHOG",
+     "time": "2027-01-15T08:45",
+     "runway": "02",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "PHKO",
+     "time": "2027-01-15T09:45",
+     "runway": "17",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S41-1",
+     "subject": "runway",
+     "text": "A) PHNL E)RWY 08R/26L CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "PHNL",
+       "item_type": "runway",
+       "item_id": "08R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "PHNL",
+       "item_type": "runway",
+       "item_id": "26L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S41-2",
+     "subject": "runway",
+     "text": "A) PHNL E)RWY 04R/22L CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "PHNL",
+       "item_type": "runway",
+       "item_id": "04R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "PHNL",
+       "item_type": "runway",
+       "item_id": "22L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S41-3",
+     "subject": "taxiway",
+     "text": "A) PHNL E)TWY RT CLSD",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "PHNL",
+       "item_type": "taxiway",
+       "item_id": "RT",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S41-4",
+     "subject": "runway",
+     "text": "A) PHOG E)RWY 02/20 CLSD",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T14:00",
+     "records": [
+      {
+       "airport": "PHOG",
+       "item_type": "runway",
+       "item_id": "02",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "PHOG",
+       "item_type": "runway",
+       "item_id": "20",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S41-5",
+     "subject": "airport",
+     "text": "A) PHKO E)AD CLSD 1000-1400",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T14:00",
+     "records": [
+      {
+       "airport": "PHKO",
+       "item_type": "airport",
+       "item_id": "PHKO",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S41-1",
+    "S41-3",
+    "S41-5",
+    "S41-2"
+   ]
+  },
+  {
+   "id": "S42",
+   "flight": "DEMO142",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KTPA",
+     "time": "2027-01-15T17:00",
+     "runway": "19R",
+     "taxiways": [
+      "W",
+      "J"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KMCO",
+     "time": "2027-01-15T18:00",
+     "runway": "17L",
+     "taxiways": [
+      "F",
+      "G"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KSFB",
+     "time": "2027-01-15T19:00",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S42-1",
+     "subject": "runway",
+     "text": "A) KTPA E)RWY 01L/19R CLSD",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T21:00",
+     "records": [
+      {
+       "airport": "KTPA",
+       "item_type": "runway",
+       "item_id": "01L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KTPA",
+       "item_type": "runway",
+       "item_id": "19R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S42-2",
+     "subject": "taxiway",
+     "text": "A) KMCO E)TWY G, G2, G3 CLSD",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T21:00",
+     "records": [
+      {
+       "airport": "KMCO",
+       "item_type": "taxiway",
+       "item_id": "G",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "KMCO",
+       "item_type": "taxiway",
+       "item_id": "G2",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "KMCO",
+       "item_type": "taxiway",
+       "item_id": "G3",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S42-3",
+     "subject": "runway",
+     "text": "A) KMCO E)RWY 17R/35L CLSD",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T21:00",
+     "records": [
+      {
+       "airport": "KMCO",
+       "item_type": "runway",
+       "item_id": "17R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KMCO",
+       "item_type": "runway",
+       "item_id": "35L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S42-4",
+     "subject": "runway",
+     "text": "A) KSFB E)RWY 09L/27R CLSD",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T21:00",
+     "records": [
+      {
+       "airport": "KSFB",
+       "item_type": "runway",
+       "item_id": "09L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KSFB",
+       "item_type": "runway",
+       "item_id": "27R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S42-5",
+     "subject": "runway",
+     "text": "A) KSFB E)RWY 18/36 CLSD",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T17:59",
+     "records": [
+      {
+       "airport": "KSFB",
+       "item_type": "runway",
+       "item_id": "18",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KSFB",
+       "item_type": "runway",
+       "item_id": "36",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S42-1",
+    "S42-2",
+    "S42-4",
+    "S42-3"
+   ]
+  },
+  {
+   "id": "S43",
+   "flight": "DEMO143",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "UUEE",
+     "time": "2027-01-15T04:00",
+     "runway": "24C",
+     "taxiways": [
+      "5",
+      "B"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "ULLI",
+     "time": "2027-01-15T05:30",
+     "runway": "10R",
+     "taxiways": [
+      "D",
+      "A"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "EFHK",
+     "time": "2027-01-15T06:30",
+     "runway": "15",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S43-1",
+     "subject": "runway",
+     "text": "A) UUEE E)RWY 06C/24C CLSD DUE TO WIP",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T07:00",
+     "records": [
+      {
+       "airport": "UUEE",
+       "item_type": "runway",
+       "item_id": "06C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "UUEE",
+       "item_type": "runway",
+       "item_id": "24C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S43-2",
+     "subject": "airport",
+     "text": "A) ULLI E)AD OPR HR FOR CIV ACFT: 0000-0430 0630-2359. AD CLSD FOR ARR/DEP 0430-0630",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "ULLI",
+       "item_type": "airport",
+       "item_id": "ULLI",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S43-3",
+     "subject": "taxiway",
+     "text": "A) ULLI E)TWY D NOT AVBL DUE TO WIP",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "ULLI",
+       "item_type": "taxiway",
+       "item_id": "D",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S43-4",
+     "subject": "runway",
+     "text": "A) EFHK E)RWY 15/33 CLSD",
+     "start": "2027-01-15T08:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "EFHK",
+       "item_type": "runway",
+       "item_id": "15",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "EFHK",
+       "item_type": "runway",
+       "item_id": "33",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S43-1",
+    "S43-2",
+    "S43-3"
+   ]
+  },
+  {
+   "id": "S44",
+   "flight": "DEMO144",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "HECA",
+     "time": "2027-01-15T12:00",
+     "runway": "05C",
+     "taxiways": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "HEGN",
+     "time": "2027-01-15T13:10",
+     "runway": "16L",
+     "taxiways": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "HESH",
+     "time": "2027-01-15T14:10",
+     "runway": null,
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S44-1",
+     "subject": "runway",
+     "text": "A) HECA E)RWY 05C/23C CLSD DUE MAINT",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "HECA",
+       "item_type": "runway",
+       "item_id": "05C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "HECA",
+       "item_type": "runway",
+       "item_id": "23C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S44-2",
+     "subject": "runway",
+     "text": "A) HEGN E)RWY 16L/34R CLSD DUE MAINT",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "HEGN",
+       "item_type": "runway",
+       "item_id": "16L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "HEGN",
+       "item_type": "runway",
+       "item_id": "34R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S44-3",
+     "subject": "airport",
+     "text": "A) HESH E)AD ONLY AVBL FOR ACFT WITH PRIOR PERMISSION",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "HESH",
+       "item_type": "airport",
+       "item_id": "HESH",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S44-4",
+     "subject": "taxiway",
+     "text": "A) HEGN E)TWY E CLSD DUE MAINT",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "HEGN",
+       "item_type": "taxiway",
+       "item_id": "E",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S44-1",
+    "S44-4",
+    "S44-3"
+   ]
+  },
+  {
+   "id": "S45",
+   "flight": "DEMO145",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KSDF",
+     "time": "2027-01-15T23:00",
+     "runway": "35L",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KDFW",
+     "time": "2027-01-16T01:00",
+     "runway": "13R",
+     "taxiways": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KDAL",
+     "time": "2027-01-16T02:00",
+     "runway": "13L",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S45-1",
+     "subject": "runway",
+     "text": "A) KDFW E)RWY 13R/31L CLSD",
+     "start": "2027-01-16T00:00",
+     "end": "2027-01-16T06:00",
+     "records": [
+      {
+       "airport": "KDFW",
+       "item_type": "runway",
+       "item_id": "13R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KDFW",
+       "item_type": "runway",
+       "item_id": "31L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S45-2",
+     "subject": "runway",
+     "text": "A) KDAL E)RWY 13L/31R CLSD",
+     "start": "2027-01-16T00:00",
+     "end": "2027-01-16T06:00",
+     "records": [
+      {
+       "airport": "KDAL",
+       "item_type": "runway",
+       "item_id": "13L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KDAL",
+       "item_type": "runway",
+       "item_id": "31R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S45-3",
+     "subject": "airport",
+     "text": "A) KSDF E)AD CLSD TO ACFT WINGSPAN MORE THAN 214FT EXC 2HR PPR",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-16T06:00",
+     "records": [
+      {
+       "airport": "KSDF",
+       "item_type": "airport",
+       "item_id": "KSDF",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S45-4",
+     "subject": "taxiway",
+     "text": "A) KDFW E)TWY D CLSD",
+     "start": "2027-01-16T00:00",
+     "end": "2027-01-16T06:00",
+     "records": [
+      {
+       "airport": "KDFW",
+       "item_type": "taxiway",
+       "item_id": "D",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S45-5",
+     "subject": "runway",
+     "text": "A) KSDF E)RWY 17L/35R CLSD",
+     "start": "2027-01-15T20:00",
+     "end": "2027-01-16T06:00",
+     "records": [
+      {
+       "airport": "KSDF",
+       "item_type": "runway",
+       "item_id": "17L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KSDF",
+       "item_type": "runway",
+       "item_id": "35R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S45-3",
+    "S45-1",
+    "S45-4",
+    "S45-2",
+    "S45-5"
+   ]
+  },
+  {
+   "id": "S46",
+   "flight": "DEMO146",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "LPPT",
+     "time": "2027-01-15T06:00",
+     "runway": "02",
+     "taxiways": [
+      "M",
+      "U"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "LPPR",
+     "time": "2027-01-15T07:00",
+     "runway": "35",
+     "taxiways": [
+      "F",
+      "A"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "LPFR",
+     "time": "2027-01-15T08:00",
+     "runway": "28",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S46-1",
+     "subject": "runway",
+     "text": "A) LPPT E)RWY 02/20 CLSD DUE TO MAINT",
+     "start": "2027-01-14T23:00",
+     "end": "2027-01-15T05:00",
+     "records": [
+      {
+       "airport": "LPPT",
+       "item_type": "runway",
+       "item_id": "02",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LPPT",
+       "item_type": "runway",
+       "item_id": "20",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S46-2",
+     "subject": "runway",
+     "text": "A) LPPR E)RWY 17/35 CLSD EXC FOR LDG",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "LPPR",
+       "item_type": "runway",
+       "item_id": "17",
+       "status": "restricted",
+       "restriction": "TAKEOFFS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LPPR",
+       "item_type": "runway",
+       "item_id": "35",
+       "status": "restricted",
+       "restriction": "TAKEOFFS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S46-3",
+     "subject": "airport",
+     "text": "A) LPFR E)AD OPR HR 0500-2300",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "LPFR",
+       "item_type": "airport",
+       "item_id": "LPFR",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S46-4",
+     "subject": "taxiway",
+     "text": "A) LPPR E)TWY F CLSD",
+     "start": "2027-01-15T04:00",
+     "end": "2027-01-15T10:00",
+     "records": [
+      {
+       "airport": "LPPR",
+       "item_type": "taxiway",
+       "item_id": "F",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S46-1",
+    "S46-4",
+    "S46-2",
+    "S46-3"
+   ]
+  },
+  {
+   "id": "S47",
+   "flight": "DEMO147",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KRSW",
+     "time": "2027-01-15T15:00",
+     "runway": "06",
+     "taxiways": [
+      "A",
+      "F"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KATL",
+     "time": "2027-01-15T16:40",
+     "runway": "26R",
+     "taxiways": [
+      "E",
+      "D"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KCHS",
+     "time": "2027-01-15T17:40",
+     "runway": "15",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S47-1",
+     "subject": "runway",
+     "text": "A) KATL E)RWY 08L/26R CLSD",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T19:00",
+     "records": [
+      {
+       "airport": "KATL",
+       "item_type": "runway",
+       "item_id": "08L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KATL",
+       "item_type": "runway",
+       "item_id": "26R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S47-2",
+     "subject": "runway",
+     "text": "A) KATL E)RWY 10/28 CLSD",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T19:00",
+     "records": [
+      {
+       "airport": "KATL",
+       "item_type": "runway",
+       "item_id": "10",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KATL",
+       "item_type": "runway",
+       "item_id": "28",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S47-3",
+     "subject": "taxiway",
+     "text": "A) KATL E)TWY E, TWY D BTN TWY E AND RWY 08R/26L CLSD",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T19:00",
+     "records": [
+      {
+       "airport": "KATL",
+       "item_type": "taxiway",
+       "item_id": "E",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      },
+      {
+       "airport": "KATL",
+       "item_type": "taxiway",
+       "item_id": "D",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S47-4",
+     "subject": "runway",
+     "text": "A) KCHS E)RWY 15/33 CLSD EXC MIL",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T21:00",
+     "records": [
+      {
+       "airport": "KCHS",
+       "item_type": "runway",
+       "item_id": "15",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCHS",
+       "item_type": "runway",
+       "item_id": "33",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S47-5",
+     "subject": "airport",
+     "text": "A) KRSW E)AD WLDLF ACT INCREASED",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "KRSW",
+       "item_type": "airport",
+       "item_id": "KRSW",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S47-1",
+    "S47-3",
+    "S47-4",
+    "S47-5",
+    "S47-2"
+   ]
+  },
+  {
+   "id": "S48",
+   "flight": "DEMO148",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "VTBS",
+     "time": "2027-01-15T01:00",
+     "runway": "19L",
+     "taxiways": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "VTSP",
+     "time": "2027-01-15T02:25",
+     "runway": "27",
+     "taxiways": [
+      "A",
+      "H"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "VTSG",
+     "time": "2027-01-15T03:25",
+     "runway": "32",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S48-1",
+     "subject": "runway",
+     "text": "A) VTBS E)RWY 01R/19L CLSD DUE MAINT",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T04:00",
+     "records": [
+      {
+       "airport": "VTBS",
+       "item_type": "runway",
+       "item_id": "01R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "VTBS",
+       "item_type": "runway",
+       "item_id": "19L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "undecided"
+    },
+    {
+     "key": "S48-2",
+     "subject": "airport",
+     "text": "A) VTSG E)AD OPR HR ATS AND ARO HR OF SER EXTD TO 1700",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T17:00",
+     "records": [
+      {
+       "airport": "VTSG",
+       "item_type": "airport",
+       "item_id": "VTSG",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    },
+    {
+     "key": "S48-3",
+     "subject": "runway",
+     "text": "A) VTSP E)RWY 09/27 CLSD DUE MAINT",
+     "start": "2027-01-15T19:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "VTSP",
+       "item_type": "runway",
+       "item_id": "09",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "VTSP",
+       "item_type": "runway",
+       "item_id": "27",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S48-4",
+     "subject": "taxiway",
+     "text": "A) VTSP E)TWY H CLSD DUE WIP",
+     "start": "2027-01-15T01:00",
+     "end": "2027-01-15T05:00",
+     "records": [
+      {
+       "airport": "VTSP",
+       "item_type": "taxiway",
+       "item_id": "H",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    }
+   ],
+   "expected_order": [
+    "S48-1",
+    "S48-4",
+    "S48-2"
+   ]
+  },
+  {
+   "id": "S49",
+   "flight": "DEMO149",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KCVG",
+     "time": "2027-01-15T17:00",
+     "runway": "36R",
+     "taxiways": [
+      "E",
+      "D"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KATL",
+     "time": "2027-01-15T18:20",
+     "runway": "28",
+     "taxiways": [
+      "SG",
+      "R"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KBHM",
+     "time": "2027-01-15T19:20",
+     "runway": "24",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S49-1",
+     "subject": "runway",
+     "text": "A) KCVG E)RWY 18L/36R CLSD",
+     "start": "2027-01-15T15:00",
+     "end": "2027-01-15T20:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "18L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "36R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S49-2",
+     "subject": "taxiway",
+     "text": "A) KATL E)TWY SG CLSD",
+     "start": "2027-01-15T17:00",
+     "end": "2027-01-15T22:00",
+     "records": [
+      {
+       "airport": "KATL",
+       "item_type": "taxiway",
+       "item_id": "SG",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S49-3",
+     "subject": "runway",
+     "text": "A) KATL E)RWY 11/28 CLSD",
+     "start": "2027-01-15T17:00",
+     "end": "2027-01-15T22:00",
+     "records": [
+      {
+       "airport": "KATL",
+       "item_type": "runway",
+       "item_id": "11",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KATL",
+       "item_type": "runway",
+       "item_id": "28",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "undecided"
+    },
+    {
+     "key": "S49-4",
+     "subject": "airport",
+     "text": "A) KBHM E)AD OPR HR 24HR",
+     "start": "2027-01-15T00:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "KBHM",
+       "item_type": "airport",
+       "item_id": "KBHM",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "expected": "advice"
+    }
+   ],
+   "expected_order": [
+    "S49-1",
+    "S49-3",
+    "S49-2",
+    "S49-4"
+   ]
+  },
+  {
+   "id": "S50",
+   "flight": "DEMO150",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KORD",
+     "time": "2027-01-15T09:00",
+     "runway": "28R",
+     "taxiways": [
+      "A",
+      "LL"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KCVG",
+     "time": "2027-01-15T10:15",
+     "runway": "36C",
+     "taxiways": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KIND",
+     "time": "2027-01-15T11:15",
+     "runway": "23L",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S50-1",
+     "subject": "runway",
+     "text": "A) KORD E)RWY 10L/28R CLSD EXC TAX",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "KORD",
+       "item_type": "runway",
+       "item_id": "10L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KORD",
+       "item_type": "runway",
+       "item_id": "28R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "critical"
+    },
+    {
+     "key": "S50-2",
+     "subject": "taxiway",
+     "text": "A) KCVG E)TWY C BTN TWY C3 AND TWY C6 CLSD",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "taxiway",
+       "item_id": "C",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S50-3",
+     "subject": "runway",
+     "text": "A) KIND E)RWY 23L LTD TO ACFT 12500LB OR LESS",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T14:00",
+     "records": [
+      {
+       "airport": "KIND",
+       "item_type": "runway",
+       "item_id": "23L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": "major"
+    },
+    {
+     "key": "S50-4",
+     "subject": "airport",
+     "text": "A) KMDW E)AD CLSD",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T14:00",
+     "records": [
+      {
+       "airport": "KMDW",
+       "item_type": "airport",
+       "item_id": "KMDW",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    },
+    {
+     "key": "S50-5",
+     "subject": "airport",
+     "text": "A) KCVG E)AD CLSD",
+     "start": "2027-01-15T14:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "airport",
+       "item_id": "KCVG",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "expected": null
+    }
+   ],
+   "expected_order": [
+    "S50-1",
+    "S50-2",
+    "S50-3"
+   ]
+  }
+ ]
+}

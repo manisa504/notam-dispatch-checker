@@ -1,0 +1,697 @@
+{
+  "gate": 2,
+  "split": "test",
+  "notices": 1000,
+  "frozen": true,
+  "rule": [
+    "rules"
+  ],
+  "passed": true,
+  "methods": {
+    "rules": {
+      "scores": {
+        "all": {
+          "notices": 1000,
+          "items": 1604,
+          "identifier_recall": 0.9171,
+          "identifier_precision": 0.9369,
+          "status_accuracy_on_found_items": 0.9449,
+          "restriction_accuracy_on_found_items": 0.9381,
+          "exact_match": 0.8117,
+          "notices_fully_correct": 0.799,
+          "restrictions": 1183,
+          "restrictions_caught": 997,
+          "restrictions_missed": 186,
+          "restrictions_to_person": 0,
+          "notices_to_person": 0,
+          "share_of_notices_to_person": 0.0,
+          "restriction_recall": 0.8428,
+          "restriction_recall_interval": [
+            0.7918,
+            0.8878
+          ],
+          "false_restrictions": 86
+        },
+        "airport": {
+          "notices": 534,
+          "items": 534,
+          "identifier_recall": 1.0,
+          "identifier_precision": 1.0,
+          "status_accuracy_on_found_items": 0.9139,
+          "restriction_accuracy_on_found_items": 0.9775,
+          "exact_match": 0.8933,
+          "notices_fully_correct": 0.8933,
+          "restrictions": 211,
+          "restrictions_caught": 171,
+          "restrictions_missed": 40,
+          "restrictions_to_person": 0,
+          "notices_to_person": 0,
+          "share_of_notices_to_person": 0.0,
+          "restriction_recall": 0.8104,
+          "restriction_recall_interval": [
+            0.7536,
+            0.8626
+          ],
+          "false_restrictions": 1
+        },
+        "runway": {
+          "notices": 269,
+          "items": 531,
+          "identifier_recall": 0.9755,
+          "identifier_precision": 0.9505,
+          "status_accuracy_on_found_items": 0.9324,
+          "restriction_accuracy_on_found_items": 0.9556,
+          "exact_match": 0.8701,
+          "notices_fully_correct": 0.7918,
+          "restrictions": 433,
+          "restrictions_caught": 407,
+          "restrictions_missed": 26,
+          "restrictions_to_person": 0,
+          "notices_to_person": 0,
+          "share_of_notices_to_person": 0.0,
+          "restriction_recall": 0.94,
+          "restriction_recall_interval": [
+            0.9093,
+            0.9674
+          ],
+          "false_restrictions": 13
+        },
+        "taxiway": {
+          "notices": 197,
+          "items": 539,
+          "identifier_recall": 0.7774,
+          "identifier_precision": 0.8534,
+          "status_accuracy_on_found_items": 1.0,
+          "restriction_accuracy_on_found_items": 0.8663,
+          "exact_match": 0.6735,
+          "notices_fully_correct": 0.5533,
+          "restrictions": 539,
+          "restrictions_caught": 419,
+          "restrictions_missed": 120,
+          "restrictions_to_person": 0,
+          "notices_to_person": 0,
+          "share_of_notices_to_person": 0.0,
+          "restriction_recall": 0.7774,
+          "restriction_recall_interval": [
+            0.6834,
+            0.8738
+          ],
+          "false_restrictions": 72
+        }
+      },
+      "cost_usd_per_1000_notices": 0
+    },
+    "one_prompt": {
+      "scores": {
+        "all": {
+          "notices": 1000,
+          "items": 1604,
+          "identifier_recall": 0.9726,
+          "identifier_precision": 0.9762,
+          "status_accuracy_on_found_items": 0.9673,
+          "restriction_accuracy_on_found_items": 0.9365,
+          "exact_match": 0.8815,
+          "notices_fully_correct": 0.864,
+          "restrictions": 1183,
+          "restrictions_caught": 1125,
+          "restrictions_missed": 58,
+          "restrictions_to_person": 0,
+          "notices_to_person": 0,
+          "share_of_notices_to_person": 0.0,
+          "restriction_recall": 0.951,
+          "restriction_recall_interval": [
+            0.9259,
+            0.9718
+          ],
+          "false_restrictions": 51
+        },
+        "airport": {
+          "notices": 534,
+          "items": 534,
+          "identifier_recall": 1.0,
+          "identifier_precision": 1.0,
+          "status_accuracy_on_found_items": 0.9382,
+          "restriction_accuracy_on_found_items": 0.9813,
+          "exact_match": 0.927,
+          "notices_fully_correct": 0.927,
+          "restrictions": 211,
+          "restrictions_caught": 200,
+          "restrictions_missed": 11,
+          "restrictions_to_person": 0,
+          "notices_to_person": 0,
+          "share_of_notices_to_person": 0.0,
+          "restriction_recall": 0.9479,
+          "restriction_recall_interval": [
+            0.9147,
+            0.9763
+          ],
+          "false_restrictions": 9
+        },
+        "runway": {
+          "notices": 269,
+          "items": 531,
+          "identifier_recall": 0.9868,
+          "identifier_precision": 0.9758,
+          "status_accuracy_on_found_items": 0.9656,
+          "restriction_accuracy_on_found_items": 0.9637,
+          "exact_match": 0.9171,
+          "notices_fully_correct": 0.8885,
+          "restrictions": 433,
+          "restrictions_caught": 423,
+          "restrictions_missed": 10,
+          "restrictions_to_person": 0,
+          "notices_to_person": 0,
+          "share_of_notices_to_person": 0.0,
+          "restriction_recall": 0.9769,
+          "restriction_recall_interval": [
+            0.9558,
+            0.9931
+          ],
+          "false_restrictions": 17
+        },
+        "taxiway": {
+          "notices": 197,
+          "items": 539,
+          "identifier_recall": 0.9314,
+          "identifier_precision": 0.9526,
+          "status_accuracy_on_found_items": 1.0,
+          "restriction_accuracy_on_found_items": 0.8606,
+          "exact_match": 0.8015,
+          "notices_fully_correct": 0.6599,
+          "restrictions": 539,
+          "restrictions_caught": 502,
+          "restrictions_missed": 37,
+          "restrictions_to_person": 0,
+          "notices_to_person": 0,
+          "share_of_notices_to_person": 0.0,
+          "restriction_recall": 0.9314,
+          "restriction_recall_interval": [
+            0.8814,
+            0.9732
+          ],
+          "false_restrictions": 25
+        }
+      },
+      "failed_answers": 0,
+      "cost_usd_per_1000_notices": 2.64
+    },
+    "pipeline": {
+      "scores": {
+        "all": {
+          "notices": 1000,
+          "items": 1604,
+          "identifier_recall": 0.9726,
+          "identifier_precision": 0.9762,
+          "status_accuracy_on_found_items": 0.9673,
+          "restriction_accuracy_on_found_items": 0.9365,
+          "exact_match": 0.8815,
+          "notices_fully_correct": 0.864,
+          "restrictions": 1183,
+          "restrictions_caught": 837,
+          "restrictions_missed": 24,
+          "restrictions_to_person": 322,
+          "notices_to_person": 172,
+          "share_of_notices_to_person": 0.172,
+          "restriction_recall": 0.7075,
+          "restriction_recall_interval": [
+            0.632,
+            0.7795
+          ],
+          "false_restrictions": 0
+        },
+        "airport": {
+          "notices": 534,
+          "items": 534,
+          "identifier_recall": 1.0,
+          "identifier_precision": 1.0,
+          "status_accuracy_on_found_items": 0.9382,
+          "restriction_accuracy_on_found_items": 0.9813,
+          "exact_match": 0.927,
+          "notices_fully_correct": 0.927,
+          "restrictions": 211,
+          "restrictions_caught": 168,
+          "restrictions_missed": 9,
+          "restrictions_to_person": 34,
+          "notices_to_person": 58,
+          "share_of_notices_to_person": 0.1086,
+          "restriction_recall": 0.7962,
+          "restriction_recall_interval": [
+            0.7393,
+            0.8483
+          ],
+          "false_restrictions": 0
+        },
+        "runway": {
+          "notices": 269,
+          "items": 531,
+          "identifier_recall": 0.9868,
+          "identifier_precision": 0.9758,
+          "status_accuracy_on_found_items": 0.9656,
+          "restriction_accuracy_on_found_items": 0.9637,
+          "exact_match": 0.9171,
+          "notices_fully_correct": 0.8885,
+          "restrictions": 433,
+          "restrictions_caught": 374,
+          "restrictions_missed": 6,
+          "restrictions_to_person": 53,
+          "notices_to_person": 52,
+          "share_of_notices_to_person": 0.1933,
+          "restriction_recall": 0.8637,
+          "restriction_recall_interval": [
+            0.8163,
+            0.906
+          ],
+          "false_restrictions": 0
+        },
+        "taxiway": {
+          "notices": 197,
+          "items": 539,
+          "identifier_recall": 0.9314,
+          "identifier_precision": 0.9526,
+          "status_accuracy_on_found_items": 1.0,
+          "restriction_accuracy_on_found_items": 0.8606,
+          "exact_match": 0.8015,
+          "notices_fully_correct": 0.6599,
+          "restrictions": 539,
+          "restrictions_caught": 295,
+          "restrictions_missed": 9,
+          "restrictions_to_person": 235,
+          "notices_to_person": 62,
+          "share_of_notices_to_person": 0.3147,
+          "restriction_recall": 0.5473,
+          "restriction_recall_interval": [
+            0.4094,
+            0.6843
+          ],
+          "false_restrictions": 0
+        }
+      },
+      "cost_usd_per_1000_notices": 2.64
+    }
+  },
+  "review_reasons": {
+    "keyword rules disagree": 158,
+    "identifier check": 21
+  },
+  "reviewed_notices_with_correct_answer": 99,
+  "missed_silently": [
+    {
+      "notice": "runway:KZOA_A0420/24",
+      "items": [
+        "35R",
+        "17L"
+      ],
+      "returned": [
+        [
+          "17R",
+          "restricted"
+        ],
+        [
+          "35L",
+          "restricted"
+        ]
+      ]
+    },
+    {
+      "notice": "runway:KZSE_A0182/24",
+      "items": [
+        "14",
+        "32"
+      ],
+      "returned": [
+        [
+          "14",
+          "information"
+        ],
+        [
+          "32",
+          "information"
+        ]
+      ]
+    },
+    {
+      "notice": "runway:KZSE_A0218/24",
+      "items": [
+        "14",
+        "32"
+      ],
+      "returned": [
+        [
+          "14",
+          "information"
+        ],
+        [
+          "32",
+          "information"
+        ]
+      ]
+    },
+    {
+      "notice": "taxiway:RJJJ_H0887/24",
+      "items": [
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "A6",
+        "A7",
+        "A8",
+        "A9"
+      ],
+      "returned": [
+        [
+          "E2",
+          "restricted"
+        ],
+        [
+          "E4",
+          "restricted"
+        ],
+        [
+          "E5",
+          "restricted"
+        ],
+        [
+          "A4",
+          "restricted"
+        ],
+        [
+          "A5",
+          "restricted"
+        ],
+        [
+          "W1",
+          "restricted"
+        ],
+        [
+          "W3",
+          "restricted"
+        ],
+        [
+          "W4",
+          "restricted"
+        ],
+        [
+          "W5",
+          "restricted"
+        ],
+        [
+          "B",
+          "restricted"
+        ]
+      ]
+    },
+    {
+      "notice": "airport:VYYF_A0070/24",
+      "items": [
+        "VYMD"
+      ],
+      "returned": [
+        [
+          "VYMD",
+          "information"
+        ]
+      ]
+    },
+    {
+      "notice": "airport:VYYF_B0071/24",
+      "items": [
+        "VYMD"
+      ],
+      "returned": [
+        [
+          "VYMD",
+          "information"
+        ]
+      ]
+    },
+    {
+      "notice": "airport:UUWV_A1772/24",
+      "items": [
+        "UUBW"
+      ],
+      "returned": [
+        [
+          "UUBW",
+          "open"
+        ]
+      ]
+    },
+    {
+      "notice": "airport:UNNT_A1576/24",
+      "items": [
+        "UNWW"
+      ],
+      "returned": [
+        [
+          "UNWW",
+          "information"
+        ]
+      ]
+    },
+    {
+      "notice": "airport:LFEE_A1164/24",
+      "items": [
+        "LFST"
+      ],
+      "returned": [
+        [
+          "LFST",
+          "information"
+        ]
+      ]
+    },
+    {
+      "notice": "airport:LFFF_A1177/24",
+      "items": [
+        "LFQQ"
+      ],
+      "returned": [
+        [
+          "LFQQ",
+          "information"
+        ]
+      ]
+    },
+    {
+      "notice": "airport:LFBB_B1110/24",
+      "items": [
+        "LFBT"
+      ],
+      "returned": [
+        [
+          "LFBT",
+          "information"
+        ]
+      ]
+    },
+    {
+      "notice": "airport:EVRR_A0726/24",
+      "items": [
+        "EVLA"
+      ],
+      "returned": [
+        [
+          "EVLA",
+          "open"
+        ]
+      ]
+    },
+    {
+      "notice": "airport:EBBU_A0854/24",
+      "items": [
+        "EBCI"
+      ],
+      "returned": [
+        [
+          "EBCI",
+          "information"
+        ]
+      ]
+    }
+  ],
+  "common_errors": [
+    {
+      "error": "taxiway: different section text",
+      "count": 62,
+      "examples": [
+        {
+          "notice": "taxiway:YMMM_H1649/24",
+          "item": "A"
+        },
+        {
+          "notice": "taxiway:WSJC_A0826/24",
+          "item": "R3"
+        },
+        {
+          "notice": "taxiway:WMFC_A1007/24",
+          "item": "K"
+        }
+      ]
+    },
+    {
+      "error": "taxiway: item not returned",
+      "count": 37,
+      "examples": [
+        {
+          "notice": "taxiway:YMMM_H1654/24",
+          "item": "INTL 3"
+        },
+        {
+          "notice": "taxiway:YMMM_H1956/24",
+          "item": "WITH RWY 16R/34L NORTH TWY B10"
+        },
+        {
+          "notice": "taxiway:YMMM_H1865/24",
+          "item": "WITH RWY 16R/34L N TWY B8"
+        }
+      ]
+    },
+    {
+      "error": "taxiway: item added",
+      "count": 25,
+      "examples": [
+        {
+          "notice": "taxiway:YMMM_H1654/24",
+          "item": "J WITH INTL 3"
+        },
+        {
+          "notice": "taxiway:YMMM_H1956/24",
+          "item": "B10 WITH RWY 16R"
+        },
+        {
+          "notice": "taxiway:YMMM_H1865/24",
+          "item": "B8 WITH RWY 16R/34L"
+        }
+      ]
+    },
+    {
+      "error": "runway: wrong operations",
+      "count": 19,
+      "examples": [
+        {
+          "notice": "runway:PAZA_A2277/24",
+          "item": "07L"
+        },
+        {
+          "notice": "runway:KZMP_A2446/24",
+          "item": "30R"
+        },
+        {
+          "notice": "runway:KZMP_A2447/24",
+          "item": "35"
+        }
+      ]
+    },
+    {
+      "error": "runway: item added",
+      "count": 13,
+      "examples": [
+        {
+          "notice": "runway:VHHK_A0281/24",
+          "item": "07R"
+        },
+        {
+          "notice": "runway:LIMM_A1881/24",
+          "item": "17R"
+        },
+        {
+          "notice": "runway:LIMM_A1998/24",
+          "item": "17R"
+        }
+      ]
+    },
+    {
+      "error": "airport: status open read as information",
+      "count": 12,
+      "examples": [
+        {
+          "notice": "airport:WIIF_A0693/24",
+          "item": "WICA"
+        },
+        {
+          "notice": "airport:VOMF_A0942/24",
+          "item": "VOTR"
+        },
+        {
+          "notice": "airport:VOMF_A0884/24",
+          "item": "VOMD"
+        }
+      ]
+    },
+    {
+      "error": "airport: wrong operations",
+      "count": 10,
+      "examples": [
+        {
+          "notice": "airport:UNNT_A1576/24",
+          "item": "UNWW"
+        },
+        {
+          "notice": "airport:UNNT_A1331/24",
+          "item": "UNTT"
+        },
+        {
+          "notice": "airport:UNNT_A1404/24",
+          "item": "UNEE"
+        }
+      ]
+    },
+    {
+      "error": "airport: status restricted read as information",
+      "count": 9,
+      "examples": [
+        {
+          "notice": "airport:VYYF_A0070/24",
+          "item": "VYMD"
+        },
+        {
+          "notice": "airport:VYYF_B0071/24",
+          "item": "VYMD"
+        },
+        {
+          "notice": "airport:UNNT_A1576/24",
+          "item": "UNWW"
+        }
+      ]
+    },
+    {
+      "error": "airport: status information read as restricted",
+      "count": 9,
+      "examples": [
+        {
+          "notice": "airport:LFFF_B1157/24",
+          "item": "LFRG"
+        },
+        {
+          "notice": "airport:LFFF_C0862/24",
+          "item": "LFAQ"
+        },
+        {
+          "notice": "airport:LFFF_C0827/24",
+          "item": "LFAC"
+        }
+      ]
+    },
+    {
+      "error": "taxiway: wrong taxiway label",
+      "count": 8,
+      "examples": [
+        {
+          "notice": "taxiway:YMMM_H1654/24",
+          "item": "J"
+        },
+        {
+          "notice": "taxiway:WMFC_A1007/24",
+          "item": "H5"
+        },
+        {
+          "notice": "taxiway:LECM_B2106/24",
+          "item": "T-5"
+        }
+      ]
+    }
+  ],
+  "cost_usd": 2.64
+}

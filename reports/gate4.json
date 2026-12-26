@@ -1,0 +1,50 @@
+{
+  "gate": 4,
+  "passed": true,
+  "where": "LocalStack 4.7.0 on one computer. Nothing ran in AWS.",
+  "model": "A local program with prepared answers",
+  "aws_resources_created": 0,
+  "duplicate": {
+    "deliveries": 3,
+    "results": [
+      "new",
+      "duplicate",
+      "duplicate"
+    ],
+    "records": 1,
+    "executions": 1,
+    "model_calls": 1
+  },
+  "bad_message": {
+    "failed_deliveries": 4,
+    "in_dead_letter_queue": 1,
+    "error": "BadMessage: The file is not valid JSON."
+  },
+  "bedrock_outage": {
+    "extraction_tries": 4,
+    "model_calls": 4,
+    "record_during_outage": "failed",
+    "briefing_during_outage": "undecided",
+    "error_in_dead_letter_queue": "BedrockUnavailable: ServiceUnavailableException",
+    "replay_status": "SUCCEEDED",
+    "record_after_replay": "decided",
+    "briefing_after_replay": "major"
+  },
+  "short_outage": {
+    "model_calls": 3,
+    "record": "decided",
+    "attempt": 1
+  },
+  "approval": {
+    "briefing_during_pause": "undecided",
+    "reasons": [
+      "runway 07 is not listed for KDEM"
+    ],
+    "decided_by": "dispatcher",
+    "status": "SUCCEEDED"
+  },
+  "redrive_rule": {
+    "failed_deliveries": 4,
+    "error_text_in_dead_letter_queue": null
+  }
+}

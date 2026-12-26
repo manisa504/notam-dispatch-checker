@@ -1,0 +1,85 @@
+{
+ "test": "bad_message",
+ "where": "LocalStack on one computer, not AWS",
+ "operations_view": {
+  "dead_letter_queue": {
+   "count": 1,
+   "shown": 1,
+   "messages": [
+    {
+     "message": "84f2134a-db17-4791-8f85-a7df95461a83",
+     "file": "notices/broken.json",
+     "step": "intake",
+     "deliveries": "4",
+     "error": "BadMessage: The file is not valid JSON.",
+     "sent": 1798244105557
+    }
+   ]
+  },
+  "not_decided": [],
+  "model_calls": {
+   "run": "local",
+   "used": 2,
+   "limit": 200
+  }
+ },
+ "deliveries": [
+  {
+   "time": 1798244091648,
+   "step": "intake",
+   "result": "failed",
+   "error": "BadMessage: The file is not valid JSON.",
+   "message": "4ae20404-655c-4118-9cca-25e6d4ebcc74",
+   "delivery": 1
+  },
+  {
+   "time": 1798244095832,
+   "step": "intake",
+   "result": "failed",
+   "error": "BadMessage: The file is not valid JSON.",
+   "message": "4ae20404-655c-4118-9cca-25e6d4ebcc74",
+   "delivery": 2
+  },
+  {
+   "time": 1798244100217,
+   "step": "intake",
+   "result": "failed",
+   "error": "BadMessage: The file is not valid JSON.",
+   "message": "4ae20404-655c-4118-9cca-25e6d4ebcc74",
+   "delivery": 3
+  },
+  {
+   "time": 1798244105764,
+   "step": "intake",
+   "result": "failed",
+   "error": "BadMessage: The file is not valid JSON.",
+   "message": "4ae20404-655c-4118-9cca-25e6d4ebcc74",
+   "delivery": 4
+  },
+  {
+   "time": 1798244105764,
+   "step": "intake",
+   "result": "moved to the dead letter queue",
+   "message": "4ae20404-655c-4118-9cca-25e6d4ebcc74",
+   "delivery": 4
+  }
+ ],
+ "dead_letter_queue": [
+  {
+   "message": "84f2134a-db17-4791-8f85-a7df95461a83",
+   "body": {
+    "detail": {
+     "bucket": "notices",
+     "object": "notices/broken.json"
+    }
+   },
+   "error": "BadMessage: The file is not valid JSON.",
+   "deliveries": "4",
+   "step": "intake"
+  }
+ ],
+ "first_queue_after": {
+  "ApproximateNumberOfMessages": "0",
+  "ApproximateNumberOfMessagesNotVisible": "0"
+ }
+}

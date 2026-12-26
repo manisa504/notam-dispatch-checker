@@ -1,0 +1,17 @@
+{
+  "gate": 7,
+  "passed": false,
+  "why": "The page is built and tested on this computer. It is not public yet, because Manisha has not approved the publication.",
+  "browser_tests": {
+    "where": "local copy, in Chrome",
+    "sizes": [
+      "1280x800",
+      "360x740"
+    ],
+    "passed": 20,
+    "failed": 0
+  },
+  "python_tests": 13,
+  "diagrams": 8,
+  "accessibility_problems": 0
+}

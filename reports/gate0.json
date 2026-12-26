@@ -1,0 +1,394 @@
+{
+  "gate": 0,
+  "passed": true,
+  "knots_commit": "8935617c3cec30fd05534d4aa53e8acf6048ab78",
+  "sha256": {
+    "knots/airport.json": "fbfd7c68aa918e8e8d5e128e217a6ffc7184df7362f1ee953c47117853351a7a",
+    "knots/airway.json": "d206ed435bb492aaff40e4ce18ab2f2dedf817d64e9ba94c96a69f6b7250ca03",
+    "knots/area.json": "dd1569eb7117237703218c399180221738f291484fe46302af6663cd6f3728a7",
+    "knots/light.json": "0c3349e7840a1fadc4abe7eb775c10adcd6d3dfaf4e5cbf03c144a9f74d8bda1",
+    "knots/navigation.json": "23c5a944976bc7b6f34bdb2874f589bb1755f39c288047ec1fbe168d24bce0db",
+    "knots/procedure.json": "2f18bd22d18239e358d97bb8040f627385c64c22fb7f7986c4d935afe349a40f",
+    "knots/runway.json": "5d2e53cc8781ef661eb6f48ea72cfede44396332678e927bbd2099c154652421",
+    "knots/stand.json": "e262e3d9b133447b2e78934e94f084b9380072114676a4aa773ab623302557e1",
+    "knots/standard.json": "f96f1e8a77619a18990820cf9d59c1aca710639ded5690b7c51adaee2da83b22",
+    "knots/taxiway.json": "4672c26d1d1143e22458beac5bcb86253b52d7362dc9c30e372d5eab2d450c62",
+    "airports.csv": "6580b6598505f8965c96f48dd2409a5891d18250860ab2b519ca6466d7b2dc5b",
+    "runways.csv": "1c3d2d12f96784f2efd2b749d8134af9f2a4142c908f68bf28ccc9bb9a3e2e7f"
+  },
+  "all_files": {
+    "notices": 10746,
+    "without_chinese": 10278
+  },
+  "files": {
+    "airport": {
+      "notices": 1015,
+      "without_chinese": 999,
+      "labeled_items": 1015,
+      "repeated_ids": 0,
+      "missing_by_field": {
+        "Diversion_Restriction": 0,
+        "affect_region": 37,
+        "aip": 0,
+        "airport": 0,
+        "flight_type": 0,
+        "fuel": 0,
+        "industrialaction": 0,
+        "powersupply": 0,
+        "ppr": 0,
+        "restriction_Type": 0
+      }
+    },
+    "airway": {
+      "notices": 325,
+      "without_chinese": 248,
+      "labeled_items": 2978,
+      "repeated_ids": 0,
+      "missing_by_field": {
+        "atc": 0,
+        "change_info": 2720,
+        "directional": 0,
+        "end": 1699,
+        "fpl": 0,
+        "height_detail": 0,
+        "route": 0,
+        "start": 1699
+      }
+    },
+    "area": {
+      "notices": 5660,
+      "without_chinese": 5580,
+      "labeled_items": 9385,
+      "repeated_ids": 0,
+      "missing_by_field": {
+        "area_summary": 0,
+        "area_type": 0,
+        "atc": 0,
+        "fpl": 0,
+        "height_detail": 0
+      }
+    },
+    "light": {
+      "notices": 1450,
+      "without_chinese": 1429,
+      "labeled_items": 1450,
+      "repeated_ids": 43,
+      "missing_by_field": {
+        "airport": 0,
+        "als": 1443,
+        "distance": 1425,
+        "ilscategory": 1408,
+        "lightcategory": 0,
+        "percentage": 1411,
+        "runway": 53,
+        "unavailable/downgrade": 0
+      }
+    },
+    "navigation": {
+      "notices": 442,
+      "without_chinese": 380,
+      "labeled_items": 442,
+      "repeated_ids": 0,
+      "missing_by_field": {
+        "airport": 0,
+        "navaid_id": 15,
+        "navaid_type": 0,
+        "runway": 395
+      }
+    },
+    "procedure": {
+      "notices": 195,
+      "without_chinese": 95,
+      "labeled_items": 1005,
+      "repeated_ids": 0,
+      "missing_by_field": {
+        "Chart": 551,
+        "aip": 0,
+        "airport": 0,
+        "procedure_name": 46,
+        "procedure_type": 0,
+        "runway": 331
+      }
+    },
+    "runway": {
+      "notices": 538,
+      "without_chinese": 501,
+      "labeled_items": 1047,
+      "repeated_ids": 0,
+      "missing_by_field": {
+        "affect_region": 0,
+        "aip": 0,
+        "airport": 0,
+        "asda": 971,
+        "distance_chg": 0,
+        "flight_type": 0,
+        "lda": 961,
+        "ppr": 0,
+        "runway": 0,
+        "status_type": 0,
+        "toda": 961,
+        "tora": 962
+      }
+    },
+    "stand": {
+      "notices": 432,
+      "without_chinese": 432,
+      "labeled_items": 1387,
+      "repeated_ids": 0,
+      "missing_by_field": {
+        "airport": 0,
+        "stand_split_info": 0,
+        "stand_status": 0
+      }
+    },
+    "standard": {
+      "notices": 320,
+      "without_chinese": 245,
+      "labeled_items": 1034,
+      "repeated_ids": 0,
+      "missing_by_field": {
+        "aircraft_category": 517,
+        "airport": 0,
+        "approach_type": 428,
+        "minima_type": 489,
+        "minima_value": 489,
+        "notam_type": 0,
+        "procedure_name": 180,
+        "runway": 33
+      }
+    },
+    "taxiway": {
+      "notices": 369,
+      "without_chinese": 369,
+      "labeled_items": 1024,
+      "repeated_ids": 0,
+      "missing_by_field": {
+        "airport": 0,
+        "intersection_with": 941,
+        "section": 526,
+        "status_type": 0,
+        "taxiway": 83
+      }
+    }
+  },
+  "working_set": {
+    "types": [
+      "runway",
+      "taxiway",
+      "airport"
+    ],
+    "notices": 1869,
+    "items": 2998,
+    "original_labels": {
+      "runway": {
+        "ltd": 795,
+        "tips": 100,
+        "open": 80
+      },
+      "taxiway": {
+        "taxiway_closure": 850,
+        "intersection_closure": 79,
+        "taxiway_restriction": 68,
+        "rapid_exit_taxiway_closure": 23,
+        "intersection_restriction": 4
+      },
+      "airport": {
+        "open": 520,
+        "ltd": 378,
+        "tips": 101
+      }
+    },
+    "exact_duplicate_notices": 19
+  },
+  "near_duplicates": {
+    "0.7": {
+      "linked_pairs": 2911,
+      "groups": 1143,
+      "notices_in_shared_groups": 1019,
+      "largest_groups": [
+        72,
+        46,
+        18,
+        18,
+        16
+      ]
+    },
+    "0.8": {
+      "linked_pairs": 1766,
+      "groups": 1295,
+      "notices_in_shared_groups": 829,
+      "largest_groups": [
+        40,
+        35,
+        33,
+        16,
+        16
+      ]
+    },
+    "0.9": {
+      "linked_pairs": 879,
+      "groups": 1491,
+      "notices_in_shared_groups": 586,
+      "largest_groups": [
+        17,
+        16,
+        15,
+        9,
+        8
+      ]
+    }
+  },
+  "label_checks": {
+    "items_without_identifier": 0,
+    "airports_not_in_ourairports": [
+      "EYXX",
+      "LEVS",
+      "RKMB"
+    ],
+    "runways_not_in_ourairports": {
+      "BGKK": [
+        "10"
+      ],
+      "EPMM": [
+        "08"
+      ],
+      "EPPG": [
+        "10L",
+        "28R"
+      ],
+      "KCLT": [
+        "18C",
+        "18L",
+        "18R",
+        "36C",
+        "36L",
+        "36R"
+      ],
+      "LEGT": [
+        "05",
+        "23"
+      ],
+      "LEVS": [
+        "09",
+        "27"
+      ],
+      "LFBO": [
+        "14"
+      ],
+      "LFRK": [
+        "13",
+        "13L",
+        "31",
+        "31R"
+      ],
+      "LGAD": [
+        "16L",
+        "16R",
+        "34L",
+        "34R"
+      ],
+      "LGPZ": [
+        "07L",
+        "07R",
+        "25L",
+        "25R"
+      ],
+      "LIRN": [
+        "06",
+        "24"
+      ],
+      "LIRP": [
+        "04L",
+        "22R"
+      ],
+      "LTCA": [
+        "07R",
+        "25L"
+      ],
+      "RPLC": [
+        "02",
+        "20"
+      ],
+      "SBBE": [
+        "06",
+        "24"
+      ],
+      "VLLB": [
+        "05",
+        "23"
+      ],
+      "VOVZ": [
+        "28"
+      ],
+      "VTBS": [
+        "01L",
+        "19R"
+      ]
+    },
+    "runway_items_not_in_ourairports": 48,
+    "airport_code_missing_from_text": [
+      "runway:KZOA_A0420/24"
+    ],
+    "same_text_with_different_labels": [],
+    "restricted_runway_and_airport_notices": 790,
+    "restricted_without_a_closure_word": 173,
+    "restricted_with_a_cancellation_word": [
+      "runway:RCAA_A0398/24",
+      "runway:WSJC_A0805/24",
+      "runway:EPWW_B1177/24",
+      "runway:LRBB_A1202/24",
+      "runway:VTBB_A0728/24",
+      "runway:EPWW_B1469/24",
+      "airport:BGGL_A0127/24",
+      "airport:BGGL_B0353/24",
+      "airport:BGGL_B0319/24",
+      "airport:BGGL_B0327/24"
+    ],
+    "text_mentions_date_or_hours": 441
+  },
+  "splits": {
+    "test": {
+      "notices": 1000,
+      "by_type": {
+        "airport": 534,
+        "runway": 269,
+        "taxiway": 197
+      },
+      "restricted_items_by_type": {
+        "airport": 211,
+        "runway": 433,
+        "taxiway": 539
+      }
+    },
+    "validation": {
+      "notices": 349,
+      "by_type": {
+        "airport": 187,
+        "runway": 93,
+        "taxiway": 69
+      },
+      "restricted_items_by_type": {
+        "airport": 59,
+        "runway": 143,
+        "taxiway": 228
+      }
+    },
+    "development": {
+      "notices": 520,
+      "by_type": {
+        "airport": 278,
+        "runway": 139,
+        "taxiway": 103
+      },
+      "restricted_items_by_type": {
+        "airport": 108,
+        "runway": 219,
+        "taxiway": 257
+      }
+    }
+  },
+  "linked_pairs_that_cross_splits": {
+    "0.7": 239,
+    "0.8": 0
+  }
+}

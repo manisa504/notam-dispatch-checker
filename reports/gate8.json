@@ -1,0 +1,13 @@
+{
+  "gate": 8,
+  "passed": true,
+  "seconds": 62.0,
+  "size": "1920x1080",
+  "frames_per_second": 30,
+  "loudness_lufs": -16.0,
+  "facts_used": ["missed_silently", "sent_to_person", "one_prompt_missed"],
+  "voice": "ElevenLabs stock voice, not cloned",
+  "illustrations": 3,
+  "higgsfield_cost_usd_estimate": 2.1,
+  "brag_skill_installed": false
+}

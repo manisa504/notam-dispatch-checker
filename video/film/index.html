@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>NOTAM Dispatch Checker film</title>
+<style>
+@font-face { font-family: B612; font-weight: 400; src: url(../../site/fonts/b612-latin-400-normal.woff2); }
+@font-face { font-family: B612; font-weight: 700; src: url(../../site/fonts/b612-latin-700-normal.woff2); }
+@font-face { font-family: Mono; font-weight: 400; src: url(../../site/fonts/b612-mono-latin-400-normal.woff2); unicode-range: U+20-27, U+2A-7E; }
+@font-face { font-family: Mono; font-weight: 700; src: url(../../site/fonts/b612-mono-latin-700-normal.woff2); unicode-range: U+20-27, U+2A-7E; }
+@font-face { font-family: Sign; font-weight: 600; src: url(../../site/fonts/barlow-condensed-latin-600-normal.woff2); }
+@font-face { font-family: Sign; font-weight: 700; src: url(../../site/fonts/barlow-condensed-latin-700-normal.woff2); }
+:root { --ink: #0d0c09; --paper: #f4efdf; --dim: #a39d8a; --signal: #ffcf1a; --red: #ff5f4d; --violet: #b18cff; --green: #79d492; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ink); color: var(--paper); font-family: B612; }
+.scene { position: absolute; inset: 0; opacity: 0; }
+.fill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.shade { position: absolute; inset: 0; background: linear-gradient(#0d0c0966, #0d0c0900 30%, #0d0c0900 50%, #0d0c09ee 88%); }
+.note { position: absolute; right: 56px; top: 44px; font-size: 21px; color: #f4efdf; background: #0d0c09b8; padding: 6px 14px; border-radius: 6px; }
+#caption { position: absolute; left: 0; right: 0; bottom: 50px; text-align: center; font-size: 42px; line-height: 1.25; }
+#caption span { background: #0d0c09d9; padding: 10px 26px 14px; border-radius: 8px; }
+.sign { font-family: Sign; font-weight: 700; letter-spacing: .01em; }
+.mono { font-family: Mono, Menlo, monospace; }  /* The round brackets of B612 Mono look like square ones, so they come from Menlo. */
+#line { position: absolute; left: 120px; top: 640px; font-size: 62px; background: var(--ink); color: var(--signal); border: 5px solid var(--signal); border-radius: 12px; padding: 24px 40px; white-space: pre; }
+#pile { position: absolute; right: 90px; top: 0; width: 860px; font-size: 27px; line-height: 58px; color: #f4efdf8c; text-shadow: 0 1px 6px #000; white-space: pre; }
+#pile .hit { display: inline-block; color: var(--ink); background: var(--signal); padding: 0 16px; margin-left: -16px; border-radius: 6px; text-shadow: none; }
+#read .text { position: absolute; left: 0; right: 0; top: 200px; text-align: center; font-size: 76px; white-space: pre; }
+#read .text b { font-weight: 400; padding: 4px 10px; margin: 0 -10px; border-radius: 8px; }
+#fields { position: absolute; left: 170px; right: 170px; top: 440px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+#fields div { background: #1d1b15; border-top: 8px solid var(--c); border-radius: 10px; padding: 26px 30px 30px; }
+#fields small { display: block; font-size: 25px; color: var(--dim); }
+#fields strong { font-size: 40px; font-weight: 700; }
+#checks { position: absolute; left: 170px; top: 712px; font-size: 32px; line-height: 1.7; color: var(--paper); }
+#checks i { font-style: normal; color: var(--green); font-weight: 700; margin-right: 14px; }
+.browser { position: absolute; width: 1280px; border-radius: 16px; overflow: hidden; border: 3px solid #4b4637; background: #fff; transform-origin: 0 0; }
+.browser img { display: block; width: 100%; }
+#cursor { position: absolute; width: 44px; height: 44px; }
+#ring { position: absolute; width: 110px; height: 110px; margin: -55px; border: 6px solid var(--violet); border-radius: 50%; }
+.grid { position: absolute; top: 330px; width: 800px; }
+.grid h2 { font-size: 58px; margin: -150px 0 20px; line-height: 1; }
+.grid .nums { display: flex; gap: 60px; position: absolute; top: 345px; }
+.nums strong { font-size: 104px; line-height: 1; display: block; }
+.nums span { font-size: 27px; color: var(--paper); }
+#basis { position: absolute; left: 110px; right: 110px; bottom: 156px; font-size: 26px; color: var(--dim); text-align: center; }
+#plan { position: absolute; left: 0; right: 0; margin: auto; top: 50px; height: 870px; border-radius: 14px; transform-origin: 50% 40%; }
+#timeline { position: absolute; inset: 0; background: var(--ink); }
+#timeline h2 { position: absolute; left: 160px; top: 110px; font-size: 74px; }
+#timeline p { position: absolute; left: 160px; top: 206px; font-size: 27px; color: var(--dim); }
+#rail { position: absolute; left: 160px; top: 520px; width: 1600px; height: 8px; background: #3a362a; border-radius: 4px; }
+#rail i { position: absolute; left: 0; top: 0; height: 8px; background: var(--signal); border-radius: 4px; }
+.tick { position: absolute; top: 396px; width: 260px; margin-left: -130px; text-align: center; font-size: 26px; }
+.tick strong { display: block; font-size: 60px; line-height: 1.15; }
+.tick::after { content: ""; position: absolute; left: 50%; top: 108px; width: 40px; height: 40px; margin-left: -20px; border-radius: 50%; background: var(--red); }
+.tick.ok::after { background: var(--green); }
+#status { position: absolute; left: 160px; width: 1600px; top: 640px; display: flex; gap: 0; font-size: 36px; }
+#status div { padding: 30px 40px; border-radius: 12px; white-space: nowrap; overflow: hidden; }
+#end h1 { position: absolute; left: 120px; top: 130px; font-size: 150px; line-height: .9; }
+#end p { position: absolute; left: 126px; top: 430px; font-size: 38px; line-height: 1.6; }
+#end .go { position: absolute; left: 120px; top: 610px; font-size: 44px; background: var(--signal); color: var(--ink); padding: 18px 32px; border-radius: 10px; font-weight: 700; }
+#end .small { top: 730px; font-size: 26px; color: var(--paper); }
+</style>
+<body>
+<section class="scene" id="hook"><img class="fill" data-clip="runway"><div class="shade"></div><p class="note">Illustration made with AI. The notice is invented.</p><div id="line" class="mono"></div></section>
+<section class="scene" id="pile-scene"><img class="fill" data-clip="paper"><div class="shade" style="background:linear-gradient(90deg,#0d0c0900 35%,#0d0c09e6 62%)"></div><div id="pile" class="mono"></div><p class="note" style="right:auto;left:56px">Illustration made with AI. The notices are invented.</p></section>
+<section class="scene" id="read">
+  <div class="text mono"><span>A) </span><b data-c="#7cc4ef">KCVG</b><span> E)RWY </span><b data-c="#ffcf1a">18C</b><span>/</span><b data-c="#ffcf1a">36C</b><span> </span><b data-c="#ff8c7d">CLSD</b><span> DUE WIP</span></div>
+  <div id="fields"><div style="--c:#7cc4ef"><small>Airport</small><strong>KCVG</strong></div><div style="--c:#ffcf1a"><small>Runway</small><strong>18C and 36C</strong></div><div style="--c:#ff8c7d"><small>Status</small><strong>restricted</strong></div><div style="--c:#79d492"><small>Applies to</small><strong>takeoffs, landings</strong></div></div>
+  <div id="checks"><p><i>Code</i>The airport and both runways exist.</p><p><i>Code</i>Runway 18C is the planned departure runway.</p></div>
+  <div class="browser" id="b-read"><img src="../out/shots/read.png"></div>
+</section>
+<section class="scene" id="doubt"><div class="browser" id="b-doubt"><img src="../out/shots/undecided.png"><img src="../out/shots/settled.png" id="settled" style="position:absolute;inset:0"></div><div id="ring"></div>
+  <svg id="cursor" viewBox="0 0 24 24"><path d="M4 2l15 11-7 1 4 7-3 1.500-4-7-5 5z" fill="#fff" stroke="#000" stroke-width="1.400"/></svg></section>
+<section class="scene" id="score">
+  <div class="grid" id="g1" style="left:110px"><h2 class="sign">Full pipeline</h2><canvas width="800" height="370"></canvas><div class="nums"><div style="color:var(--red)"><strong class="sign" data-fact="missed_silently"></strong><span>missed silently</span></div><div style="color:var(--signal)"><strong class="sign" data-fact="sent_to_person"></strong><span>sent to a person</span></div></div></div>
+  <div class="grid" id="g2" style="left:1010px"><h2 class="sign">One prompt alone</h2><canvas width="800" height="370"></canvas><div class="nums"><div style="color:var(--red)"><strong class="sign" data-fact="one_prompt_missed"></strong><span>missed silently</span></div><div style="color:var(--signal)"><strong class="sign">0%</strong><span>sent to a person</span></div></div></div>
+  <p id="basis">Each square is one of 1,183 restrictions in 1,000 held out notices. Strict score. It belongs to the version before the later checks.</p>
+</section>
+<section class="scene" id="outage"><img id="plan" src="../../site/diagrams/system.webp">
+  <div id="timeline"><h2 class="sign">Bedrock stops answering</h2><p>Simulated outage. Times measured in AWS on 2026-12-25. The scale is not linear.</p><div id="rail"><i></i></div><div id="ticks"></div><div id="status"><div id="st1" style="background:#3a2a5c;color:#e4d6ff">Briefing: undecided, in view the whole time</div><div id="st2" style="background:#1f4a2c;color:#c9f3d5;margin-left:20px">Decided</div></div></div>
+</section>
+<section class="scene" id="end"><img class="fill" data-clip="dawn"><div class="shade" style="background:linear-gradient(100deg,#0d0c09d9 30%,#0d0c0900 75%)"></div><h1 class="sign">NOTAM<br>Dispatch Checker</h1><p>Built by Manisha Shah on AWS and Amazon Bedrock.</p><div class="go">notam-dispatch-checker.vercel.app</div><p class="small">A research demo and not an operational aviation tool. Moving illustrations and voice made with AI.</p></section>
+<div id="caption"><span></span></div>
+<script type="module">
+const get = async (path) => (await fetch(path)).json();
+const [timing, captions, facts, scenarios, shots, score, checks] = await Promise.all(["../out/timing.json", "../out/captions.json", "../../reports/facts.json",
+  "../../data/scenarios.json", "../out/shots/boxes.json", "../../reports/gate2_extra.json", "../../reports/gate5_live/checks.json"].map(get));
+const $ = (q) => document.querySelector(q);
+const ease = (x) => 1 - (1 - x) ** 3;
+const k = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));  // 0 before a, 1 after b
+const show = (el, o, y = 0) => { el.style.opacity = o; el.style.transform = y ? `translateY(${y}px)` : ""; };
+const at = Object.fromEntries(timing.map((s) => [s.id, s]));
+const ids = { hook: "hook", pile: "pile-scene", read: "read", doubt: "doubt", score: "score", outage: "outage", end: "end" };
+const spoken = (id, words) => captions.find((c) => c.from >= at[id].start && c.text.includes(words)).from - at[id].start;
+document.querySelectorAll("[data-fact]").forEach((e) => { e.textContent = `${facts[e.dataset.fact].value}%`; });
+
+const notice = "A) KCVG E)RWY 18C/36C CLSD DUE WIP";
+const all = scenarios.scenarios.flatMap((s) => s.notices.map((n) => n.text)).filter((t) => t.length < 52);
+const pick = Array.from({ length: 64 }, (_, i) => all[(i * 37) % all.length]);
+pick[52] = notice;
+$("#pile").innerHTML = pick.map((t, i) => `<div>${i === 52 ? `<span>${t}</span>` : t.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</div>`).join("");
+const hit = $("#pile div:nth-child(53) span");
+
+// Fixed shuffle, so that the coloured squares spread the same way in every render.
+let seed = 7; const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const order = Array.from({ length: 1183 }, (_, i) => i); for (let i = 1182; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+function squares(canvas, { missed, to_person: person }, p) {
+  const c = canvas.getContext("2d"); c.clearRect(0, 0, 800, 370);
+  for (let n = 0; n < 1183; n++) {
+    const spot = order[n], col = Math.floor(spot / 23), row = spot % 23;
+    if (col / 52 > p * 1.05) continue;
+    c.fillStyle = n < missed ? "#ff5f4d" : n < missed + person ? "#ffcf1a" : "#4a4638";
+    c.fillRect(col * 15.3, row * 16, 12, 12);
+  }
+}
+const outage = checks.results.find((r) => r.tries_at_seconds);
+const places = [8, 29, 50, 71];
+$("#ticks").innerHTML = outage.tries_at_seconds.map((s, i) => `<div class="tick" style="left:${160 + 16 * places[i]}px"><strong class="sign">${s.toFixed(1)} s</strong>Try ${i + 1}</div>`).join("")
+  + `<div class="tick ok" style="left:${160 + 16 * 92}px"><strong class="sign">Replay</strong>one command</div>`;
+const ticks = [...document.querySelectorAll(".tick")];
+const cache = {};
+async function frame(img, name, i) {
+  const path = `../out/frames/${name}/${String(i).padStart(4, "0")}.jpg`;
+  if (img.dataset.now === path) return;
+  img.dataset.now = path; img.src = path; await img.decode();
+}
+
+const scenes = {
+  hook(t) {
+    const n = Math.floor(Math.max(0, t - 2.7) * 22);
+    $("#line").textContent = notice.slice(0, n) + (n < notice.length || t % 1 < 0.5 ? "\u2588" : " ");
+    show($("#line"), k(t, 2.4, 2.8));
+  },
+  pile(t) {
+    const stop = spoken("pile", "One closed");
+    const p = ease(Math.min(1, t / stop));
+    $("#pile").style.transform = `translateY(${540 - 52 * 58 * p}px)`;
+    hit.className = t > stop ? "hit" : "";
+  },
+  read(t) {
+    const out = k(t, 6.4, 7.2);
+    document.querySelectorAll("#read .text b").forEach((b) => {
+      const i = { "#7cc4ef": 0, "#ffcf1a": 1, "#ff8c7d": 2 }[b.dataset.c], on = k(t, 1.3 + i * 0.7, 1.6 + i * 0.7);
+      b.style.background = on > 0.5 ? b.dataset.c : "none"; b.style.color = on > 0.5 ? "#0d0c09" : "inherit";
+    });
+    [...$("#fields").children].forEach((f, i) => { const o = k(t, 1.5 + i * 0.7, 2 + i * 0.7); show(f, o, (1 - o) * 40); });
+    [...$("#checks").children].forEach((f, i) => { const o = k(t, 4.9 + i * 0.6, 5.3 + i * 0.6); show(f, o, (1 - o) * 20); });
+    const up = k(t, 6.5, 7.4);
+    $("#b-read").style.transform = `translate(110px, ${1100 - up * 1040 - k(t, 7.4, 10.4) * 190}px) scale(1.33)`;
+    $("#read .text").style.opacity = $("#fields").style.opacity = $("#checks").style.opacity = 1 - out;
+  },
+  doubt(t) {
+    const zoom = 1.33 + 0.42 * k(t, 0.5, 2), click = spoken("doubt", "The doubt") + 1.9, card = shots.card, c = shots.choice;
+    const x = Math.max(1920 - 1280 * zoom, 960 - (card.x + card.width / 2 - 60 * (2 - zoom)) * zoom * k(t, 0.5, 2) - 640 * 1.33 * (1 - k(t, 0.5, 2))), y = 60 - (card.y - 90) * zoom * k(t, 0.5, 2);
+    $("#b-doubt").style.transform = `translate(${x}px, ${y}px) scale(${zoom})`;
+    const tx = x + (c.x + c.width * 0.6) * zoom, ty = y + (c.y + c.height * 0.6) * zoom, m = k(t, click - 1.4, click - 0.2);
+    $("#cursor").style.transform = `translate(${1500 + (tx - 1500) * m}px, ${1000 + (ty - 1000) * m}px)`;
+    $("#cursor").style.opacity = k(t, click - 1.5, click - 1.2) * (1 - k(t, click + 0.8, click + 1.2));
+    const r = Math.min(1, Math.max(0, (t - click) / 0.5));
+    $("#ring").style.transform = `translate(${tx}px, ${ty}px) scale(${0.2 + r})`; $("#ring").style.opacity = r > 0 && r < 1 ? 1 - r : 0;
+    $("#settled").style.opacity = k(t, click + 0.1, click + 0.35);
+  },
+  score(t) {
+    squares($("#g1 canvas"), score.strict.pipeline, k(t, 0.2, 1.8));
+    const two = spoken("score", "One prompt");
+    const [a, b] = $("#g1 .nums").children; show(a, k(t, 1.6, 2.1)); show(b, k(t, spoken("score", "and 27"), spoken("score", "and 27") + 0.5));
+    squares($("#g2 canvas"), score.strict.one_prompt, k(t, two - 0.2, two + 1)); show($("#g2"), k(t, two - 0.3, two)); show($("#g2 .nums"), k(t, two + 0.6, two + 1.1));
+  },
+  outage(t) {
+    const cut = spoken("outage", "In a sim") - 0.15;
+    $("#plan").style.transform = `scale(${1 + 0.06 * k(t, 0, 3)})`;
+    show($("#timeline"), k(t, cut, cut + 0.35));
+    const u = t - cut, replay = spoken("outage", "and finished") + 0.4 - cut;
+    const marks = [0.6, 1.3, 2, 2.7, replay];
+    ticks.forEach((e, i) => { const o = k(u, marks[i], marks[i] + 0.3); show(e, o, (1 - o) * -30); });
+    const last = marks.findLastIndex((m) => u >= m), spots = [...places, 92];
+    const next = last + 1 < marks.length ? k(u, marks[last] ?? 0, marks[last + 1] ?? 1) : 1;
+    $("#rail i").style.width = `${last < 0 ? spots[0] * k(u, 0.2, 0.6) : spots[last] + ((spots[last + 1] ?? 100) - spots[last]) * next}%`;
+    $("#st1").style.width = `${1230 * k(u, 0.4, 1.1)}px`; $("#st1").style.opacity = k(u, 0.4, 0.8);
+    show($("#st2"), k(u, replay + 0.3, replay + 0.6));
+  },
+  end(t) { show($("#end h1"), k(t, 0.2, 0.9)); show($("#end p"), k(t, 0.6, 1.2)); show($("#end .go"), k(t, 1.5, 2)); show($("#end .small"), k(t, 2, 2.6)); },
+};
+window.total = timing.at(-1).start + timing.at(-1).seconds + 0.6;
+window.seek = async (t) => {
+  for (const [i, s] of timing.entries()) {
+    const el = document.getElementById(ids[s.id]), end = i === timing.length - 1 ? window.total + 1 : s.start + s.seconds;
+    // Scenes cross over for 0.4 seconds. The later scene lies on top.
+    const visible = t >= s.start - 0.4 && t < end;
+    el.style.display = visible ? "block" : "none";
+    if (!visible) continue;
+    const own = Math.max(0, t - s.start);
+    el.style.opacity = i ? k(t, s.start - 0.4, s.start) : 1;
+    scenes[s.id](own);
+    const img = el.querySelector("[data-clip]");
+    if (img) { const count = window.counts[img.dataset.clip]; await frame(img, img.dataset.clip, Math.min(count, Math.max(1, 1 + Math.round((t - s.start + 0.4) * 30)))); }
+  }
+  const c = captions.find((x) => t >= x.from - 0.05 && t < x.to + 0.12);
+  $("#caption span").textContent = c?.text ?? ""; $("#caption").style.opacity = c ? 1 : 0;
+};
+window.duration = window.total;
+await document.fonts.ready;
+window.ready = true;
+</script>
+</body>
+</html>

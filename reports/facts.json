@@ -1,0 +1,6 @@
+{
+  "missed_silently": {"value": 3.5, "source": "reports/gate2_extra.json", "field": "strict.pipeline.share_missed", "note": "Percent of 1,183 restrictions, strict score, version before the later checks."},
+  "sent_to_person": {"value": 27.2, "source": "reports/gate2_extra.json", "field": "strict.pipeline.share_to_person", "note": "Percent of 1,183 restrictions, version before the later checks."},
+  "one_prompt_missed": {"value": 6.3, "source": "reports/gate2_extra.json", "field": "strict.one_prompt.share_missed", "note": "Percent of 1,183 restrictions, strict score. One prompt sends nothing to a person."},
+  "keyword_rules_missed": {"value": 17.5, "source": "reports/gate2_extra.json", "field": "strict.rules.share_missed", "note": "Percent of 1,183 restrictions, strict score. The rules send nothing to a person."}
+}

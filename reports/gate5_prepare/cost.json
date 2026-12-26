@@ -1,0 +1,17 @@
+{
+ "bedrock_expected": 0.1583,
+ "bedrock_worst_case": 1.4961,
+ "other_services": {
+  "Lambda, 1,000 calls of 5 seconds with 0.5 GB": 0.0335,
+  "Step Functions, 60 runs of 15 steps": 0.0225,
+  "API Gateway, 500 requests": 0.0005,
+  "DynamoDB, 20,000 reads and 1,000 writes": 0.0031,
+  "SQS, 50,000 requests, mostly polling while idle": 0.02,
+  "S3, 200 uploads": 0.001,
+  "One CloudWatch alarm, one day of a month": 0.0033
+ },
+ "other_total": 0.084,
+ "expected_day": 0.24,
+ "worst_case_day": 1.58,
+ "idle_day": 0.023
+}

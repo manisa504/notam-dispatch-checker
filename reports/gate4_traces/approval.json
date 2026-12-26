@@ -1,0 +1,171 @@
+{
+ "test": "approval",
+ "where": "LocalStack on one computer, not AWS",
+ "briefing_during_pause": {
+  "id": "KDEM-A0002-27",
+  "level": "undecided",
+  "role": "departure",
+  "airport": "KDEM",
+  "sentence": "This notice for KDEM is undecided. A dispatcher must read the original text.",
+  "text": "A) KDEM E)RWY 07 CLSD FOR LDG",
+  "start": "2027-01-15T12:00",
+  "end": null,
+  "reasons": [
+   "runway 07 is not listed for KDEM"
+  ]
+ },
+ "executions": [
+  {
+   "name": "KDEM-A0002-27-1",
+   "status": "SUCCEEDED",
+   "events": [
+    {
+     "seconds": 0.0,
+     "event": "ExecutionStarted"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskStateEntered",
+     "state": "Extract"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 0.0,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 0.13,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 0.14,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 0.14,
+     "event": "TaskStateEntered",
+     "state": "Check"
+    },
+    {
+     "seconds": 0.14,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 0.14,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 0.2,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 0.21,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 0.21,
+     "event": "ChoiceStateEntered",
+     "state": "NeedsPerson"
+    },
+    {
+     "seconds": 0.22,
+     "event": "ChoiceStateExited"
+    },
+    {
+     "seconds": 0.22,
+     "event": "TaskStateEntered",
+     "state": "WaitForDispatcher"
+    },
+    {
+     "seconds": 0.26,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 0.26,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 3.07,
+     "event": "TaskSubmitted"
+    },
+    {
+     "seconds": 9.75,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 9.76,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 9.76,
+     "event": "TaskStateEntered",
+     "state": "Save"
+    },
+    {
+     "seconds": 9.76,
+     "event": "TaskScheduled"
+    },
+    {
+     "seconds": 9.76,
+     "event": "TaskStarted"
+    },
+    {
+     "seconds": 9.86,
+     "event": "TaskSucceeded"
+    },
+    {
+     "seconds": 9.88,
+     "event": "TaskStateExited"
+    },
+    {
+     "seconds": 9.88,
+     "event": "ExecutionSucceeded"
+    }
+   ]
+  }
+ ],
+ "record": {
+  "reasons": [
+   "runway 07 is not listed for KDEM"
+  ],
+  "records": [
+   {
+    "restriction": "LANDINGS",
+    "label": "ltd",
+    "item_id": "07",
+    "item_type": "runway",
+    "airport": "KDEM",
+    "status": "restricted"
+   }
+  ],
+  "id": "KDEM-A0002-27",
+  "source": {
+   "bucket": "notices",
+   "key": "notices/unclear.json"
+  },
+  "state": "decided",
+  "attempt": 1,
+  "decided_by": "dispatcher",
+  "notice": {
+   "start": "2027-01-15T12:00",
+   "number": "A0002/27",
+   "end": null,
+   "text": "A) KDEM E)RWY 07 CLSD FOR LDG",
+   "type": "runway"
+  }
+ },
+ "briefing_after": {
+  "id": "KDEM-A0002-27",
+  "level": "advice",
+  "role": "departure",
+  "airport": "KDEM",
+  "sentence": "The planned runway operation at the departure is not affected, but runway 07 at KDEM is closed or limited for landings.",
+  "text": "A) KDEM E)RWY 07 CLSD FOR LDG",
+  "start": "2027-01-15T12:00",
+  "end": null,
+  "reasons": []
+ }
+}

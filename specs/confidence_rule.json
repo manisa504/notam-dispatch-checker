@@ -1,0 +1,96 @@
+{
+  "chosen_on": "validation",
+  "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "prompt_version": "30043cdf83",
+  "repeats": 3,
+  "repeat_temperature": 0.7,
+  "review_limit": 0.25,
+  "signals": [
+    "rules"
+  ],
+  "options": [
+    {
+      "signals": [],
+      "missed": 9,
+      "caught": 367,
+      "to_person": 54,
+      "share": 0.0258,
+      "false_restrictions": 7
+    },
+    {
+      "signals": [
+        "repeats"
+      ],
+      "missed": 5,
+      "caught": 365,
+      "to_person": 60,
+      "share": 0.043,
+      "false_restrictions": 7
+    },
+    {
+      "signals": [
+        "detail"
+      ],
+      "missed": 5,
+      "caught": 339,
+      "to_person": 86,
+      "share": 0.0688,
+      "false_restrictions": 3
+    },
+    {
+      "signals": [
+        "rules"
+      ],
+      "missed": 2,
+      "caught": 292,
+      "to_person": 136,
+      "share": 0.1719,
+      "false_restrictions": 0
+    },
+    {
+      "signals": [
+        "repeats",
+        "detail"
+      ],
+      "missed": 5,
+      "caught": 339,
+      "to_person": 86,
+      "share": 0.0688,
+      "false_restrictions": 3
+    },
+    {
+      "signals": [
+        "repeats",
+        "rules"
+      ],
+      "missed": 2,
+      "caught": 292,
+      "to_person": 136,
+      "share": 0.1805,
+      "false_restrictions": 0
+    },
+    {
+      "signals": [
+        "detail",
+        "rules"
+      ],
+      "missed": 2,
+      "caught": 282,
+      "to_person": 146,
+      "share": 0.192,
+      "false_restrictions": 0
+    },
+    {
+      "signals": [
+        "repeats",
+        "detail",
+        "rules"
+      ],
+      "missed": 2,
+      "caught": 282,
+      "to_person": 146,
+      "share": 0.192,
+      "false_restrictions": 0
+    }
+  ]
+}

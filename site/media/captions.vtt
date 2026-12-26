@@ -1,0 +1,97 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.276
+One of these runways is closed tonight.
+
+2
+00:00:02.659 --> 00:00:03.577
+The only warning is a
+
+3
+00:00:03.635 --> 00:00:05.469
+single line of coded text.
+
+4
+00:00:08.500 --> 00:00:10.149
+Before a flight, a dispatcher
+
+5
+00:00:10.207 --> 00:00:12.029
+can face pages of these notices.
+
+6
+00:00:12.540 --> 00:00:13.678
+Most do not matter.
+
+7
+00:00:14.189 --> 00:00:15.930
+One closed runway does.
+
+8
+00:00:16.780 --> 00:00:18.498
+NOTAM Dispatch Checker reads each
+
+9
+00:00:18.568 --> 00:00:21.029
+notice with Claude, on Amazon Bedrock.
+
+10
+00:00:21.633 --> 00:00:23.781
+Then plain code checks every field,
+
+11
+00:00:23.955 --> 00:00:25.604
+and matches it to the flight.
+
+12
+00:00:26.780 --> 00:00:28.347
+When a notice is unclear, the
+
+13
+00:00:28.417 --> 00:00:30.356
+run stops and a person decides.
+
+14
+00:00:30.797 --> 00:00:32.353
+The doubt stays visible.
+
+15
+00:00:34.780 --> 00:00:37.845
+On held out notices, 3.5 percent of
+
+16
+00:00:37.903 --> 00:00:39.784
+restrictions were missed silently,
+
+17
+00:00:40.028 --> 00:00:42.919
+and 27.2 percent went to a person.
+
+18
+00:00:43.615 --> 00:00:46.669
+One prompt alone missed 6.3 percent.
+
+19
+00:00:47.519 --> 00:00:49.330
+It ran live on AWS.
+
+20
+00:00:49.713 --> 00:00:51.350
+In a simulated outage it tried
+
+21
+00:00:51.408 --> 00:00:53.684
+four times, kept the notice in view,
+
+22
+00:00:53.928 --> 00:00:55.971
+and finished after one replay.
+
+23
+00:00:56.821 --> 00:00:58.110
+Built by Manisha Shah.
+
+24
+00:00:58.319 --> 00:00:59.375
+Try the demo.

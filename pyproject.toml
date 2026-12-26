@@ -1,0 +1,21 @@
+[project]
+name = "notam-dispatch-checker"
+version = "0.1.0"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = ["boto3>=1.45", "botocore[crt]>=1.45"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "openpyxl>=3.1", "aws-cdk-lib>=2.279", "moto[dynamodb,s3,sqs,stepfunctions]>=5"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

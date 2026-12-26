@@ -1,0 +1,7 @@
+{
+ "test": "burst",
+ "where": "LocalStack on one computer, not AWS",
+ "notices": 12,
+ "decided": 12,
+ "slots_for_each_function": 2
+}

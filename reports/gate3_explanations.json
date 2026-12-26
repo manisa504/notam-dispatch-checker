@@ -1,0 +1,600 @@
+{
+  "note": "Model sentences from the first scenario run on 2026-12-25. The experiment failed and is not used in briefings.",
+  "cost_usd": 0.05,
+  "items": 162,
+  "written_by_model": 131,
+  "undecided": 18,
+  "accepted": [
+    {
+      "key": "S01-1",
+      "text": "Runway 18C is closed due to work in progress, affecting your planned departure runway."
+    },
+    {
+      "key": "S01-3",
+      "text": "Taxiway P between taxiway B and taxiway C is closed, affecting your arrival taxi route."
+    },
+    {
+      "key": "S01-4",
+      "text": "Runway 05L/23R at KIND is closed except for one hour with prior permission required, affecting your alternate runway."
+    },
+    {
+      "key": "S01-5",
+      "text": "Taxiways A and D at KCVG are available with extended operating hours until 0200."
+    },
+    {
+      "key": "S02-2",
+      "text": "Taxiway H is closed, affecting your planned taxiway routing from Atlanta."
+    },
+    {
+      "key": "S03-4",
+      "text": "Runway 26L is closed due to maintenance, affecting your arrival."
+    },
+    {
+      "key": "S03-3",
+      "text": "TWY BRAVO is closed between TWY LINK 21 and TWY LINK 22, affecting your planned taxiway B on departure."
+    },
+    {
+      "key": "S03-1",
+      "text": "Runway 25 at alternate airport LFPO is not available due to industrial action."
+    },
+    {
+      "key": "S04-3",
+      "text": "Runway 20C is closed due to maintenance, affecting your arrival."
+    },
+    {
+      "key": "S04-1",
+      "text": "Taxiways C between C4 and C5, and D at the intersection of C are closed due to construction, affecting your departure routing."
+    },
+    {
+      "key": "S04-5",
+      "text": "Runway 32L at WMKK is not available due to work in progress."
+    },
+    {
+      "key": "S05-4",
+      "text": "Taxiway G between Runway 08/26 and Taxiway M is closed, affecting your planned taxiway routing."
+    },
+    {
+      "key": "S06-1",
+      "text": "Runway 28R is closed, affecting your planned departure runway."
+    },
+    {
+      "key": "S06-5",
+      "text": "Runway 10L/28R at KPDX is closed, affecting your alternate runway."
+    },
+    {
+      "key": "S06-2",
+      "text": "Noise abatement procedures are in effect at San Francisco, expect delays on departure."
+    },
+    {
+      "key": "S07-2",
+      "text": "Runway 28L is closed for landing, affecting your arrival at EIDW."
+    },
+    {
+      "key": "S07-3",
+      "text": "Runway 23 at EINN is closed except for emergencies."
+    },
+    {
+      "key": "S08-1",
+      "text": "Runway 36L is closed due to maintenance, affecting your planned departure runway."
+    },
+    {
+      "key": "S08-3",
+      "text": "Taxiway E is limited to code letter C maximum aircraft, affecting your arrival on runway 24R."
+    },
+    {
+      "key": "S09-3",
+      "text": "Runway 14/32 at KGSO is closed, affecting your alternate airport."
+    },
+    {
+      "key": "S09-5",
+      "text": "Avgas fuel is not available at Raleigh-Durham, affecting your arrival."
+    },
+    {
+      "key": "S10-2",
+      "text": "Runway 17R is closed except for landings, affecting your arrival."
+    },
+    {
+      "key": "S10-3",
+      "text": "Taxiways A, B, and C are closed, affecting your arrival at KSDF on runway 17R."
+    },
+    {
+      "key": "S10-5",
+      "text": "KSDF airfield rescue and firefighting service category raised to CAT 10, affecting arrival on runway 17R."
+    },
+    {
+      "key": "S11-1",
+      "text": "Runway 18 is closed due to construction work, affecting your planned departure runway."
+    },
+    {
+      "key": "S11-5",
+      "text": "Runway 29 and taxiways M, E are not affected; this notice applies only to VFR training flights, not to DEMO111."
+    },
+    {
+      "key": "S11-3",
+      "text": "Taxiway M is closed between exit 2 and exit 4, affecting your arrival taxiway."
+    },
+    {
+      "key": "S12-1",
+      "text": "Runway 06/24 is closed due to maintenance, affecting your planned departure runway 24."
+    },
+    {
+      "key": "S12-2",
+      "text": "Runway 22L is available for your arrival at EKCH, contrary to earlier announcement."
+    },
+    {
+      "key": "S12-4",
+      "text": "Runway 17 at alternate ESMS is unavailable outside 0400-2200 hours."
+    },
+    {
+      "key": "S13-1",
+      "text": "Runway 34L is closed due to work in progress, affecting your planned departure runway."
+    },
+    {
+      "key": "S13-2",
+      "text": "Taxiway T east of runway 16/34 is closed due to work in progress, affecting your arrival taxiway."
+    },
+    {
+      "key": "S13-5",
+      "text": "Runway 18 at YMAV is not available to aircraft above 7000kg without prior permission request."
+    },
+    {
+      "key": "S14-1",
+      "text": "Runway 05/23 is closed for snow removal, affecting your planned departure runway 23."
+    },
+    {
+      "key": "S14-2",
+      "text": "Runway 24L is closed, affecting your arrival runway."
+    },
+    {
+      "key": "S14-4",
+      "text": "Taxiway D between Taxiway H and Runway 05/23 is closed, affecting your planned taxiway D."
+    },
+    {
+      "key": "S15-1",
+      "text": "Runway 25R is closed, affecting your planned departure runway."
+    },
+    {
+      "key": "S15-3",
+      "text": "Taxiway F is closed, affecting your planned departure taxiway."
+    },
+    {
+      "key": "S15-4",
+      "text": "Runway 26R at KONT is closed except with two-hour prior permission required."
+    },
+    {
+      "key": "S16-1",
+      "text": "Runway 10/28 is not available due to maintenance, affecting your planned departure runway 28."
+    },
+    {
+      "key": "S16-4",
+      "text": "Taxiway N between N3 and N5 is not available due to work in progress, affecting your arrival taxiing."
+    },
+    {
+      "key": "S17-2",
+      "text": "Runway 19C is closed, affecting your arrival."
+    },
+    {
+      "key": "S17-3",
+      "text": "Taxiway K between Taxiway A and Taxiway B is closed, affecting your planned taxiway K departure routing."
+    },
+    {
+      "key": "S17-4",
+      "text": "Runway 10/28 at KBWI is closed, affecting your alternate airport's primary runway."
+    },
+    {
+      "key": "S18-1",
+      "text": "Taxiway NB is closed, affecting your arrival at KIAH on planned taxiway NB."
+    },
+    {
+      "key": "S19-2",
+      "text": "Runway 35R is closed due to work in progress, affecting your arrival."
+    },
+    {
+      "key": "S19-4",
+      "text": "Taxiway G is closed, affecting your arrival at LIMC on taxiways G and K."
+    },
+    {
+      "key": "S19-3",
+      "text": "Runway 35 at LIML is not usable for alternate planning."
+    },
+    {
+      "key": "S19-1",
+      "text": "Taxiway E is operationally restricted to 0500-2200 hours, affecting your departure routing."
+    },
+    {
+      "key": "S20-2",
+      "text": "Runway 34L is closed due to maintenance, affecting your arrival."
+    },
+    {
+      "key": "S21-1",
+      "text": "Runway 12R/30L is closed, affecting your planned departure runway and taxiways."
+    },
+    {
+      "key": "S21-3",
+      "text": "Taxiway K is closed, affecting your arrival at Detroit Metropolitan Airport on taxiways."
+    },
+    {
+      "key": "S21-2",
+      "text": "KMSP is closed 0900-1300 due to work in progress, affecting departure on runway 12R via taxiways W, A."
+    },
+    {
+      "key": "S22-3",
+      "text": "Runway 18L is closed due to maintenance, affecting your arrival."
+    },
+    {
+      "key": "S22-4",
+      "text": "Taxiway P between P3 and P4 is closed due to construction, affecting your planned taxiway P on departure."
+    },
+    {
+      "key": "S22-5",
+      "text": "Alternate airport RORS has aerodrome operations restricted to hours 2300-1000."
+    },
+    {
+      "key": "S23-4",
+      "text": "Taxiway B at its intersection with taxiway E is closed due to construction, affecting your arrival taxiway routing."
+    },
+    {
+      "key": "S23-3",
+      "text": "Runway 14/32 at your alternate RJFU is closed due to maintenance."
+    },
+    {
+      "key": "S24-1",
+      "text": "Vilnius Airport is closed on 15 January, affecting your arrival."
+    },
+    {
+      "key": "S24-4",
+      "text": "Runway 08 at EYKA alternate is operational only between 0600-1800."
+    },
+    {
+      "key": "S25-1",
+      "text": "Runway 28L is closed or limited; departure runway affected."
+    },
+    {
+      "key": "S25-2",
+      "text": "Taxiways K, S, and SA are closed, affecting your arrival taxiing at Philadelphia."
+    },
+    {
+      "key": "S25-5",
+      "text": "Runway 13/31 at your alternate airport KABE is closed."
+    },
+    {
+      "key": "S25-4",
+      "text": "Runway AD edge lighting work with men and equipment on surface affects your alternate airport KABE."
+    },
+    {
+      "key": "S26-1",
+      "text": "Runway 20C is closed, affecting your planned departure runway."
+    },
+    {
+      "key": "S26-2",
+      "text": "Runway 30L is closed except for crossings on your arrival at KSTL."
+    },
+    {
+      "key": "S26-3",
+      "text": "Runway 19R at KMCI is not available for DEMO126; it is available only for flight DEMO900."
+    },
+    {
+      "key": "S27-1",
+      "text": "Runway 23R is closed, affecting your planned departure runway."
+    },
+    {
+      "key": "S27-2",
+      "text": "Taxiway Delta is closed from Delta 1 Hold to Delta 3 Hold, affecting your arrival taxiway D."
+    },
+    {
+      "key": "S27-3",
+      "text": "Runway 22 at alternate airport EGAC is not available."
+    },
+    {
+      "key": "S28-3",
+      "text": "Runway 07L is closed due to maintenance, affecting your arrival."
+    },
+    {
+      "key": "S28-4",
+      "text": "Taxiways A between A5 and A6, and B between B2 and B4 are closed due to work in progress, affecting your arrival taxiing."
+    },
+    {
+      "key": "S28-2",
+      "text": "VMMC aerodrome operating hours are extended to 1800."
+    },
+    {
+      "key": "S29-1",
+      "text": "Runway 36R is closed due to maintenance, affecting your planned departure runway."
+    },
+    {
+      "key": "S29-2",
+      "text": "Taxiway Z4 is closed due to work in progress, affecting your planned departure taxiway."
+    },
+    {
+      "key": "S29-4",
+      "text": "Runway 07 at ZSNJ is not available for alternate use."
+    },
+    {
+      "key": "S30-5",
+      "text": "Taxiway J is closed, affecting your arrival at Boise on taxiway J."
+    },
+    {
+      "key": "S31-1",
+      "text": "Runway 07R/25L is closed, affecting your planned departure runway and taxiways K and R at Anchorage."
+    },
+    {
+      "key": "S31-3",
+      "text": "Runway AD at alternate airport PAEI is closed except for military aircraft."
+    },
+    {
+      "key": "S31-5",
+      "text": "Runway 02L/20R has patchy thin ice affecting your arrival runway."
+    },
+    {
+      "key": "S32-1",
+      "text": "Runway 21R is available for takeoff but closed for landing at FAOR."
+    },
+    {
+      "key": "S32-4",
+      "text": "Taxiway A between A3 and A5 is closed, affecting your arrival taxiway routing."
+    },
+    {
+      "key": "S33-1",
+      "text": "Runway 10L is closed due to work in progress, affecting your planned departure runway."
+    },
+    {
+      "key": "S33-4",
+      "text": "Taxiway N is closed due to work in progress, affecting your arrival at SBGL."
+    },
+    {
+      "key": "S33-3",
+      "text": "SBKP aerodrome is closed to non-scheduled flights, affecting DEMO133's use of it as an alternate."
+    },
+    {
+      "key": "S34-3",
+      "text": "Taxiway P between taxiway W and taxiway Y is closed, affecting your departure taxi route."
+    },
+    {
+      "key": "S34-5",
+      "text": "Runway AD at KROC is affected by snow removal work at surface level, impacting your alternate airport."
+    },
+    {
+      "key": "S35-3",
+      "text": "Runway 27 is closed for takeoff from 0630-1430 except emergencies, affecting your departure."
+    },
+    {
+      "key": "S35-4",
+      "text": "Taxiway D is closed, affecting your arrival at Sacramento."
+    },
+    {
+      "key": "S35-2",
+      "text": "Runway 12/30 at KOAK is closed, affecting your alternate airport."
+    },
+    {
+      "key": "S36-1",
+      "text": "Runway 11/29 is closed, affecting your planned departure runway 29 and taxiways A, E at EPWA."
+    },
+    {
+      "key": "S36-2",
+      "text": "Runway 25 is reserved for state flights, affecting your arrival."
+    },
+    {
+      "key": "S36-3",
+      "text": "Runway 26 at your alternate EPKT will be redesignated to runway 25, but this change is not effective today."
+    },
+    {
+      "key": "S37-2",
+      "text": "Runway 03L is closed due to work in progress, affecting your arrival."
+    },
+    {
+      "key": "S37-4",
+      "text": "Taxiway C is limited to aircraft code C for your arrival at LGAV."
+    },
+    {
+      "key": "S37-3",
+      "text": "Alternate LGTS aerodrome operates 0400-2100."
+    },
+    {
+      "key": "S38-1",
+      "text": "Runway 23L is closed due to work in progress, affecting your departure."
+    },
+    {
+      "key": "S39-1",
+      "text": "Runway 09/27 is closed, affecting your arrival on planned runway 27."
+    },
+    {
+      "key": "S39-2",
+      "text": "Taxiway T is closed, affecting your planned taxiway routing for departure from KCVG."
+    },
+    {
+      "key": "S39-4",
+      "text": "Runway 27 departure and taxiways S, T are unaffected; the airport is open with closure cancellation."
+    },
+    {
+      "key": "S40-2",
+      "text": "Runway 36L is closed, affecting your arrival."
+    },
+    {
+      "key": "S40-4",
+      "text": "Taxiway V between taxiway V3 and taxiway V5 is closed, affecting your arrival taxiing."
+    },
+    {
+      "key": "S40-1",
+      "text": "I need more information to answer. The notice appears incomplete - it shows \"KIND E)???\" but lacks the actual content describing what is affected at KIND airport.\n\nPlease provide the complete notice text."
+    },
+    {
+      "key": "S41-1",
+      "text": "Runway 08R is closed, affecting your planned departure runway."
+    },
+    {
+      "key": "S41-3",
+      "text": "Taxiway RT is closed, affecting your planned taxiway routing from PHNL."
+    },
+    {
+      "key": "S41-5",
+      "text": "Runway 17 at PHKO is not available during the 1000-1400 period."
+    },
+    {
+      "key": "S42-1",
+      "text": "Runway 19R is closed, affecting your planned departure runway."
+    },
+    {
+      "key": "S42-2",
+      "text": "Taxiways G, G2, and G3 are closed, affecting your planned taxiway G on arrival at KMCO."
+    },
+    {
+      "key": "S42-4",
+      "text": "Runway 09L/27R at your alternate airport KSFB is closed."
+    },
+    {
+      "key": "S43-1",
+      "text": "Runway 24C is closed due to work in progress, affecting your departure."
+    },
+    {
+      "key": "S43-3",
+      "text": "Taxiway D is not available due to work in progress, affecting your arrival at ULLI."
+    },
+    {
+      "key": "S44-1",
+      "text": "Runway 05C is closed due to maintenance, affecting your planned departure runway."
+    },
+    {
+      "key": "S44-4",
+      "text": "Taxiway E is closed due to maintenance, affecting your arrival at HEGN."
+    },
+    {
+      "key": "S44-3",
+      "text": "Alternate HESH has only aerodrome available for aircraft with prior permission."
+    },
+    {
+      "key": "S45-1",
+      "text": "Runway 13R is closed, affecting your arrival at Dallas/Fort Worth."
+    },
+    {
+      "key": "S45-4",
+      "text": "Taxiway D is closed, affecting your arrival taxiway routing at Dallas/Fort Worth."
+    },
+    {
+      "key": "S45-2",
+      "text": "Runway 13L/31R at KDAL is closed, affecting your alternate runway."
+    },
+    {
+      "key": "S46-1",
+      "text": "Runway 02/20 is closed due to maintenance, affecting your planned departure runway."
+    },
+    {
+      "key": "S46-2",
+      "text": "Runway 35 is closed except for landings, affecting your arrival."
+    },
+    {
+      "key": "S46-4",
+      "text": "Taxiway F is closed, affecting your arrival at LPPR on the planned taxiway route."
+    },
+    {
+      "key": "S46-3",
+      "text": "Runway 28 at LPFR is unavailable outside 0500-2300 hours."
+    },
+    {
+      "key": "S47-1",
+      "text": "Runway 26R is closed, affecting your arrival."
+    },
+    {
+      "key": "S47-3",
+      "text": "Taxiways E and D between Taxiway E and Runway 08R/26L are closed, affecting your arrival on Runway 26R via Taxiways E and D."
+    },
+    {
+      "key": "S47-4",
+      "text": "Runway 15/33 at KCHS is closed except for military aircraft, affecting your alternate runway 15."
+    },
+    {
+      "key": "S47-5",
+      "text": "Wildfire activity is increased at KRSW, affecting your departure."
+    },
+    {
+      "key": "S48-4",
+      "text": "Taxiway H is closed due to work in progress, affecting your arrival taxiway routing at VTSP."
+    },
+    {
+      "key": "S48-2",
+      "text": "VTSG aerodrome operating hours and ATS and ARO service hours are extended to 1700."
+    },
+    {
+      "key": "S49-1",
+      "text": "Runway 36R is closed, affecting your planned departure runway."
+    },
+    {
+      "key": "S49-2",
+      "text": "Taxiway SG is closed, affecting your arrival at Atlanta."
+    },
+    {
+      "key": "S49-4",
+      "text": "Runway 24 at KBHM is available for your alternate with aerodrome operations open 24 hours."
+    },
+    {
+      "key": "S50-2",
+      "text": "TWY C between TWY C3 and TWY C6 is closed, affecting your arrival taxiway routing at KCVG."
+    }
+  ],
+  "rejected": [
+    {
+      "key": "S02-4",
+      "reason": "not in the source: 10800",
+      "text": "Runway 09 landing distance available is 10800 feet for arrival DEMO102."
+    },
+    {
+      "key": "S04-4",
+      "reason": "not in the source: 24",
+      "text": "Runway 32L at WMKK is available for your alternate, as the aerodrome operates 24 hours daily."
+    },
+    {
+      "key": "S05-5",
+      "reason": "not in the source: 24",
+      "text": "Runway 24 at KTUS is closed to aircraft with wingspan exceeding 118 feet except with prior permission request."
+    },
+    {
+      "key": "S06-4",
+      "reason": "not in the source: 171",
+      "text": "TWY B is closed to aircraft with wingspan more than 171 feet, affecting your arrival taxiway."
+    },
+    {
+      "key": "S08-4",
+      "reason": "not in the source: 45",
+      "text": "Runway 24R is closed due to works and requires 45 minutes prior permission for availability, affecting your arrival."
+    },
+    {
+      "key": "S17-5",
+      "reason": "not in the source: 24",
+      "text": "Apron D is closed to non-scheduled transient general aviation except with 24-hour prior permission request, affecting your departure parking and ground movement."
+    },
+    {
+      "key": "S24-2",
+      "reason": "not in the source: 36",
+      "text": "Taxiway F is limited to maximum wingspan 36 meters, affecting your planned departure taxiway."
+    },
+    {
+      "key": "S24-3",
+      "reason": "not in the source: 300",
+      "text": "Runway 18 threshold is displaced 300 meters, reducing landing distance available to 2900 meters for your departure."
+    },
+    {
+      "key": "S30-1",
+      "reason": "not in the source: 2000",
+      "text": "Runway 34R is closed for 2000 feet from the north end, affecting your planned departure runway."
+    },
+    {
+      "key": "S31-4",
+      "reason": "not in the source: 100",
+      "text": "Taxiways A and B are closed to aircraft more than 100,000 pounds, affecting your arrival at PAFA."
+    },
+    {
+      "key": "S38-2",
+      "reason": "not in the source: 1700",
+      "text": "Runway 34 landing distance available is reduced to 1700 meters for arrival."
+    },
+    {
+      "key": "S40-3",
+      "reason": "not in the source: 2",
+      "text": "Runway 04L/22R at KLIT is closed except for 2 hours with prior permission required, affecting your alternate runway."
+    },
+    {
+      "key": "S45-3",
+      "reason": "not in the source: 214",
+      "text": "Taxiway A is closed to aircraft with wingspan exceeding 214 feet except with 2-hour prior permission required."
+    }
+  ]
+}

@@ -1,0 +1,1429 @@
+{
+ "note": "Every flight, notice and time is invented. The records are stored answers of us.anthropic.claude-haiku-4-5-20251001-v1:0 from 2026-12-25.",
+ "flights": [
+  {
+   "id": "S26",
+   "name": "DEMO126",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KBNA",
+     "time": "2027-01-15T12:00",
+     "runway": "20C",
+     "taxiways": [
+      "T",
+      "L"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KSTL",
+     "time": "2027-01-15T13:10",
+     "runway": "30L",
+     "taxiways": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KMCI",
+     "time": "2027-01-15T14:10",
+     "runway": "19R",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S26-1",
+     "text": "A) KBNA E)RWY 02C/20C CLSD",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KBNA",
+       "item_type": "runway",
+       "item_id": "02C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KBNA",
+       "item_type": "runway",
+       "item_id": "20C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KBNA",
+       "field": "airport"
+      },
+      {
+       "text": " E)RWY ",
+       "field": null
+      },
+      {
+       "text": "02C",
+       "field": "item"
+      },
+      {
+       "text": "/",
+       "field": null
+      },
+      {
+       "text": "20C",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S26-2",
+     "text": "A) KSTL E)RWY 12R/30L CLSD EXC XNG",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KSTL",
+       "item_type": "runway",
+       "item_id": "12R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KSTL",
+       "item_type": "runway",
+       "item_id": "30L",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [
+      "the affected operation is uncertain"
+     ],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KSTL",
+       "field": "airport"
+      },
+      {
+       "text": " E)RWY ",
+       "field": null
+      },
+      {
+       "text": "12R",
+       "field": "item"
+      },
+      {
+       "text": "/",
+       "field": null
+      },
+      {
+       "text": "30L",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "EXC XNG",
+       "field": "doubt"
+      }
+     ],
+     "hidden_because": null,
+     "choices": {
+      "both": {
+       "label": "Closed for takeoffs and landings",
+       "records": [
+        {
+         "airport": "KSTL",
+         "item_type": "runway",
+         "item_id": "12R",
+         "status": "restricted",
+         "restriction": "TAKEOFFS,LANDINGS",
+         "label": "ltd"
+        },
+        {
+         "airport": "KSTL",
+         "item_type": "runway",
+         "item_id": "30L",
+         "status": "restricted",
+         "restriction": "TAKEOFFS,LANDINGS",
+         "label": "ltd"
+        }
+       ],
+       "briefing": [
+        {
+         "key": "S26-1",
+         "level": "critical",
+         "role": "departure",
+         "sentence": "The departure is affected: runway 20C at KBNA is closed or limited for takeoffs and landings."
+        },
+        {
+         "key": "S26-2",
+         "level": "critical",
+         "role": "destination",
+         "sentence": "The destination is affected: runway 30L at KSTL is closed or limited for takeoffs and landings."
+        },
+        {
+         "key": "S26-3",
+         "level": "major",
+         "role": "alternate",
+         "sentence": "The alternate is affected: airport KMCI is closed or limited for takeoffs and landings."
+        }
+       ]
+      },
+      "takeoffs": {
+       "label": "Closed for takeoffs only",
+       "records": [
+        {
+         "airport": "KSTL",
+         "item_type": "runway",
+         "item_id": "12R",
+         "status": "restricted",
+         "restriction": "TAKEOFFS",
+         "label": "ltd"
+        },
+        {
+         "airport": "KSTL",
+         "item_type": "runway",
+         "item_id": "30L",
+         "status": "restricted",
+         "restriction": "TAKEOFFS",
+         "label": "ltd"
+        }
+       ],
+       "briefing": [
+        {
+         "key": "S26-1",
+         "level": "critical",
+         "role": "departure",
+         "sentence": "The departure is affected: runway 20C at KBNA is closed or limited for takeoffs and landings."
+        },
+        {
+         "key": "S26-3",
+         "level": "major",
+         "role": "alternate",
+         "sentence": "The alternate is affected: airport KMCI is closed or limited for takeoffs and landings."
+        },
+        {
+         "key": "S26-2",
+         "level": "advice",
+         "role": "destination",
+         "sentence": "The planned runway operation at the destination is not affected, but runway 12R, 30L at KSTL is closed or limited for takeoffs."
+        }
+       ]
+      },
+      "landings": {
+       "label": "Closed for landings only",
+       "records": [
+        {
+         "airport": "KSTL",
+         "item_type": "runway",
+         "item_id": "12R",
+         "status": "restricted",
+         "restriction": "LANDINGS",
+         "label": "ltd"
+        },
+        {
+         "airport": "KSTL",
+         "item_type": "runway",
+         "item_id": "30L",
+         "status": "restricted",
+         "restriction": "LANDINGS",
+         "label": "ltd"
+        }
+       ],
+       "briefing": [
+        {
+         "key": "S26-1",
+         "level": "critical",
+         "role": "departure",
+         "sentence": "The departure is affected: runway 20C at KBNA is closed or limited for takeoffs and landings."
+        },
+        {
+         "key": "S26-2",
+         "level": "critical",
+         "role": "destination",
+         "sentence": "The destination is affected: runway 30L at KSTL is closed or limited for landings."
+        },
+        {
+         "key": "S26-3",
+         "level": "major",
+         "role": "alternate",
+         "sentence": "The alternate is affected: airport KMCI is closed or limited for takeoffs and landings."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "key": "S26-3",
+     "text": "A) KMCI E)AD AVBL ONLY FOR FLT DEMO900",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T16:00",
+     "records": [
+      {
+       "airport": "KMCI",
+       "item_type": "airport",
+       "item_id": "KMCI",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KMCI",
+       "field": "airport"
+      },
+      {
+       "text": " E)",
+       "field": null
+      },
+      {
+       "text": "AD",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "AVBL ONLY",
+       "field": "status"
+      },
+      {
+       "text": " FOR FLT DEMO900",
+       "field": null
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S26-4",
+     "text": "A) KSTL E)TWY E BTN TWY D AND TWY F CLSD",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T12:09",
+     "records": [
+      {
+       "airport": "KSTL",
+       "item_type": "taxiway",
+       "item_id": "E",
+       "status": "restricted",
+       "restriction": "taxiway_closure; TWY D - TWY F",
+       "label": "taxiway_closure"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KSTL",
+       "field": "airport"
+      },
+      {
+       "text": " E)TWY ",
+       "field": null
+      },
+      {
+       "text": "E",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "BTN TWY D AND TWY F",
+       "field": "section"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      }
+     ],
+     "hidden_because": "It is not active within 60 minutes of the planned time."
+    },
+    {
+     "key": "S26-5",
+     "text": "A) KBNA E)TWY S CLSD",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T15:00",
+     "records": [
+      {
+       "airport": "KBNA",
+       "item_type": "taxiway",
+       "item_id": "S",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KBNA",
+       "field": "airport"
+      },
+      {
+       "text": " E)TWY ",
+       "field": null
+      },
+      {
+       "text": "S",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      }
+     ],
+     "hidden_because": "It names a taxiway that is not on the planned route."
+    }
+   ],
+   "briefing": [
+    {
+     "key": "S26-1",
+     "level": "critical",
+     "role": "departure",
+     "sentence": "The departure is affected: runway 20C at KBNA is closed or limited for takeoffs and landings."
+    },
+    {
+     "key": "S26-2",
+     "level": "undecided",
+     "role": "destination",
+     "sentence": "This notice for KSTL is undecided. A dispatcher must read the original text."
+    },
+    {
+     "key": "S26-3",
+     "level": "major",
+     "role": "alternate",
+     "sentence": "The alternate is affected: airport KMCI is closed or limited for takeoffs and landings."
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "name": "DEMO101",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KCVG",
+     "time": "2027-01-15T14:00",
+     "runway": "18C",
+     "taxiways": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KORD",
+     "time": "2027-01-15T15:30",
+     "runway": "10C",
+     "taxiways": [
+      "N",
+      "P"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KIND",
+     "time": "2027-01-15T16:30",
+     "runway": "05L",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S01-1",
+     "text": "A) KCVG E)RWY 18C/36C CLSD DUE WIP",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "18C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "36C",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KCVG",
+       "field": "airport"
+      },
+      {
+       "text": " E)RWY ",
+       "field": null
+      },
+      {
+       "text": "18C",
+       "field": "item"
+      },
+      {
+       "text": "/",
+       "field": null
+      },
+      {
+       "text": "36C",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      },
+      {
+       "text": " DUE WIP",
+       "field": null
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S01-2",
+     "text": "A) KCVG E)RWY 09/27 CLSD",
+     "start": "2027-01-15T12:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "09",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KCVG",
+       "item_type": "runway",
+       "item_id": "27",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KCVG",
+       "field": "airport"
+      },
+      {
+       "text": " E)RWY ",
+       "field": null
+      },
+      {
+       "text": "09",
+       "field": "item"
+      },
+      {
+       "text": "/",
+       "field": null
+      },
+      {
+       "text": "27",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S01-3",
+     "text": "A) KORD E)TWY P BTN TWY B AND TWY C CLSD",
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T22:00",
+     "records": [
+      {
+       "airport": "KORD",
+       "item_type": "taxiway",
+       "item_id": "P",
+       "status": "restricted",
+       "restriction": "taxiway_closure; TWY B - TWY C",
+       "label": "taxiway_closure"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KORD",
+       "field": "airport"
+      },
+      {
+       "text": " E)TWY ",
+       "field": null
+      },
+      {
+       "text": "P",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "BTN TWY B AND TWY C",
+       "field": "section"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S01-4",
+     "text": "A) KIND E)RWY 05L/23R CLSD EXC 1HR PPR",
+     "start": "2027-01-15T13:00",
+     "end": "2027-01-15T23:00",
+     "records": [
+      {
+       "airport": "KIND",
+       "item_type": "runway",
+       "item_id": "05L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KIND",
+       "item_type": "runway",
+       "item_id": "23R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KIND",
+       "field": "airport"
+      },
+      {
+       "text": " E)RWY ",
+       "field": null
+      },
+      {
+       "text": "05L",
+       "field": "item"
+      },
+      {
+       "text": "/",
+       "field": null
+      },
+      {
+       "text": "23R",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      },
+      {
+       "text": " EXC 1HR PPR",
+       "field": null
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S01-5",
+     "text": "A) KCVG E)AD OPR HR EXTD TO 0200",
+     "start": "2027-01-15T00:00",
+     "end": "2027-01-15T23:59",
+     "records": [
+      {
+       "airport": "KCVG",
+       "item_type": "airport",
+       "item_id": "KCVG",
+       "status": "open",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "open"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KCVG",
+       "field": "airport"
+      },
+      {
+       "text": " E)",
+       "field": null
+      },
+      {
+       "text": "AD",
+       "field": "item"
+      },
+      {
+       "text": " OPR HR ",
+       "field": null
+      },
+      {
+       "text": "EXTD",
+       "field": "status"
+      },
+      {
+       "text": " TO 0200",
+       "field": null
+      }
+     ],
+     "hidden_because": null
+    }
+   ],
+   "briefing": [
+    {
+     "key": "S01-1",
+     "level": "critical",
+     "role": "departure",
+     "sentence": "The departure is affected: runway 18C at KCVG is closed or limited for takeoffs and landings."
+    },
+    {
+     "key": "S01-3",
+     "level": "major",
+     "role": "destination",
+     "sentence": "The destination is affected: taxiway P at KORD is closed or limited."
+    },
+    {
+     "key": "S01-4",
+     "level": "major",
+     "role": "alternate",
+     "sentence": "The alternate is affected: runway 05L at KIND is closed or limited for takeoffs and landings."
+    },
+    {
+     "key": "S01-5",
+     "level": "advice",
+     "role": "departure",
+     "sentence": "The departure is affected: airport KCVG is reported open."
+    },
+    {
+     "key": "S01-2",
+     "level": "advice",
+     "role": "departure",
+     "sentence": "The planned runway operation at the departure is not affected, but runway 09, 27 at KCVG is closed or limited for takeoffs and landings."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "name": "DEMO103",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "EGLL",
+     "time": "2027-01-15T09:00",
+     "runway": "27R",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "LFPG",
+     "time": "2027-01-15T10:15",
+     "runway": "26L",
+     "taxiways": [
+      "D",
+      "W"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "LFPO",
+     "time": "2027-01-15T11:15",
+     "runway": "25",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S03-1",
+     "text": "A) LFPO E)AD CLSD DUE TO INDUSTRIAL ACTION",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T18:00",
+     "records": [
+      {
+       "airport": "LFPO",
+       "item_type": "airport",
+       "item_id": "LFPO",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "LFPO",
+       "field": "airport"
+      },
+      {
+       "text": " E)",
+       "field": null
+      },
+      {
+       "text": "AD",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      },
+      {
+       "text": " DUE TO INDUSTRIAL ACTION",
+       "field": null
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S03-2",
+     "text": "A) EGLL E)RWY 09L/27R CLSD FOR LDG. TKOF NOT AFFECTED",
+     "start": "2027-01-15T07:00",
+     "end": "2027-01-15T12:00",
+     "records": [
+      {
+       "airport": "EGLL",
+       "item_type": "runway",
+       "item_id": "09L",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "EGLL",
+       "item_type": "runway",
+       "item_id": "27R",
+       "status": "restricted",
+       "restriction": "LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "EGLL",
+       "field": "airport"
+      },
+      {
+       "text": " E)RWY ",
+       "field": null
+      },
+      {
+       "text": "09L",
+       "field": "item"
+      },
+      {
+       "text": "/",
+       "field": null
+      },
+      {
+       "text": "27R",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      },
+      {
+       "text": " FOR ",
+       "field": null
+      },
+      {
+       "text": "LDG",
+       "field": "operation"
+      },
+      {
+       "text": ". TKOF NOT AFFECTED",
+       "field": null
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S03-3",
+     "text": "A) EGLL E)TWY BRAVO CLSD BTN TWY LINK 21 AND TWY LINK 22",
+     "start": "2027-01-15T06:00",
+     "end": "2027-01-15T16:00",
+     "records": [
+      {
+       "airport": "EGLL",
+       "item_type": "taxiway",
+       "item_id": "BRAVO",
+       "status": "restricted",
+       "restriction": "taxiway_closure; TWY LINK 21 - TWY LINK 22",
+       "label": "taxiway_closure"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "EGLL",
+       "field": "airport"
+      },
+      {
+       "text": " E)TWY ",
+       "field": null
+      },
+      {
+       "text": "BRAVO",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "BTN TWY LINK 21 AND TWY LINK 22",
+       "field": "section"
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S03-4",
+     "text": "A) LFPG E)RWY 08R/26L CLSD DUE TO MAINT",
+     "start": "2027-01-15T08:00",
+     "end": "2027-01-15T13:00",
+     "records": [
+      {
+       "airport": "LFPG",
+       "item_type": "runway",
+       "item_id": "08R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "LFPG",
+       "item_type": "runway",
+       "item_id": "26L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "LFPG",
+       "field": "airport"
+      },
+      {
+       "text": " E)RWY ",
+       "field": null
+      },
+      {
+       "text": "08R",
+       "field": "item"
+      },
+      {
+       "text": "/",
+       "field": null
+      },
+      {
+       "text": "26L",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      },
+      {
+       "text": " DUE TO MAINT",
+       "field": null
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S03-5",
+     "text": "A) LFPG E)TWY S CLSD DUE WIP",
+     "start": "2027-01-15T06:00",
+     "end": null,
+     "records": [
+      {
+       "airport": "LFPG",
+       "item_type": "taxiway",
+       "item_id": "S",
+       "status": "restricted",
+       "restriction": "taxiway_closure",
+       "label": "taxiway_closure"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "LFPG",
+       "field": "airport"
+      },
+      {
+       "text": " E)TWY ",
+       "field": null
+      },
+      {
+       "text": "S",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      },
+      {
+       "text": " DUE WIP",
+       "field": null
+      }
+     ],
+     "hidden_because": "It names a taxiway that is not on the planned route."
+    }
+   ],
+   "briefing": [
+    {
+     "key": "S03-4",
+     "level": "critical",
+     "role": "destination",
+     "sentence": "The destination is affected: runway 26L at LFPG is closed or limited for takeoffs and landings."
+    },
+    {
+     "key": "S03-3",
+     "level": "major",
+     "role": "departure",
+     "sentence": "The departure is affected: taxiway BRAVO at EGLL is closed or limited."
+    },
+    {
+     "key": "S03-1",
+     "level": "major",
+     "role": "alternate",
+     "sentence": "The alternate is affected: airport LFPO is closed or limited for takeoffs and landings."
+    },
+    {
+     "key": "S03-2",
+     "level": "advice",
+     "role": "departure",
+     "sentence": "The planned runway operation at the departure is not affected, but runway 09L, 27R at EGLL is closed or limited for landings."
+    }
+   ]
+  },
+  {
+   "id": "S40",
+   "name": "DEMO140",
+   "stops": [
+    {
+     "role": "departure",
+     "airport": "KIND",
+     "time": "2027-01-15T03:00",
+     "runway": "23R",
+     "taxiways": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "role": "destination",
+     "airport": "KMEM",
+     "time": "2027-01-15T04:20",
+     "runway": "36L",
+     "taxiways": [
+      "V",
+      "W"
+     ]
+    },
+    {
+     "role": "alternate",
+     "airport": "KLIT",
+     "time": "2027-01-15T05:20",
+     "runway": "04L",
+     "taxiways": []
+    }
+   ],
+   "notices": [
+    {
+     "key": "S40-1",
+     "text": "A) KIND E)???",
+     "start": "2027-01-15T02:00",
+     "end": "2027-01-15T06:00",
+     "records": [
+      {
+       "airport": "KIND",
+       "item_type": "airport",
+       "item_id": "KIND",
+       "status": "information",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "tips"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KIND",
+       "field": "airport"
+      },
+      {
+       "text": " E)???",
+       "field": null
+      }
+     ],
+     "hidden_because": null,
+     "known_error": "The system got this one wrong. The notice holds no readable content, so it should have gone to a person. The model answered that it is general information, and no check caught that."
+    },
+    {
+     "key": "S40-2",
+     "text": "A) KMEM E)RWY 18R/36L CLSD",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "KMEM",
+       "item_type": "runway",
+       "item_id": "18R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KMEM",
+       "item_type": "runway",
+       "item_id": "36L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KMEM",
+       "field": "airport"
+      },
+      {
+       "text": " E)RWY ",
+       "field": null
+      },
+      {
+       "text": "18R",
+       "field": "item"
+      },
+      {
+       "text": "/",
+       "field": null
+      },
+      {
+       "text": "36L",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S40-3",
+     "text": "A) KLIT E)RWY 04L/22R CLSD EXC 2HR PPR",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "KLIT",
+       "item_type": "runway",
+       "item_id": "04L",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      },
+      {
+       "airport": "KLIT",
+       "item_type": "runway",
+       "item_id": "22R",
+       "status": "restricted",
+       "restriction": "TAKEOFFS,LANDINGS",
+       "label": "ltd"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KLIT",
+       "field": "airport"
+      },
+      {
+       "text": " E)RWY ",
+       "field": null
+      },
+      {
+       "text": "04L",
+       "field": "item"
+      },
+      {
+       "text": "/",
+       "field": null
+      },
+      {
+       "text": "22R",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      },
+      {
+       "text": " EXC 2HR PPR",
+       "field": null
+      }
+     ],
+     "hidden_because": null
+    },
+    {
+     "key": "S40-4",
+     "text": "A) KMEM E)TWY V BTN TWY V3 AND TWY V5 CLSD",
+     "start": "2027-01-15T03:00",
+     "end": "2027-01-15T08:00",
+     "records": [
+      {
+       "airport": "KMEM",
+       "item_type": "taxiway",
+       "item_id": "V",
+       "status": "restricted",
+       "restriction": "taxiway_closure; TWY V3 - TWY V5",
+       "label": "taxiway_closure"
+      }
+     ],
+     "reasons": [],
+     "parts": [
+      {
+       "text": "A) ",
+       "field": null
+      },
+      {
+       "text": "KMEM",
+       "field": "airport"
+      },
+      {
+       "text": " E)TWY ",
+       "field": null
+      },
+      {
+       "text": "V",
+       "field": "item"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "BTN TWY V3 AND TWY V5",
+       "field": "section"
+      },
+      {
+       "text": " ",
+       "field": null
+      },
+      {
+       "text": "CLSD",
+       "field": "status"
+      }
+     ],
+     "hidden_because": null
+    }
+   ],
+   "briefing": [
+    {
+     "key": "S40-2",
+     "level": "critical",
+     "role": "destination",
+     "sentence": "The destination is affected: runway 36L at KMEM is closed or limited for takeoffs and landings."
+    },
+    {
+     "key": "S40-4",
+     "level": "major",
+     "role": "destination",
+     "sentence": "The destination is affected: taxiway V at KMEM is closed or limited."
+    },
+    {
+     "key": "S40-3",
+     "level": "major",
+     "role": "alternate",
+     "sentence": "The alternate is affected: runway 04L at KLIT is closed or limited for takeoffs and landings."
+    },
+    {
+     "key": "S40-1",
+     "level": "advice",
+     "role": "departure",
+     "sentence": "The departure is affected: airport KIND has new information."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "test": "redrive_rule",
+ "where": "LocalStack on one computer, not AWS",
+ "deliveries": [
+  {
+   "time": 1798244168894,
+   "step": "intake",
+   "result": "failed",
+   "error": "BadMessage: The file must hold exactly these fields: end, number, start, text, type.",
+   "message": "147b5a4f-d52e-4c38-aca4-6ab5abc5df14",
+   "delivery": 1
+  },
+  {
+   "time": 1798244171088,
+   "step": "intake",
+   "result": "failed",
+   "error": "BadMessage: The file must hold exactly these fields: end, number, start, text, type.",
+   "message": "147b5a4f-d52e-4c38-aca4-6ab5abc5df14",
+   "delivery": 2
+  },
+  {
+   "time": 1798244174154,
+   "step": "intake",
+   "result": "failed",
+   "error": "BadMessage: The file must hold exactly these fields: end, number, start, text, type.",
+   "message": "147b5a4f-d52e-4c38-aca4-6ab5abc5df14",
+   "delivery": 3
+  },
+  {
+   "time": 1798244180664,
+   "step": "intake",
+   "result": "failed",
+   "error": "BadMessage: The file must hold exactly these fields: end, number, start, text, type.",
+   "message": "147b5a4f-d52e-4c38-aca4-6ab5abc5df14",
+   "delivery": 4
+  }
+ ],
+ "dead_letter_queue": [
+  {
+   "message": "147b5a4f-d52e-4c38-aca4-6ab5abc5df14",
+   "error": null
+  }
+ ]
+}

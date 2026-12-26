@@ -1,0 +1,2675 @@
+{
+  "gate": 3,
+  "scenarios": 50,
+  "passed": true,
+  "answers_confirmed_by_manisha": false,
+  "matcher_with_correct_records": {
+    "scenarios": 50,
+    "notices": 234,
+    "notices_shown": 191,
+    "exact_briefings": 50,
+    "notices_that_affect_a_flight": 191,
+    "shown_at_the_correct_level": 191,
+    "sent_to_a_person": 0,
+    "wrong_level": 0,
+    "missed_silently": 0,
+    "critical_notices": 53,
+    "critical_missed_silently": 0,
+    "critical_shown_too_low": 0,
+    "false_alarms": 0,
+    "unneeded_reviews": 0,
+    "false_alarms_per_briefing": 0.0
+  },
+  "keyword_rules": {
+    "scenarios": 50,
+    "notices": 234,
+    "notices_shown": 188,
+    "exact_briefings": 37,
+    "notices_that_affect_a_flight": 191,
+    "shown_at_the_correct_level": 176,
+    "sent_to_a_person": 0,
+    "wrong_level": 12,
+    "missed_silently": 3,
+    "critical_notices": 53,
+    "critical_missed_silently": 0,
+    "critical_shown_too_low": 4,
+    "false_alarms": 0,
+    "unneeded_reviews": 0,
+    "false_alarms_per_briefing": 0.0
+  },
+  "one_prompt": {
+    "scenarios": 50,
+    "notices": 234,
+    "notices_shown": 191,
+    "exact_briefings": 39,
+    "notices_that_affect_a_flight": 191,
+    "shown_at_the_correct_level": 179,
+    "sent_to_a_person": 0,
+    "wrong_level": 12,
+    "missed_silently": 0,
+    "critical_notices": 53,
+    "critical_missed_silently": 0,
+    "critical_shown_too_low": 4,
+    "false_alarms": 0,
+    "unneeded_reviews": 0,
+    "false_alarms_per_briefing": 0.0
+  },
+  "full_pipeline": {
+    "scenarios": 50,
+    "notices": 234,
+    "notices_shown": 191,
+    "exact_briefings": 32,
+    "notices_that_affect_a_flight": 191,
+    "shown_at_the_correct_level": 168,
+    "sent_to_a_person": 15,
+    "wrong_level": 8,
+    "missed_silently": 0,
+    "critical_notices": 53,
+    "critical_missed_silently": 0,
+    "critical_shown_too_low": 4,
+    "false_alarms": 0,
+    "unneeded_reviews": 0,
+    "false_alarms_per_briefing": 0.0
+  },
+  "full_pipeline_with_added_checks": {
+    "scenarios": 50,
+    "notices": 234,
+    "notices_shown": 191,
+    "exact_briefings": 28,
+    "notices_that_affect_a_flight": 191,
+    "shown_at_the_correct_level": 163,
+    "sent_to_a_person": 27,
+    "wrong_level": 1,
+    "missed_silently": 0,
+    "critical_notices": 53,
+    "critical_missed_silently": 0,
+    "critical_shown_too_low": 0,
+    "false_alarms": 0,
+    "unneeded_reviews": 0,
+    "false_alarms_per_briefing": 0.0
+  },
+  "added_checks_on_validation": {
+    "notices": 349,
+    "confidence_rule": {
+      "notices_to_person": 60,
+      "share_of_notices_to_person": 0.1719,
+      "restrictions": 430,
+      "restrictions_to_person": 136,
+      "missed_silently": 2,
+      "missed_silently_strict": 7
+    },
+    "with_operation_check": {
+      "notices_to_person": 64,
+      "share_of_notices_to_person": 0.1834,
+      "restrictions": 430,
+      "restrictions_to_person": 142,
+      "missed_silently": 2,
+      "missed_silently_strict": 2
+    },
+    "with_all_checks": {
+      "notices_to_person": 72,
+      "share_of_notices_to_person": 0.2063,
+      "restrictions": 430,
+      "restrictions_to_person": 147,
+      "missed_silently": 0,
+      "missed_silently_strict": 0
+    },
+    "checks": {
+      "the affected operation is uncertain": {
+        "notices": 7,
+        "not_already_sent": 4
+      },
+      "the text says closed but no restriction was found": {
+        "notices": 3,
+        "not_already_sent": 2
+      },
+      "an aircraft limit was read as information": {
+        "notices": 5,
+        "not_already_sent": 1
+      },
+      "a THRU range is not complete in the answer": {
+        "notices": 1,
+        "not_already_sent": 0
+      },
+      "the airport may not be used as an alternate": {
+        "notices": 7,
+        "not_already_sent": 5
+      }
+    }
+  },
+  "cost": {
+    "extraction_usd": 0.59
+  },
+  "problems": [
+    {
+      "id": "S05",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S05-1"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S05-1": "A) KDEN E)RWY 08/26 CLSD EXC TKOF RWY 08"
+      }
+    },
+    {
+      "id": "S07",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S07-4"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S07-4": "A) EIDW E)TWY NOVEMBER CLSD"
+      }
+    },
+    {
+      "id": "S10",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [
+        [
+          "S10-1",
+          "critical",
+          "advice"
+        ],
+        [
+          "S10-2",
+          "advice",
+          "critical"
+        ]
+      ],
+      "texts": {
+        "S10-1": "A) KMEM E)RWY 18C/36C CLSD EXC TAX AND XNG",
+        "S10-2": "A) KSDF E)RWY 17R/35L CLSD EXC LDG"
+      }
+    },
+    {
+      "id": "S16",
+      "notices": 5,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S16-2"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S16-2": "A) VABB E)AD AVBL ONLY FOR SKED FLT"
+      }
+    },
+    {
+      "id": "S18",
+      "notices": 5,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S18-4"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S18-4": "A) KIAH E)RWY 08L/26R FIRST 1200FT RWY 26R CLSD. DECLARED DIST CHANGED"
+      }
+    },
+    {
+      "id": "S20",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S20-3",
+        "S20-4",
+        "S20-5"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S20-3": "A) OMDB E)TWY MIKE RESTRICTED TO CODE E ACFT AND BLW",
+        "S20-4": "A) OBBI E)AD OPS LIMITED TO MIL AND STATE ACFT",
+        "S20-5": "A) OBBI E)RWY 12L/30R PAPI RWY 30R U/S"
+      }
+    },
+    {
+      "id": "S21",
+      "notices": 4,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [
+        [
+          "S21-2",
+          "critical",
+          "advice"
+        ]
+      ],
+      "texts": {
+        "S21-2": "A) KMSP E)AD OPR HR CHANGED. AD OPEN 0400-0900 AND 1300-2359. AD CLSD 0900-1300 DUE WIP"
+      }
+    },
+    {
+      "id": "S22",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S22-1"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S22-1": "A) ROAH E)TWY E5 THRU E10,A(BTN A5 AND A7)-CLSD DUE TO MAINT"
+      }
+    },
+    {
+      "id": "S23",
+      "notices": 4,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S23-1"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S23-1": "A) ROAH E)TWY E5 THRU E10-CLSD DUE TO MAINT"
+      }
+    },
+    {
+      "id": "S24",
+      "notices": 4,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [
+        [
+          "S24-1",
+          "critical",
+          "advice"
+        ]
+      ],
+      "texts": {
+        "S24-1": "A) EYVI E)AD HR OF SER ARE NOW: MON-FRI 0500-1900. 15 JAN AD VILNIUS CLSD"
+      }
+    },
+    {
+      "id": "S30",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S30-2"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S30-2": "A) KBOI E)RWY 10R/28L WIP SNOW REMOVAL"
+      }
+    },
+    {
+      "id": "S32",
+      "notices": 4,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S32-3"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [
+        [
+          "S32-1",
+          "advice",
+          "critical"
+        ]
+      ],
+      "texts": {
+        "S32-3": "A) FAGG E)AD FIRE FIGHTING CATEGORY REDUCED FM CAT 7 TO CAT 5. ACFT ABOVE CAT 5 NOT ACCEPTED",
+        "S32-1": "A) FAOR E)RWY 03L/21R CLSD FOR LDG. AVBL FOR TKOF"
+      }
+    },
+    {
+      "id": "S36",
+      "notices": 4,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S36-4"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S36-4": "A) EPWA E)TWY E CLSD BTN TWY A AND TWY S"
+      }
+    },
+    {
+      "id": "S38",
+      "notices": 4,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S38-3"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S38-3": "A) NZAA E)TWY B CLSD BTN TWY B3 AND TWY B5"
+      }
+    },
+    {
+      "id": "S40",
+      "notices": 4,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [
+        [
+          "S40-1",
+          "undecided",
+          "advice"
+        ]
+      ],
+      "texts": {
+        "S40-1": "A) KIND E)???"
+      }
+    },
+    {
+      "id": "S43",
+      "notices": 4,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S43-2"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [],
+      "texts": {
+        "S43-2": "A) ULLI E)AD OPR HR FOR CIV ACFT: 0000-0430 0630-2359. AD CLSD FOR ARR/DEP 0430-0630"
+      }
+    },
+    {
+      "id": "S46",
+      "notices": 4,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [
+        [
+          "S46-2",
+          "advice",
+          "critical"
+        ]
+      ],
+      "texts": {
+        "S46-2": "A) LPPR E)RWY 17/35 CLSD EXC FOR LDG"
+      }
+    },
+    {
+      "id": "S50",
+      "notices": 5,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S50-3"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [
+        [
+          "S50-1",
+          "critical",
+          "advice"
+        ]
+      ],
+      "texts": {
+        "S50-3": "A) KIND E)RWY 23L LTD TO ACFT 12500LB OR LESS",
+        "S50-1": "A) KORD E)RWY 10L/28R CLSD EXC TAX"
+      }
+    }
+  ],
+  "problems_after_added_checks": [
+    {
+      "id": "S05",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S05-1"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S07",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S07-4"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S10",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S10-1",
+        "S10-2",
+        "S10-5"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S12",
+      "notices": 5,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S12-2"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S16",
+      "notices": 5,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S16-2"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S18",
+      "notices": 5,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S18-4"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S19",
+      "notices": 5,
+      "shown": 5,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S19-3"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S20",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S20-3",
+        "S20-4",
+        "S20-5"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S21",
+      "notices": 4,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S21-2"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S22",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S22-1"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S23",
+      "notices": 4,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S23-1"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S24",
+      "notices": 4,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S24-1"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S26",
+      "notices": 5,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S26-2"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S29",
+      "notices": 5,
+      "shown": 5,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S29-4"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S30",
+      "notices": 5,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S30-2"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S32",
+      "notices": 4,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S32-1",
+        "S32-3"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S36",
+      "notices": 4,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S36-4"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S38",
+      "notices": 4,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S38-3"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S40",
+      "notices": 4,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": [
+        [
+          "S40-1",
+          "undecided",
+          "advice"
+        ]
+      ]
+    },
+    {
+      "id": "S43",
+      "notices": 4,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S43-2"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S46",
+      "notices": 4,
+      "shown": 4,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S46-2"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    },
+    {
+      "id": "S50",
+      "notices": 5,
+      "shown": 3,
+      "exact": false,
+      "missed": [],
+      "to_person": [
+        "S50-1",
+        "S50-3"
+      ],
+      "false_alarms": [],
+      "unneeded_reviews": [],
+      "wrong_level": []
+    }
+  ],
+  "briefings": [
+    {
+      "id": "S01",
+      "flight": "DEMO101",
+      "items": [
+        {
+          "key": "S01-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KCVG E)RWY 18C/36C CLSD DUE WIP",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 18C at KCVG is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S01-3",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KORD E)TWY P BTN TWY B AND TWY C CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway P at KORD is closed or limited."
+        },
+        {
+          "key": "S01-4",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KIND E)RWY 05L/23R CLSD EXC 1HR PPR",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 05L at KIND is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S01-5",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KCVG E)AD OPR HR EXTD TO 0200",
+          "reasons": [],
+          "explanation": "The departure is affected: airport KCVG is reported open."
+        },
+        {
+          "key": "S01-2",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KCVG E)RWY 09/27 CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 09, 27 at KCVG is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "flight": "DEMO102",
+      "items": [
+        {
+          "key": "S02-2",
+          "level": "major",
+          "role": "departure",
+          "text": "A) KATL E)TWY H CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway H at KATL is closed or limited."
+        },
+        {
+          "key": "S02-4",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) KMIA E)RWY 09 DECLARED DIST: TORA 11000FT TODA 11000FT ASDA 10800FT LDA 10800FT",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 09 at KMIA has new information."
+        },
+        {
+          "key": "S02-5",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) KFLL E)RWY 10R/28L CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the alternate is not affected, but runway 10R, 28L at KFLL is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "flight": "DEMO103",
+      "items": [
+        {
+          "key": "S03-4",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) LFPG E)RWY 08R/26L CLSD DUE TO MAINT",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 26L at LFPG is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S03-3",
+          "level": "major",
+          "role": "departure",
+          "text": "A) EGLL E)TWY BRAVO CLSD BTN TWY LINK 21 AND TWY LINK 22",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway BRAVO at EGLL is closed or limited."
+        },
+        {
+          "key": "S03-1",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) LFPO E)AD CLSD DUE TO INDUSTRIAL ACTION",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport LFPO is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S03-2",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) EGLL E)RWY 09L/27R CLSD FOR LDG. TKOF NOT AFFECTED",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 09L, 27R at EGLL is closed or limited for landings."
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "flight": "DEMO104",
+      "items": [
+        {
+          "key": "S04-3",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) WSSS E)RWY 02C/20C CLSD DUE TO MAINT",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 20C at WSSS is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S04-1",
+          "level": "major",
+          "role": "departure",
+          "text": "A) RJTT E)TWY C(BTN C4 AND C5),D(INT OF C)-CLSD DUE TO CONST",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway C, D WITH C at RJTT is closed or limited."
+        },
+        {
+          "key": "S04-5",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) WMKK E)RWY 14R/32L NOT AVBL DUE WIP",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 32L at WMKK is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S04-4",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) WMKK E)AD OPR HR 24HR DAILY",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport WMKK is reported open."
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "flight": "DEMO105",
+      "items": [
+        {
+          "key": "S05-1",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) KDEN E)RWY 08/26 CLSD EXC TKOF RWY 08",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for KDEN is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S05-4",
+          "level": "major",
+          "role": "departure",
+          "text": "A) KDEN E)TWY G BTN RWY 08/26 AND TWY M CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway G at KDEN is closed or limited."
+        },
+        {
+          "key": "S05-5",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KTUS E)AD CLSD TO ACFT WINGSPAN MORE THAN 118FT EXC 24HR PPR",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport KTUS is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S05-3",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) KPHX E)RWY 07L/25R CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 07L, 25R at KPHX is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "flight": "DEMO106",
+      "items": [
+        {
+          "key": "S06-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KSFO E)RWY 10L/28R CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 28R at KSFO is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S06-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KSEA E)TWY B CLSD TO ACFT WINGSPAN MORE THAN 171FT",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway B at KSEA is closed or limited."
+        },
+        {
+          "key": "S06-5",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KPDX E)RWY 10L/28R CLSD",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 10L at KPDX is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S06-2",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KSFO E)AD NOISE ABATEMENT IN EFFECT. EXPECT DELAYS",
+          "reasons": [],
+          "explanation": "The departure is affected: airport KSFO has new information."
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "flight": "DEMO107",
+      "items": [
+        {
+          "key": "S07-2",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) EIDW E)RWY 10R/28L CLSD FOR LDG",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 28L at EIDW is closed or limited for landings."
+        },
+        {
+          "key": "S07-4",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) EIDW E)TWY NOVEMBER CLSD",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for EIDW is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S07-3",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) EINN E)AD CLSD EXC EMERG",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport EINN is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S07-5",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KBOS E)RWY 15L/33R CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 15L, 33R at KBOS is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "flight": "DEMO108",
+      "items": [
+        {
+          "key": "S08-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) LEMD E)RWY 18R/36L CLSD DUE TO MAINT",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 36L at LEMD is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S08-4",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) LEBL E)RWY 06L/24R CLSD DUE WORKS. AVBL WITH 45MIN PPR",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 24R at LEBL is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S08-3",
+          "level": "major",
+          "role": "destination",
+          "text": "A) LEBL E)TWY E LTD TO CODE LETTER C MAXIMUM ACFT",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway E at LEBL is closed or limited."
+        },
+        {
+          "key": "S08-2",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) LEMD E)RWY 14L/32R CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 14L, 32R at LEMD is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "flight": "DEMO109",
+      "items": [
+        {
+          "key": "S09-1",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) KCLT E)RWY 18C/36C CLSD",
+          "reasons": [
+            "runway 18C is not listed for KCLT",
+            "runway 36C is not listed for KCLT"
+          ],
+          "explanation": "This notice for KCLT is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S09-3",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KGSO E)RWY 14/32 CLSD",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 14, 32 at KGSO is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S09-5",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) KRDU E)FUEL AVGAS NOT AVBL",
+          "reasons": [],
+          "explanation": "The destination is affected: airport KRDU has new information."
+        },
+        {
+          "key": "S09-2",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) KRDU E)RWY 05R/23L CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 05R, 23L at KRDU is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "flight": "DEMO110",
+      "items": [
+        {
+          "key": "S10-1",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) KMEM E)RWY 18C/36C CLSD EXC TAX AND XNG",
+          "reasons": [
+            "the affected operation is uncertain"
+          ],
+          "explanation": "This notice for KMEM is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S10-5",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) KSDF E)AD RFFS CATEGORY RAISED TO CAT 10",
+          "reasons": [
+            "an aircraft limit was read as information"
+          ],
+          "explanation": "This notice for KSDF is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S10-2",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) KSDF E)RWY 17R/35L CLSD EXC LDG",
+          "reasons": [
+            "the affected operation is uncertain"
+          ],
+          "explanation": "This notice for KSDF is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S10-3",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KSDF E)TWY A, B, C CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway A, B at KSDF is closed or limited."
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "flight": "DEMO111",
+      "items": [
+        {
+          "key": "S11-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) EDDF E)RWY 18 CLSD DUE TO CONSTRUCTION WORK",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 18 at EDDF is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S11-5",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) LOWW E)AD CLSD FOR ALL VFR TRAINING FLIGHTS",
+          "reasons": [],
+          "explanation": "The destination is affected: airport LOWW is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S11-3",
+          "level": "major",
+          "role": "destination",
+          "text": "A) LOWW E)TWY M CLSD BTN EXIT 2 AND EXIT 4",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway M at LOWW is closed or limited."
+        },
+        {
+          "key": "S11-4",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) LZIB E)RWY 04/22 CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the alternate is not affected, but runway 04, 22 at LZIB is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "flight": "DEMO112",
+      "items": [
+        {
+          "key": "S12-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) EHAM E)RWY 06/24 CLOSED DUE TO MAINTENANCE",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 24 at EHAM is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S12-2",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) EKCH E)RWY 04R/22L NOT CLSD AS EARLIER ANNOUNCED",
+          "reasons": [
+            "the text says closed but no restriction was found"
+          ],
+          "explanation": "This notice for EKCH is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S12-4",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) ESMS E)AD OPR HR 0400-2200",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport ESMS is reported open."
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "flight": "DEMO113",
+      "items": [
+        {
+          "key": "S13-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) YSSY E)RWY 16R/34L CLSD DUE WIP",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 34L at YSSY is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S13-2",
+          "level": "major",
+          "role": "destination",
+          "text": "A) YMML E)TWY T EAST OF RWY 16/34 CLSD DUE WIP",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway T at YMML is closed or limited."
+        },
+        {
+          "key": "S13-5",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) YMAV E)AD NOT AVBL TO ACFT ABOVE 7000KG WITHOUT PPR",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport YMAV is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "flight": "DEMO114",
+      "items": [
+        {
+          "key": "S14-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) CYYZ E)RWY 05/23 CLSD FOR SNOW REMOVAL",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 23 at CYYZ is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S14-2",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) CYUL E)RWY 06R/24L CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 24L at CYUL is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S14-4",
+          "level": "major",
+          "role": "departure",
+          "text": "A) CYYZ E)TWY D BTN TWY H AND RWY 05/23 CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway D at CYYZ is closed or limited."
+        },
+        {
+          "key": "S14-3",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) CYOW E)RWY 14/32 CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the alternate is not affected, but runway 14, 32 at CYOW is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "flight": "DEMO115",
+      "items": [
+        {
+          "key": "S15-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KLAX E)RWY 07L/25R CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 25R at KLAX is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S15-3",
+          "level": "major",
+          "role": "departure",
+          "text": "A) KLAX E)TWY F CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway F at KLAX is closed or limited."
+        },
+        {
+          "key": "S15-4",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KONT E)AD CLSD EXC 2HR PPR",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport KONT is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S15-5",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) KLAS E)RWY 08L/26R CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 08L, 26R at KLAS is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "flight": "DEMO116",
+      "items": [
+        {
+          "key": "S16-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) VIDP E)RWY 10/28 NOT AVBL DUE MAINT",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 28 at VIDP is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S16-2",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) VABB E)AD AVBL ONLY FOR SKED FLT",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for VABB is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S16-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) VABB E)TWY N BTN N3 AND N5 NOT AVBL DUE WIP",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway N at VABB is closed or limited."
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "flight": "DEMO117",
+      "items": [
+        {
+          "key": "S17-5",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KJFK E)AD CLSD TO NON SKED TRANSIENT GA EXC 24HR PPR",
+          "reasons": [],
+          "explanation": "The departure is affected: airport KJFK is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S17-2",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) KIAD E)RWY 01C/19C CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 19C at KIAD is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S17-3",
+          "level": "major",
+          "role": "departure",
+          "text": "A) KJFK E)TWY K BTN TWY A AND TWY B CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway K at KJFK is closed or limited."
+        },
+        {
+          "key": "S17-4",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KBWI E)RWY 10/28 CLSD",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 28 at KBWI is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "flight": "DEMO118",
+      "items": [
+        {
+          "key": "S18-4",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) KIAH E)RWY 08L/26R FIRST 1200FT RWY 26R CLSD. DECLARED DIST CHANGED",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for KIAH is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S18-1",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KIAH E)TWY NB CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway NB at KIAH is closed or limited."
+        },
+        {
+          "key": "S18-3",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KDFW E)RWY 18L/36R CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 18L, 36R at KDFW is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S19",
+      "flight": "DEMO119",
+      "items": [
+        {
+          "key": "S19-2",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) LIMC E)RWY 17L/35R CLSD DUE TO WIP",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 35R at LIMC is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S19-3",
+          "level": "undecided",
+          "role": "alternate",
+          "text": "A) LIML E)AD NOT USABLE FOR ALTN PLANNING",
+          "reasons": [
+            "the airport may not be used as an alternate"
+          ],
+          "explanation": "This notice for LIML is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S19-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) LIMC E)TWY G CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway G at LIMC is closed or limited."
+        },
+        {
+          "key": "S19-1",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) LSZH E)AD OPR HR: 0500-2200",
+          "reasons": [],
+          "explanation": "The departure is affected: airport LSZH is reported open."
+        },
+        {
+          "key": "S19-5",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) LSZH E)RWY 16/34 CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 16, 34 at LSZH is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S20",
+      "flight": "DEMO120",
+      "items": [
+        {
+          "key": "S20-2",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) OTHH E)RWY 16R/34L CLSD DUE MAINT",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 34L at OTHH is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S20-3",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) OMDB E)TWY MIKE RESTRICTED TO CODE E ACFT AND BLW",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for OMDB is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S20-5",
+          "level": "undecided",
+          "role": "alternate",
+          "text": "A) OBBI E)RWY 12L/30R PAPI RWY 30R U/S",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for OBBI is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S20-4",
+          "level": "undecided",
+          "role": "alternate",
+          "text": "A) OBBI E)AD OPS LIMITED TO MIL AND STATE ACFT",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for OBBI is undecided. A dispatcher must read the original text."
+        }
+      ]
+    },
+    {
+      "id": "S21",
+      "flight": "DEMO121",
+      "items": [
+        {
+          "key": "S21-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KMSP E)RWY 12R/30L CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 12R at KMSP is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S21-2",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) KMSP E)AD OPR HR CHANGED. AD OPEN 0400-0900 AND 1300-2359. AD CLSD 0900-1300 DUE WIP",
+          "reasons": [
+            "the text says closed but no restriction was found"
+          ],
+          "explanation": "This notice for KMSP is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S21-3",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KDTW E)TWY K CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway K at KDTW is closed or limited."
+        },
+        {
+          "key": "S21-4",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) KCLE E)RWY 06L/24R CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the alternate is not affected, but runway 06L, 24R at KCLE is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S22",
+      "flight": "DEMO122",
+      "items": [
+        {
+          "key": "S22-3",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) ROAH E)RWY 18L/36R CLSD DUE TO MAINT",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 18L at ROAH is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S22-1",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) ROAH E)TWY E5 THRU E10,A(BTN A5 AND A7)-CLSD DUE TO MAINT",
+          "reasons": [
+            "taxiway E6 is not in the text",
+            "taxiway E7 is not in the text",
+            "taxiway E8 is not in the text",
+            "taxiway E9 is not in the text",
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for ROAH is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S22-4",
+          "level": "major",
+          "role": "departure",
+          "text": "A) RJBB E)TWY P(BTN P3 AND P4)-CLSD DUE TO CONST",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway P at RJBB is closed or limited."
+        },
+        {
+          "key": "S22-5",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) RORS E)AD OPR HR 2300-1000",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport RORS is reported open."
+        }
+      ]
+    },
+    {
+      "id": "S23",
+      "flight": "DEMO123",
+      "items": [
+        {
+          "key": "S23-1",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) ROAH E)TWY E5 THRU E10-CLSD DUE TO MAINT",
+          "reasons": [
+            "taxiway E6 is not in the text",
+            "taxiway E7 is not in the text",
+            "taxiway E8 is not in the text",
+            "taxiway E9 is not in the text",
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for ROAH is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S23-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) RJFF E)TWY B(INT OF E)-CLSD DUE TO CONST",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway B WITH E at RJFF is closed or limited."
+        },
+        {
+          "key": "S23-3",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) RJFU E)RWY 14/32 CLSD DUE TO MAINT",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 14 at RJFU is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S24",
+      "flight": "DEMO124",
+      "items": [
+        {
+          "key": "S24-1",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) EYVI E)AD HR OF SER ARE NOW: MON-FRI 0500-1900. 15 JAN AD VILNIUS CLSD",
+          "reasons": [
+            "the text says closed but no restriction was found"
+          ],
+          "explanation": "This notice for EYVI is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S24-2",
+          "level": "major",
+          "role": "departure",
+          "text": "A) EVRA E)TWY F LTD TO MAX WINGSPAN 36M",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway F at EVRA is closed or limited."
+        },
+        {
+          "key": "S24-3",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) EVRA E)RWY 18/36 THR 18 DISPLACED 300M. NEW LDA 2900M",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 18 at EVRA has new information."
+        },
+        {
+          "key": "S24-4",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) EYKA E)AD OPR HR 0600-1800",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport EYKA is reported open."
+        }
+      ]
+    },
+    {
+      "id": "S25",
+      "flight": "DEMO125",
+      "items": [
+        {
+          "key": "S25-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KPIT E)RWY 10R/28L CLSD OR LTD. ADVISE LATER",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 28L at KPIT is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S25-2",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KPHL E)TWY K, S, SA CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway K, S at KPHL is closed or limited."
+        },
+        {
+          "key": "S25-5",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KABE E)RWY 13/31 CLSD",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 13, 31 at KABE is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S25-4",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) KABE E)AD WIP EDGE LIGHTING. MEN AND EQUIPMENT ON SFC",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport KABE has new information."
+        }
+      ]
+    },
+    {
+      "id": "S26",
+      "flight": "DEMO126",
+      "items": [
+        {
+          "key": "S26-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KBNA E)RWY 02C/20C CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 20C at KBNA is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S26-2",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) KSTL E)RWY 12R/30L CLSD EXC XNG",
+          "reasons": [
+            "the affected operation is uncertain"
+          ],
+          "explanation": "This notice for KSTL is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S26-3",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KMCI E)AD AVBL ONLY FOR FLT DEMO900",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport KMCI is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S27",
+      "flight": "DEMO127",
+      "items": [
+        {
+          "key": "S27-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) EGCC E)RWY 05L/23R CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 23R at EGCC is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S27-2",
+          "level": "major",
+          "role": "destination",
+          "text": "A) EGAA E)TWY DELTA CLOSED FROM DELTA 1 HOLD TO DELTA 3 HOLD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway DELTA at EGAA is closed or limited."
+        },
+        {
+          "key": "S27-3",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) EGAC E)AD CLOSED",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport EGAC is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S27-5",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) EGCC E)RWY 05R/23L CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 05R, 23L at EGCC is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S27-4",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) EGAA E)RWY 17/35 CLOSED",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 17, 35 at EGAA is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S28",
+      "flight": "DEMO128",
+      "items": [
+        {
+          "key": "S28-3",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) VHHH E)RWY 07L/25R CLSD DUE TO MAINT",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 07L at VHHH is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S28-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) VHHH E)TWY A(BTN A5 AND A6),B(BTN B2 AND B4) CLSD DUE TO WIP",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway A, B at VHHH is closed or limited."
+        },
+        {
+          "key": "S28-2",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) VMMC E)AD OPR HR EXTD TO 1800",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport VMMC is reported open."
+        }
+      ]
+    },
+    {
+      "id": "S29",
+      "flight": "DEMO129",
+      "items": [
+        {
+          "key": "S29-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) ZBAA E)RWY 18L/36R CLSD DUE TO MAINT",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 36R at ZBAA is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S29-4",
+          "level": "undecided",
+          "role": "alternate",
+          "text": "A) ZSNJ E)AD NOT AVBL FOR ALTN",
+          "reasons": [
+            "the airport may not be used as an alternate"
+          ],
+          "explanation": "This notice for ZSNJ is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S29-2",
+          "level": "major",
+          "role": "departure",
+          "text": "A) ZBAA E)TWY Z4 CLSD DUE TO WIP",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway Z4 at ZBAA is closed or limited."
+        },
+        {
+          "key": "S29-3",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) ZSPD E)RWY 17L/35R CLSD FOR TKOF DUE TO MAINT",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 17L, 35R at ZSPD is closed or limited for takeoffs."
+        },
+        {
+          "key": "S29-5",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) ZSPD E)RWY 16L/34R CLSD DUE TO MAINT",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 16L, 34R at ZSPD is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S30",
+      "flight": "DEMO130",
+      "items": [
+        {
+          "key": "S30-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KSLC E)RWY 16L/34R N 2000FT CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 34R at KSLC is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S30-2",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) KBOI E)RWY 10R/28L WIP SNOW REMOVAL",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for KBOI is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S30-5",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KBOI E)TWY J CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway J at KBOI is closed or limited."
+        },
+        {
+          "key": "S30-3",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) KBOI E)RWY 10L/28R CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 10L, 28R at KBOI is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S31",
+      "flight": "DEMO131",
+      "items": [
+        {
+          "key": "S31-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) PANC E)RWY 07R/25L CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 07R at PANC is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S31-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) PAFA E)TWY A, B, C, D CLSD TO ACFT MORE THAN 100000LB",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway A, B at PAFA is closed or limited."
+        },
+        {
+          "key": "S31-3",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) PAEI E)AD CLSD EXC MIL",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport PAEI is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S31-2",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) PAFA E)RWY 02R/20L CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 02R, 20L at PAFA is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S31-5",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) PAFA E)RWY 02L/20R PATCHY THIN ICE",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 02L at PAFA has new information."
+        }
+      ]
+    },
+    {
+      "id": "S32",
+      "flight": "DEMO132",
+      "items": [
+        {
+          "key": "S32-1",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) FAOR E)RWY 03L/21R CLSD FOR LDG. AVBL FOR TKOF",
+          "reasons": [
+            "the affected operation is uncertain"
+          ],
+          "explanation": "This notice for FAOR is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S32-3",
+          "level": "undecided",
+          "role": "alternate",
+          "text": "A) FAGG E)AD FIRE FIGHTING CATEGORY REDUCED FM CAT 7 TO CAT 5. ACFT ABOVE CAT 5 NOT ACCEPTED",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for FAGG is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S32-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) FACT E)TWY A BTN A3 AND A5 CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway A at FACT is closed or limited."
+        }
+      ]
+    },
+    {
+      "id": "S33",
+      "flight": "DEMO133",
+      "items": [
+        {
+          "key": "S33-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) SBGR E)RWY 10L/28R CLSD DUE WIP",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 10L at SBGR is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S33-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) SBGL E)TWY N CLSD DUE WIP",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway N at SBGL is closed or limited."
+        },
+        {
+          "key": "S33-3",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) SBKP E)AD CLSD TO NON SKED FLT",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport SBKP is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S33-2",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) SBGL E)RWY 10/28 CLSD DUE WIP",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 10, 28 at SBGL is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S34",
+      "flight": "DEMO134",
+      "items": [
+        {
+          "key": "S34-3",
+          "level": "major",
+          "role": "departure",
+          "text": "A) KEWR E)TWY P BTN TWY W AND TWY Y CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway P at KEWR is closed or limited."
+        },
+        {
+          "key": "S34-2",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KEWR E)RWY 11/29 CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 11, 29 at KEWR is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S34-5",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) KROC E)AD SFC WIP SNOW REMOVAL",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport KROC has new information."
+        }
+      ]
+    },
+    {
+      "id": "S35",
+      "flight": "DEMO135",
+      "items": [
+        {
+          "key": "S35-3",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KSAN E)AD CLSD FOR TKOF 0630-1430 EXC EMERG",
+          "reasons": [],
+          "explanation": "The departure is affected: airport KSAN is closed or limited for takeoffs."
+        },
+        {
+          "key": "S35-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KSMF E)TWY D CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway D at KSMF is closed or limited."
+        },
+        {
+          "key": "S35-2",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KOAK E)RWY 12/30 CLSD",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 30 at KOAK is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S35-1",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) KSMF E)RWY 17R/35L CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 17R, 35L at KSMF is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S36",
+      "flight": "DEMO136",
+      "items": [
+        {
+          "key": "S36-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) EPWA E)RWY 11/29 CLOSED",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 29 at EPWA is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S36-2",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) EPKK E)AD RESERVED FOR STATE FLIGHTS",
+          "reasons": [],
+          "explanation": "The destination is affected: airport EPKK is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S36-4",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) EPWA E)TWY E CLSD BTN TWY A AND TWY S",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for EPWA is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S36-3",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) EPKT E)RWY 08/26 NEW DESIGNATOR 07/25 PLANNED. NO CHANGE TODAY",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 26 at EPKT has new information."
+        }
+      ]
+    },
+    {
+      "id": "S37",
+      "flight": "DEMO137",
+      "items": [
+        {
+          "key": "S37-2",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) LGAV E)RWY 03L/21R CLSD DUE TO WIP",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 03L at LGAV is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S37-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) LGAV E)TWY C LTD TO ACFT CODE C",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway C at LGAV is closed or limited."
+        },
+        {
+          "key": "S37-3",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) LGTS E)AD OPR HR 0400-2100",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport LGTS is reported open."
+        }
+      ]
+    },
+    {
+      "id": "S38",
+      "flight": "DEMO138",
+      "items": [
+        {
+          "key": "S38-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) NZAA E)RWY 05R/23L CLSD DUE WIP",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 23L at NZAA is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S38-3",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) NZAA E)TWY B CLSD BTN TWY B3 AND TWY B5",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for NZAA is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S38-2",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) NZWN E)RWY 16/34 REDUCED DECLARED DIST: RWY 34 TORA 1800M LDA 1700M",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 34 at NZWN has new information."
+        }
+      ]
+    },
+    {
+      "id": "S39",
+      "flight": "DEMO139",
+      "items": [
+        {
+          "key": "S39-1",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) KCVG E)RWY 09/27 CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 27 at KCVG is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S39-2",
+          "level": "major",
+          "role": "departure",
+          "text": "A) KCVG E)TWY T CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway T at KCVG is closed or limited."
+        },
+        {
+          "key": "S39-3",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KCVG E)RWY 18L/36R CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 18L, 36R at KCVG is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S39-4",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KCVG E)AD OPEN. CLOSURE CNL",
+          "reasons": [],
+          "explanation": "The departure is affected: airport KCVG is reported open."
+        }
+      ]
+    },
+    {
+      "id": "S40",
+      "flight": "DEMO140",
+      "items": [
+        {
+          "key": "S40-2",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) KMEM E)RWY 18R/36L CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 36L at KMEM is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S40-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KMEM E)TWY V BTN TWY V3 AND TWY V5 CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway V at KMEM is closed or limited."
+        },
+        {
+          "key": "S40-3",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KLIT E)RWY 04L/22R CLSD EXC 2HR PPR",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 04L at KLIT is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S40-1",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KIND E)???",
+          "reasons": [],
+          "explanation": "The departure is affected: airport KIND has new information."
+        }
+      ]
+    },
+    {
+      "id": "S41",
+      "flight": "DEMO141",
+      "items": [
+        {
+          "key": "S41-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) PHNL E)RWY 08R/26L CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 08R at PHNL is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S41-3",
+          "level": "major",
+          "role": "departure",
+          "text": "A) PHNL E)TWY RT CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: taxiway RT at PHNL is closed or limited."
+        },
+        {
+          "key": "S41-5",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) PHKO E)AD CLSD 1000-1400",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport PHKO is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S41-2",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) PHNL E)RWY 04R/22L CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 04R, 22L at PHNL is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S42",
+      "flight": "DEMO142",
+      "items": [
+        {
+          "key": "S42-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KTPA E)RWY 01L/19R CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 19R at KTPA is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S42-2",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KMCO E)TWY G, G2, G3 CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway G at KMCO is closed or limited."
+        },
+        {
+          "key": "S42-4",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KSFB E)RWY 09L/27R CLSD",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 09L, 27R at KSFB is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S42-3",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) KMCO E)RWY 17R/35L CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 17R, 35L at KMCO is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S43",
+      "flight": "DEMO143",
+      "items": [
+        {
+          "key": "S43-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) UUEE E)RWY 06C/24C CLSD DUE TO WIP",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 24C at UUEE is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S43-2",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) ULLI E)AD OPR HR FOR CIV ACFT: 0000-0430 0630-2359. AD CLSD FOR ARR/DEP 0430-0630",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for ULLI is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S43-3",
+          "level": "major",
+          "role": "destination",
+          "text": "A) ULLI E)TWY D NOT AVBL DUE TO WIP",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway D at ULLI is closed or limited."
+        }
+      ]
+    },
+    {
+      "id": "S44",
+      "flight": "DEMO144",
+      "items": [
+        {
+          "key": "S44-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) HECA E)RWY 05C/23C CLSD DUE MAINT",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 05C at HECA is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S44-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) HEGN E)TWY E CLSD DUE MAINT",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway E at HEGN is closed or limited."
+        },
+        {
+          "key": "S44-3",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) HESH E)AD ONLY AVBL FOR ACFT WITH PRIOR PERMISSION",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport HESH is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S45",
+      "flight": "DEMO145",
+      "items": [
+        {
+          "key": "S45-3",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KSDF E)AD CLSD TO ACFT WINGSPAN MORE THAN 214FT EXC 2HR PPR",
+          "reasons": [],
+          "explanation": "The departure is affected: airport KSDF is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S45-1",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) KDFW E)RWY 13R/31L CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 13R at KDFW is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S45-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KDFW E)TWY D CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway D at KDFW is closed or limited."
+        },
+        {
+          "key": "S45-2",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KDAL E)RWY 13L/31R CLSD",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 13L at KDAL is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S45-5",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KSDF E)RWY 17L/35R CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the departure is not affected, but runway 17L, 35R at KSDF is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S46",
+      "flight": "DEMO146",
+      "items": [
+        {
+          "key": "S46-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) LPPT E)RWY 02/20 CLSD DUE TO MAINT",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 02 at LPPT is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S46-2",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) LPPR E)RWY 17/35 CLSD EXC FOR LDG",
+          "reasons": [
+            "the affected operation is uncertain"
+          ],
+          "explanation": "This notice for LPPR is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S46-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) LPPR E)TWY F CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway F at LPPR is closed or limited."
+        },
+        {
+          "key": "S46-3",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) LPFR E)AD OPR HR 0500-2300",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport LPFR is reported open."
+        }
+      ]
+    },
+    {
+      "id": "S47",
+      "flight": "DEMO147",
+      "items": [
+        {
+          "key": "S47-1",
+          "level": "critical",
+          "role": "destination",
+          "text": "A) KATL E)RWY 08L/26R CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: runway 26R at KATL is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S47-3",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KATL E)TWY E, TWY D BTN TWY E AND RWY 08R/26L CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway E, D at KATL is closed or limited."
+        },
+        {
+          "key": "S47-4",
+          "level": "major",
+          "role": "alternate",
+          "text": "A) KCHS E)RWY 15/33 CLSD EXC MIL",
+          "reasons": [],
+          "explanation": "The alternate is affected: runway 15 at KCHS is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S47-5",
+          "level": "advice",
+          "role": "departure",
+          "text": "A) KRSW E)AD WLDLF ACT INCREASED",
+          "reasons": [],
+          "explanation": "The departure is affected: airport KRSW has new information."
+        },
+        {
+          "key": "S47-2",
+          "level": "advice",
+          "role": "destination",
+          "text": "A) KATL E)RWY 10/28 CLSD",
+          "reasons": [],
+          "explanation": "The planned runway operation at the destination is not affected, but runway 10, 28 at KATL is closed or limited for takeoffs and landings."
+        }
+      ]
+    },
+    {
+      "id": "S48",
+      "flight": "DEMO148",
+      "items": [
+        {
+          "key": "S48-1",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) VTBS E)RWY 01R/19L CLSD DUE MAINT",
+          "reasons": [
+            "runway 01R is not listed for VTBS",
+            "runway 19L is not listed for VTBS"
+          ],
+          "explanation": "This notice for VTBS is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S48-4",
+          "level": "major",
+          "role": "destination",
+          "text": "A) VTSP E)TWY H CLSD DUE WIP",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway H at VTSP is closed or limited."
+        },
+        {
+          "key": "S48-2",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) VTSG E)AD OPR HR ATS AND ARO HR OF SER EXTD TO 1700",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport VTSG is reported open."
+        }
+      ]
+    },
+    {
+      "id": "S49",
+      "flight": "DEMO149",
+      "items": [
+        {
+          "key": "S49-1",
+          "level": "critical",
+          "role": "departure",
+          "text": "A) KCVG E)RWY 18L/36R CLSD",
+          "reasons": [],
+          "explanation": "The departure is affected: runway 36R at KCVG is closed or limited for takeoffs and landings."
+        },
+        {
+          "key": "S49-3",
+          "level": "undecided",
+          "role": "destination",
+          "text": "A) KATL E)RWY 11/28 CLSD",
+          "reasons": [
+            "runway 11 is not listed for KATL"
+          ],
+          "explanation": "This notice for KATL is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S49-2",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KATL E)TWY SG CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway SG at KATL is closed or limited."
+        },
+        {
+          "key": "S49-4",
+          "level": "advice",
+          "role": "alternate",
+          "text": "A) KBHM E)AD OPR HR 24HR",
+          "reasons": [],
+          "explanation": "The alternate is affected: airport KBHM is reported open."
+        }
+      ]
+    },
+    {
+      "id": "S50",
+      "flight": "DEMO150",
+      "items": [
+        {
+          "key": "S50-1",
+          "level": "undecided",
+          "role": "departure",
+          "text": "A) KORD E)RWY 10L/28R CLSD EXC TAX",
+          "reasons": [
+            "the affected operation is uncertain"
+          ],
+          "explanation": "This notice for KORD is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S50-3",
+          "level": "undecided",
+          "role": "alternate",
+          "text": "A) KIND E)RWY 23L LTD TO ACFT 12500LB OR LESS",
+          "reasons": [
+            "keyword rules disagree"
+          ],
+          "explanation": "This notice for KIND is undecided. A dispatcher must read the original text."
+        },
+        {
+          "key": "S50-2",
+          "level": "major",
+          "role": "destination",
+          "text": "A) KCVG E)TWY C BTN TWY C3 AND TWY C6 CLSD",
+          "reasons": [],
+          "explanation": "The destination is affected: taxiway C at KCVG is closed or limited."
+        }
+      ]
+    }
+  ]
+}

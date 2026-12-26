@@ -1,0 +1,9 @@
+NOTAM Dispatch Checker
+Copyright 2026 Manisha Shah
+
+The Apache License 2.0 in LICENSE covers the code, the texts and the invented data of this repository. It does not cover the following material.
+
+1. The fonts in site/fonts. B612 and Barlow Condensed use the SIL Open Font License 1.1. The license texts stand in the same folder.
+2. The labeled notices of the Knots dataset. This repository links to them and does not contain them.
+3. The AWS service icons in the diagrams. They belong to Amazon Web Services and follow its terms.
+4. The film and the pictures in site/media. The illustrations were made with Higgsfield, and the voice and the music were made with ElevenLabs. The terms of these services apply to them.

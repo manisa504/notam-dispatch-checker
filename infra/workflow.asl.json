@@ -1,0 +1,66 @@
+{
+  "Comment": "One execution handles one attempt for one notice. specs/workflow.md defines the rules.",
+  "StartAt": "Extract",
+  "States": {
+    "Extract": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": {"FunctionName": "${extract}", "Payload.$": "$"},
+      "OutputPath": "$.Payload",
+      "Retry": [{"ErrorEquals": ["Lambda.TooManyRequestsException"], "IntervalSeconds": "${retry_seconds}", "BackoffRate": 2, "MaxDelaySeconds": 60, "MaxAttempts": 20, "JitterStrategy": "FULL"},
+                 {"ErrorEquals": ["BedrockUnavailable", "Lambda.ServiceException", "Lambda.SdkClientException", "Lambda.AWSLambdaException"],
+                 "IntervalSeconds": "${retry_seconds}", "BackoffRate": 3, "MaxAttempts": 3}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "MarkFailed"}],
+      "Next": "Check"
+    },
+    "Check": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": {"FunctionName": "${check}", "Payload.$": "$"},
+      "OutputPath": "$.Payload",
+      "Retry": [{"ErrorEquals": ["Lambda.TooManyRequestsException"], "IntervalSeconds": "${retry_seconds}", "BackoffRate": 2, "MaxDelaySeconds": 60, "MaxAttempts": 20, "JitterStrategy": "FULL"},
+                 {"ErrorEquals": ["Lambda.ServiceException", "Lambda.SdkClientException", "Lambda.AWSLambdaException"],
+                 "IntervalSeconds": "${retry_seconds}", "BackoffRate": 3, "MaxAttempts": 3}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "MarkFailed"}],
+      "Next": "NeedsPerson"
+    },
+    "NeedsPerson": {
+      "Type": "Choice",
+      "Choices": [{"Variable": "$.review", "BooleanEquals": false, "Next": "Save"}],
+      "Default": "WaitForDispatcher"
+    },
+    "WaitForDispatcher": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke.waitForTaskToken",
+      "Parameters": {"FunctionName": "${hold}", "Payload": {"token.$": "$$.Task.Token", "id.$": "$.id", "attempt.$": "$.attempt", "records.$": "$.records", "reasons.$": "$.reasons"}},
+      "TimeoutSeconds": "${wait_seconds}",
+      "ResultPath": "$.decision",
+      "Retry": [{"ErrorEquals": ["Lambda.TooManyRequestsException"], "IntervalSeconds": "${retry_seconds}", "BackoffRate": 2, "MaxDelaySeconds": 60, "MaxAttempts": 20, "JitterStrategy": "FULL"},
+                 {"ErrorEquals": ["Lambda.ServiceException", "Lambda.SdkClientException", "Lambda.AWSLambdaException"],
+                 "IntervalSeconds": "${retry_seconds}", "BackoffRate": 3, "MaxAttempts": 3}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "MarkFailed"}],
+      "Next": "Save"
+    },
+    "Save": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": {"FunctionName": "${save}", "Payload.$": "$"},
+      "OutputPath": "$.Payload",
+      "Retry": [{"ErrorEquals": ["Lambda.TooManyRequestsException"], "IntervalSeconds": "${retry_seconds}", "BackoffRate": 2, "MaxDelaySeconds": 60, "MaxAttempts": 20, "JitterStrategy": "FULL"},
+                 {"ErrorEquals": ["Lambda.ServiceException", "Lambda.SdkClientException", "Lambda.AWSLambdaException"],
+                 "IntervalSeconds": "${retry_seconds}", "BackoffRate": 3, "MaxAttempts": 3}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "MarkFailed"}],
+      "End": true
+    },
+    "MarkFailed": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": {"FunctionName": "${fail}", "Payload.$": "$"},
+      "OutputPath": "$.Payload",
+      "Retry": [{"ErrorEquals": ["Lambda.TooManyRequestsException"], "IntervalSeconds": "${retry_seconds}", "BackoffRate": 2, "MaxDelaySeconds": 60, "MaxAttempts": 20, "JitterStrategy": "FULL"},
+                 {"ErrorEquals": ["States.ALL"], "IntervalSeconds": "${retry_seconds}", "BackoffRate": 3, "MaxAttempts": 3}],
+      "Next": "Failed"
+    },
+    "Failed": {"Type": "Fail", "Error": "WorkflowFailed", "Cause": "The record is marked as failed, and the message is on the dead letter queue."}
+  }
+}
