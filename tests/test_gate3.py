@@ -191,3 +191,18 @@ def test_fr_03_every_briefing_sentence_is_written_by_code_and_names_the_operatio
     sentence = explain.fixed(item, FLIGHT)
     assert "09R" in sentence and "landings" in sentence and "takeoffs" not in sentence and "planned" in sentence
     assert explain.problem(sentence, item, FLIGHT) is None
+
+
+def test_t301_review_sheet_holds_every_written_answer():
+    from notam_checker import review
+    sheet = (ROOT / "reports" / "gate3_scenarios.md").read_text()
+    assert sheet == review.text(), "Run python -m notam_checker.review"
+    for s in json.loads((ROOT / "data" / "scenarios.json").read_text())["scenarios"]:
+        part = sheet.split("## All flights")[1].split(f"### {s['id']}:")[1].split("\n### ")[0]
+        for n in s["notices"]:
+            row = next(line for line in part.splitlines() if line.startswith(f"| {n['key']} |"))
+            assert n["text"] in row and f"**{review.NAMES[n['expected']]}**" in row
+
+
+def test_no_report_is_empty():
+    assert not [p.name for p in (ROOT / "reports").rglob("*") if p.is_file() and not p.read_bytes().strip()]

@@ -4,6 +4,8 @@ Result: the pass rule is met on 2026-12-25, because all 50 scenarios have a scor
 
 This is a research demo and not an operational aviation tool. Every flight, notice and time is invented. The airports and runways are real. Claude wrote the rules, the notices and the correct answers, so these scores are easier than a test written by another person.
 
+gate3_scenarios.md lists all 50 flights with their answers for this confirmation. That file was empty until 2026-12-26, because it was never written at Gate 3. The answers in data/scenarios.json did not change.
+
 ## Main comparison
 The 50 flights hold 234 notices, and 191 of them affect a flight. 53 of those are critical.
 
