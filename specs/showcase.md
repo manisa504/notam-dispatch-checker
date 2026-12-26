@@ -16,6 +16,5 @@
 3. "npm run test:site" in demo tests the page at two sizes. SITE_URL points the same tests at a public address.
 
 ## Publish
-1. The workflow .github/workflows/pages.yml runs only by hand, so that a push cannot publish the page before Manisha approves it.
-2. After GO, set Settings, Pages, Source to GitHub Actions once.
-3. Run the workflow, and then run "SITE_URL=<address> npm run test:site" in demo.
+1. The workflow .github/workflows/pages.yml runs only by hand, so that a push cannot change the public page by accident.
+2. Run the workflow, and then run "SITE_URL=<address> npm run test:site" in demo.

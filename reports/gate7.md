@@ -1,6 +1,6 @@
 # Gate 7: Project page
 
-Status: not complete. The page is built and passes its tests on this computer. It is not public, so the pass rule is not met. Manisha has to approve the publication first.
+Result: passed on 2026-12-26. The page is public at https://manisa504.github.io/notam-dispatch-checker/. It opens without a login, and every link works.
 
 This is a research demo and not an operational aviation tool. Every flight and notice on the page is invented, and the airports are real.
 
@@ -17,7 +17,8 @@ This is a research demo and not an operational aviation tool. Every flight and n
 ## Checks
 | Check | Result |
 |---|---|
-| Browser tests at 1280 by 800 and 360 by 740 | 20 of 20 passed |
+| Browser tests at 1280 by 800 and 360 by 740 | 20 of 20 passed on the local copy and at the public address |
+| Links to other sites | 5 of 5 answered |
 | Console errors and missing files | 0 |
 | Automatic accessibility check with axe | No problem found |
 | Tests in tests/test_gate7.py | 13 of 13 passed |
@@ -32,8 +33,7 @@ The Python tests compare the headline, the table and the data file with the repo
 
 ## Limits
 1. The tests ran in Chrome only. Nobody has tested the page on a real phone, in Safari or with a screen reader.
-2. The link to the code works only after the repository is public.
-3. On a small screen the wall shows only part of the 234 notices.
+2. On a small screen the wall shows only part of the 234 notices.
 
 ## Publication
 The texts of 13 notices of the Knots dataset were removed from the Gate 2 report. The public repository starts with a new Git history, so the older versions of the report are not in it.

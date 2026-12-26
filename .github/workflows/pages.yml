@@ -1,6 +1,6 @@
 name: pages
 on:
-  # It runs only by hand, so that a push cannot publish the page before it is approved.
+  # It runs only by hand, so that a push cannot change the public page by accident.
   workflow_dispatch:
 permissions:
   contents: read

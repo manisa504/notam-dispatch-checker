@@ -1,9 +1,8 @@
 {
   "gate": 7,
-  "passed": false,
-  "why": "The page is built and tested on this computer. It is not public yet, because Manisha has not approved the publication.",
+  "passed": true,
   "browser_tests": {
-    "where": "local copy, in Chrome",
+    "where": "local copy and public address, in Chrome",
     "sizes": [
       "1280x800",
       "360x740"
@@ -13,5 +12,6 @@
   },
   "python_tests": 13,
   "diagrams": 8,
-  "accessibility_problems": 0
+  "accessibility_problems": 0,
+  "url": "https://manisa504.github.io/notam-dispatch-checker/"
 }

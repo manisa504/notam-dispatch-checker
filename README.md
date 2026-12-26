@@ -2,6 +2,8 @@
 
 One line of coded text can close a runway. A flight dispatcher has to find that line among pages of notices that do not matter. This project reads airport notices (NOTAMs), finds the ones that affect a flight, and sends unclear notices to a person.
 
+**[See the project page](https://manisa504.github.io/notam-dispatch-checker/)**. It tells the whole story with the film, the diagrams and the results.
+
 **[Try the demo](https://notam-dispatch-checker.vercel.app)**. It shows four invented flights with stored results, and it calls no model.
 
 [![A night airport with a lit cross on a closed runway and the notice text on top](site/media/poster.jpg)](site/media/notam.mp4)
